@@ -1,11 +1,7 @@
-**Annotation Guideline v1.0**
+**Annotation Guideline v1.0 — hướng dẫn Clause Dev, cập nhật 06/12/2026**
 #### Trạng thái và phiên bản taxonomy
-Tài liệu này mô tả quy trình đang dùng cho dữ liệu lịch sử; phần policy đa nhãn và
-các chủ đề còn tranh luận ở §14 chỉ là đề xuất chờ xác nhận, chưa phải freeze MS-1.
-Taxonomy dữ liệu hiện hành là `clause_taxonomy_v03` với 12 nhãn. Dataset v06 lịch sử
-ghi một nhãn mỗi dòng; không diễn giải ngược thành gold đa nhãn nếu chưa áp dụng
-quy tắc chuyển đổi được nhóm phê duyệt. Nguồn đề xuất: `docs/CLAUSE_TAXONOMY_FREEZE.md`
-trong pipeline, đối chiếu với `docs/clause_taxonomy_v03.md`.
+§1–13 mô tả dữ liệu lịch sử một nhãn mỗi dòng. §14 là hướng dẫn N2 đã chốt cho review annotation Dev mới. Taxonomy dữ liệu là `clause_taxonomy_v03`. Revision prompt/validator là `v05`.
+
 #### 1. Mục đích
 Tài liệu này quy định cách segment, chuẩn hóa tối thiểu, gán clause_type, review và QC dữ liệu hợp đồng lao động cho project AI Contract Risk Analyzer.
 Guideline này phải được dùng thống nhất cho mọi contract mới từ HDLD005 trở đi và khi review lại dữ liệu cũ.
@@ -266,44 +262,85 @@ Ví dụ:
 - clauses_v06.csv → current
 Khi append một batch contract mới đã QC xong, tạo version processed mới (v04, v05, ...), sau đó cập nhật metadata/docs tương ứng.
 
-#### 14. Chính sách đa nhãn và chủ đề chờ xác nhận (đề xuất OI-10)
-**Trạng thái: ĐỀ XUẤT — CHƯA ĐƯỢC DÙNG LÀM QUY TẮC GOLD/FREEZE.** Nội dung dưới
-đây chép theo đề xuất trong hồ sơ freeze để N2/N3 xem xét; khi chưa có sign-off,
-quy trình gán gold tiếp tục theo policy đã được nhóm xác nhận riêng.
+#### 14. Đối chiếu OI-10 với Pipeline hiện hành
+**N2 chốt nội dung guideline ngày 06/12/2026.** C5 chưa đo. Ghi nhận C6 và đóng OI-10 vẫn chờ xác nhận chung.
 
-##### 14.1. Đề xuất số nhãn và nhãn chính
-- Mặc định một nhãn; chỉ thêm nhãn phụ nếu clause có một câu/mệnh đề trọn vẹn
-  mang chủ đề độc lập thuộc nhãn khác. Từ khóa được nhắc thoáng qua không đủ.
-- Tối đa ba nhãn, không trùng; nhãn đầu là nhãn chính theo chủ đề chiếm nhiều
-  nội dung nhất. Nếu hòa, chọn chủ đề xuất hiện trước trong clause.
-- Đề xuất `OTHER` chỉ đứng một mình khi không có nhãn cụ thể phù hợp. Quy tắc này
-  chưa được thực thi trong code và cần N1/N2/N3 xác nhận trước khi thay validator.
-- Clause chỉ có heading vẫn nhận nhãn theo chủ đề heading nếu được đưa vào tập.
-  Không nhận role trong quá trình phân loại.
+##### 14.1. Số nhãn và nhãn chính
+Theo `OPEN_ISSUES_HANDLE_v4` §3.1 và prompt hiện hành:
+- Mặc định một nhãn; chỉ thêm nhãn phụ cho một câu/mệnh đề trọn vẹn có chủ đề
+  độc lập. Nhắc thoáng một từ khóa không đủ.
+- Từ một đến ba nhãn thuộc taxonomy, không trùng. Nhãn đầu là nhãn chính theo
+  chủ đề chiếm nhiều nội dung thực chất nhất; nếu hòa, chọn chủ đề xuất hiện trước.
+- `OTHER` chỉ dùng khi không nhãn cụ thể nào phù hợp và luôn đứng một mình.
+  Validator v05 đã từ chối `OTHER` đi với nhãn khác; adapter dùng đường retry
+  hiện hành. Không tự bỏ `OTHER` để sửa đầu ra.
+- Phân loại Clause không nhận role; không suy nhãn Risk hoặc severity từ nhãn Clause.
+- Eligibility loại các dòng tiêu đề độc lập khớp bộ lọc trước khi gọi Clause. Quy tắc gán theo tiêu đề của prompt chỉ áp dụng nếu đầu vào đã qua lọc và được gửi. Các dòng bị lọc nằm ngoài mẫu số C5.
 
-##### 14.2. Dữ liệu lịch sử một nhãn và phép đo
-`clauses_v06.csv` có một nhãn mỗi dòng và không tạo partition đầy đủ của
-`canonical_text`. Đề xuất cho M7: với clause dự đoán, tập nhãn vàng là hợp các nhãn
-của dòng `EXACT` có span giao nhau; bỏ `CONTEXT` khỏi chấm span; chấm theo cặp
-(clause, label), đồng thời báo riêng độ đúng nhãn chính và số nhãn trung bình.
-Quy tắc chuyển đổi này vẫn cần N2 xác nhận và không biến v06 thành gold segmentation
-hay gold đa nhãn đã adjudicate.
+##### 14.2. Dữ liệu lịch sử và M7
+- `clauses_v06.csv` có một nhãn mỗi dòng, không phải partition của canonical.
+  D1 ghim HDLD001–004 có 183 dòng nhãn, trong đó chín dòng `CONTEXT` không dùng
+  làm Gold exact để chấm nhãn theo span. Không đọc toàn bộ CSV hỗn hợp như D1.
+- Khi span dự đoán khác Gold, dùng greedy one-to-one với IoU ≥ 0,5 theo quyết định
+  hiện hành: xếp cặp theo IoU giảm dần, rồi `gold_start` tăng dần,
+  `predicted_start` tăng dần, cuối cùng original indices. Mỗi span chỉ ghép một lần.
+- Chấm các cặp (clause, label) sau alignment: nhãn thừa là FP, nhãn thiếu là FN;
+  báo Macro-F1 M7 theo ngưỡng support của cấu hình (mặc định ≥ 5 mẫu Gold/nhãn),
+  kèm nhãn dưới ngưỡng. Độ đúng nhãn chính và số nhãn trung bình/clause là chẩn đoán.
+- Mỗi dòng Gold được ghép tối đa một lần. Hai dòng Gold cùng span sẽ cạnh tranh cho cùng một dự đoán. Các nhãn đúng trên dòng Gold thứ hai vẫn có thể thành FP/FN. Xem biên nhận kiểm span để biết phạm vi D1 đã kiểm.
+- Bỏ đề xuất cũ lấy hợp tất cả nhãn của các span giao nhau làm M7. Containment
+  chỉ là chẩn đoán; không dùng để thay điểm chính thức.
+- Giữ nguyên báo cáo cũ với phương pháp, nguồn và prompt của lần đo. M7 D1
+  0,4999 dùng 198 dự đoán cũ với prompt v04; không gắn điểm này cho v05/#43.
+  Không biến v06 thành Gold đa nhãn đã adjudicate hoặc sửa Gold để hợp dự đoán.
 
-##### 14.3. Ba chủ đề cần N2/N3 thống nhất
-- Bảo mật/không cạnh tranh/SHTT của NLĐ: đề xuất nhãn chính
-  `EMPLOYEE_OBLIGATIONS_DISCIPLINE`; thêm `TERMINATION` chỉ khi clause nêu rõ
-  hậu quả hoặc điều kiện sau chấm dứt.
-- Giải quyết tranh chấp/luật áp dụng: đề xuất `OTHER`.
-- Bồi thường cho NLĐ: câu nêu nghĩa vụ NSDLĐ phải bồi thường →
-  `EMPLOYER_RIGHTS_OBLIGATIONS`; quyền chung của NLĐ không nêu chủ thể NSDLĐ rõ →
-  `OTHER`. Cần xác nhận cùng N3 và kiểm tra mẫu lịch sử.
+##### 14.3. Ba topic và phạm vi xác nhận
 
-##### 14.4. Sign-off và lịch sử sửa đổi
-| Vai trò | Nội dung | Trạng thái |
-|---|---|---|
-| N1 | Đề xuất OI-10 và ba ánh xạ chủ đề | Đã đề xuất; không thay cho duyệt |
-| N2 | Quy đổi dữ liệu v06/M7 và wording guideline | Chờ xác nhận |
-| N3 | Chủ đề bảo mật/không cạnh tranh và giao thoa risk taxonomy | Chờ xác nhận |
+Bảo mật/không cạnh tranh/SHTT của NLĐ dùng `EMPLOYEE_OBLIGATIONS_DISCIPLINE`. Chỉ thêm `TERMINATION` nếu clause tự nêu hậu quả hoặc điều kiện sau chấm dứt. N3 xác nhận nội dung tại OPEN_ISSUES_HANDLE_v4 §3.2.
+
+Nguyên văn hai quy tắc trong hồ sơ quyết định N2:
+
+**1. Giải quyết tranh chấp / luật áp dụng**
+
+Gán `OTHER` đứng riêng khi nội dung chính là cơ chế giải quyết tranh chấp hoặc luật áp dụng. Không thêm nhãn mới.
+
+Nếu nội dung chính là một quyền/nghĩa vụ đã có nhãn cụ thể, còn khiếu nại hoặc dẫn chiếu pháp luật chỉ là phần phụ, dùng nhãn cụ thể đó. Không gán theo từ khóa và không ghép `OTHER` với nhãn khác.
+
+**2. Quyền được bồi thường của NLĐ**
+
+Gán theo nội dung chính và chủ thể được xác định từ câu hoặc ngữ cảnh Điều/Mục trực tiếp:
+
+- NSDLĐ có nghĩa vụ bồi thường cho NLĐ → `EMPLOYER_RIGHTS_OBLIGATIONS`.
+- Quyền chung của NLĐ được bồi thường, chưa rõ nghĩa vụ NSDLĐ và không có nhãn cụ thể phù hợp → `OTHER`, kèm notes.
+- Nếu trọng tâm là chế độ tài chính hoặc hậu quả chấm dứt, áp dụng ranh giới `COMPENSATION_BENEFITS` hoặc `TERMINATION` hiện có.
+- Không suy thêm chủ thể khi nguồn chưa rõ; ca chưa rõ giữ `NEEDS_REVIEW`.
+
+Giữ nguyên 12 nhãn, định nghĩa code/prompt và Gold lịch sử. Đây là quyết định annotation Clause, không xác nhận rủi ro hay tính hợp pháp của điều khoản.
+
+**Ghi chú triển khai annotation mới, bổ sung ngày 05/12.** Với hai ý trọn vẹn, tách khi mỗi đoạn đủ nghĩa và có offset hợp lệ. Nếu không tách được, giữ nhãn cụ thể phù hợp cho đơn vị hiện có, ghi notes về ý tranh chấp và giữ NEEDS_REVIEW khi còn mơ hồ. Điều khoản gộp tranh chấp với thi hành hoặc số bản vẫn là OTHER nếu toàn bộ nội dung không có nhãn cụ thể phù hợp.
+
+Xét trọng tâm trước, chủ thể sau. Ví dụ tổng hợp: điều khoản quy định hậu quả trực tiếp của việc chấm dứt, có khoản bồi thường do NSDLĐ trả, dùng TERMINATION nếu hậu quả chấm dứt là trọng tâm. Một nghĩa vụ bồi thường chung mà NSDLĐ được xác định rõ dùng EMPLOYER_RIGHTS_OBLIGATIONS. Hai định nghĩa EMPLOYER_RIGHTS_OBLIGATIONS và OTHER có phần giao nhau về bồi thường, nên cần chủ thể, ngữ cảnh và notes. Ví dụ là minh họa, chưa có xác minh Gold exact cho tranh chấp hoặc nhánh bồi thường chung OTHER.
+
+Guideline cũ từng yêu cầu phối hợp N3 cho bồi thường. OPEN_ISSUES_HANDLE_v4 §3.2 giao N2 xác nhận hai topic này. N3 vẫn có vai trò ghi nhận freeze chung. Giữ một bộ nhãn thống nhất cho bảo mật, không tạo nhóm ngầm. Prompt v05 có quy tắc OTHER chung, còn hai ví dụ và hướng dẫn chi tiết nằm trong guideline. Gold tiếp tục theo policy đã được xác nhận trước đó cho đến khi có ghi nhận chung.
+
+##### 14.4. Điều kiện đóng và nguồn đối chiếu
+| Phần | Trạng thái |
+|---|---|
+| C1–C4b | Hồ sơ Pipeline ghi đã triển khai v05; code validator/prompt/alignment được đối chiếu trực tiếp trong lượt tài liệu này; không chạy lại suite cũ |
+| C5 | Chưa đo; cần tổng clause kiểm trước validator và số bị từ chối vì `OTHER` + nhãn khác, tách lần đầu/retry. Không suy từ schema cuối hay HTTP 429 |
+| C6 — phần guideline | N2 chốt nội dung ngày 06/12/2026. Nguồn M7 là OPEN_ISSUES_HANDLE_v4 §3.1.6. |
+| C6 — ghi nhận đóng freeze chung | Còn mở. |
+
+Nguồn ghim:
+- [Quyết định OI-10 §3](https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/e7b55d7e5e52ac52269d15e09b7d9c8f8ba6da31/docs/decisions/OPEN_ISSUES_HANDLE_v4.md)
+- [Hồ sơ freeze](https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/e7b55d7e5e52ac52269d15e09b7d9c8f8ba6da31/docs/CLAUSE_TAXONOMY_FREEZE.md)
+- [Validator và định nghĩa](https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/e7b55d7e5e52ac52269d15e09b7d9c8f8ba6da31/backend/app/clause/taxonomy.py)
+- [Prompt Clause](https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/e7b55d7e5e52ac52269d15e09b7d9c8f8ba6da31/backend/app/ai/prompts/clause_v1.py)
+- [Alignment](https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/e7b55d7e5e52ac52269d15e09b7d9c8f8ba6da31/ai_pipeline/evaluation/metrics/alignment.py)
 
 Changelog 2026-11-02: thêm liên kết provenance, tách rõ policy đang dùng với
 đề xuất OI-10; chưa thay nhãn, dữ liệu, BRD/SRS hay trạng thái MS-1.
+
+Changelog 2026-12-06: công bố hướng dẫn Dev của N2, gồm hai quy tắc ở §14.3,
+alignment M7 và điểm khác nhau giữa dữ liệu lịch sử với đầu vào Clause v05.
+C5 chưa đo và C6 còn mở.
