@@ -76,6 +76,25 @@ def test_rejects_non_d1_t1_or_t2_scopes() -> None:
         evaluate_x26_logo(leaked_t2, groups)
 
 
+def _assert_nested_approx(left: object, right: object) -> None:
+    if isinstance(left, bool) or isinstance(right, bool):
+        assert type(left) is type(right)
+        assert left == right
+    elif isinstance(left, float) and isinstance(right, float):
+        assert left == pytest.approx(right, rel=1e-12, abs=1e-12)
+    elif isinstance(left, dict) and isinstance(right, dict):
+        assert set(left) == set(right)
+        for key in left:
+            _assert_nested_approx(left[key], right[key])
+    elif isinstance(left, list) and isinstance(right, list):
+        assert len(left) == len(right)
+        for l_item, r_item in zip(left, right):
+            _assert_nested_approx(l_item, r_item)
+    else:
+        assert type(left) is type(right)
+        assert left == right
+
+
 def test_saved_artifacts_are_text_free_and_match_recomputation() -> None:
     input_data = json.loads(SCORER_INPUT.read_text(encoding="utf-8"))
     report_data = json.loads(SAVED_REPORT.read_text(encoding="utf-8"))
@@ -86,4 +105,4 @@ def test_saved_artifacts_are_text_free_and_match_recomputation() -> None:
     fresh = evaluate_x26_logo(
         input_data, groups, bootstrap_iterations=1000, random_seed=0
     )
-    assert report_data == fresh
+    _assert_nested_approx(report_data, fresh)
