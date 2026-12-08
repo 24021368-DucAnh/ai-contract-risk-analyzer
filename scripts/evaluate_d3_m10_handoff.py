@@ -35,7 +35,8 @@ class ClausePair:
 
 
 def _sha256_file(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    # Normalize CRLF -> LF so Windows core.autocrlf checkouts match LF MANIFEST digests.
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def _bootstrap_cluster_ci(
