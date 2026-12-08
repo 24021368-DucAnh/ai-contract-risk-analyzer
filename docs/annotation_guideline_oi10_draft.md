@@ -1,6 +1,6 @@
-**Annotation Guideline v1.0 — hướng dẫn Clause Dev, cập nhật 06/12/2026**
+**Annotation Guideline v1.0 — hướng dẫn Clause Dev & OI-10, cập nhật 08/12/2026**
 #### Trạng thái và phiên bản taxonomy
-§1–13 mô tả dữ liệu lịch sử một nhãn mỗi dòng. §14 là hướng dẫn N2 đã chốt cho review annotation Dev mới. Taxonomy dữ liệu là `clause_taxonomy_v03`. Revision prompt/validator là `v05`.
+§1–13 mô tả dữ liệu lịch sử một nhãn mỗi dòng. §14 là hướng dẫn OI-10 / Clause `v05` đã được **N1 + N2 đồng xác nhận ngày 08/12/2026** (trên nền bản công bố N2 ngày 06/12/2026). Taxonomy dữ liệu là `clause_taxonomy_v03`; revision prompt/validator là `v05`. Bản `docs/annotation_guideline.md` gốc được giữ nguyên byte-for-byte theo biên nhận đóng băng `data/releases/current_freeze_2026-11-06/manifest.json`.
 
 #### 1. Mục đích
 Tài liệu này quy định cách segment, chuẩn hóa tối thiểu, gán clause_type, review và QC dữ liệu hợp đồng lao động cho project AI Contract Risk Analyzer.
@@ -263,7 +263,7 @@ Ví dụ:
 Khi append một batch contract mới đã QC xong, tạo version processed mới (v04, v05, ...), sau đó cập nhật metadata/docs tương ứng.
 
 #### 14. Đối chiếu OI-10 với Pipeline hiện hành
-**N2 chốt nội dung guideline ngày 06/12/2026.** C5 chưa đo. Ghi nhận C6 và đóng OI-10 vẫn chờ xác nhận chung.
+**Ngày 08/12/2026: N1 + N2 (`Ngô Hoàng Nhật`, N1 kiêm nhiệm N2 kế thừa bản công bố N2 `1084c4d` ngày 06/12/2026) đồng xác nhận chốt phần N1+N2 của `OI-10` (§14.1–§14.3).** `C5` đã kiểm toán là `NOT_MEASURABLE` trên gói D1 đã lưu; đóng hoàn toàn `OI-10` (`CLOSED`) còn chờ chữ ký xác nhận §4 của N3 trên repo pipeline và quyết định chung về `C5`.
 
 ##### 14.1. Số nhãn và nhãn chính
 Theo `OPEN_ISSUES_HANDLE_v4` §3.1 và prompt hiện hành:
@@ -293,12 +293,15 @@ Theo `OPEN_ISSUES_HANDLE_v4` §3.1 và prompt hiện hành:
 - Giữ nguyên báo cáo cũ với phương pháp, nguồn và prompt của lần đo. M7 D1
   0,4999 dùng 198 dự đoán cũ với prompt v04; không gắn điểm này cho v05/#43.
   Không biến v06 thành Gold đa nhãn đã adjudicate hoặc sửa Gold để hợp dự đoán.
+- Bản đo offline D1 `v05` ngày `08/12/2026` lưu tại `docs/N2_MS3_EVAL_RECEIPT_2026-12-08.md` (`174` span Gold `EXACT` trên `HDLD001–004`, `178` dự đoán): Macro-F1 `0.655349` (`min_support=5`, 12 nhãn), Micro-F1 `0.668478` (`TP=123, FP=71, FN=51`), Primary Accuracy `0.695402` (`121/174`), kèm kết quả X-26 Leave-One-Group-Out theo `similarity_group` (`SIM_A`, `SIM_B`, `SIM_C`). Số đo này dùng prompt `v05` và không so trực tiếp với báo cáo `v04`.
 
 ##### 14.3. Ba topic và phạm vi xác nhận
 
-Bảo mật/không cạnh tranh/SHTT của NLĐ dùng `EMPLOYEE_OBLIGATIONS_DISCIPLINE`. Chỉ thêm `TERMINATION` nếu clause tự nêu hậu quả hoặc điều kiện sau chấm dứt. N3 xác nhận nội dung tại OPEN_ISSUES_HANDLE_v4 §3.2.
+**N1 + N2 đã đồng xác nhận chốt cả 3 topic ngày 08/12/2026** (khớp quyết định kỹ thuật của N3 tại `OPEN_ISSUES_HANDLE_v4.md` §3.2 cho nhóm bảo mật/không cạnh tranh/SHTT).
 
-Nguyên văn hai quy tắc trong hồ sơ quyết định N2:
+Bảo mật/không cạnh tranh/SHTT của NLĐ dùng `EMPLOYEE_OBLIGATIONS_DISCIPLINE`. Chỉ thêm `TERMINATION` nếu clause tự nêu hậu quả hoặc điều kiện sau chấm dứt. N3 xác nhận nội dung tại `OPEN_ISSUES_HANDLE_v4` §3.2.
+
+Nguyên văn hai quy tắc trong hồ sơ quyết định N1 + N2:
 
 **1. Giải quyết tranh chấp / luật áp dụng**
 
@@ -323,15 +326,20 @@ Xét trọng tâm trước, chủ thể sau. Ví dụ tổng hợp: điều kho�
 
 Guideline cũ từng yêu cầu phối hợp N3 cho bồi thường. OPEN_ISSUES_HANDLE_v4 §3.2 giao N2 xác nhận hai topic này. N3 vẫn có vai trò ghi nhận freeze chung. Giữ một bộ nhãn thống nhất cho bảo mật, không tạo nhóm ngầm. Prompt v05 có quy tắc OTHER chung, còn hai ví dụ và hướng dẫn chi tiết nằm trong guideline. Gold tiếp tục theo policy đã được xác nhận trước đó cho đến khi có ghi nhận chung.
 
+**Đối chiếu mẫu D1 đã kiểm (08/12/2026):**
+- Mẫu `HDLD004_C027` (`data/processed/clauses_v06.csv`, `clause_type = OTHER`, `offset_quality = CONTEXT`): `"- Về bồi thường thiệt hại theo thỏa thuận trong hợp đồng lao động: …"` — phát biểu quyền bồi thường chung của NLĐ, chưa nêu rõ chủ thể nghĩa vụ NSDLĐ → giữ `OTHER` kèm `notes`, khớp nhất quán với quy tắc chủ thể ở trên.
+- Mẫu điều khoản thi hành/dẫn chiếu chung trên D1 (`HDLD003_C057`, `HDLD004_C042`) → `OTHER` đứng một mình.
+
 ##### 14.4. Điều kiện đóng và nguồn đối chiếu
 | Phần | Trạng thái |
 |---|---|
-| C1–C4b | Hồ sơ Pipeline ghi đã triển khai v05; code validator/prompt/alignment được đối chiếu trực tiếp trong lượt tài liệu này; không chạy lại suite cũ |
-| C5 | Chưa đo; cần tổng clause kiểm trước validator và số bị từ chối vì `OTHER` + nhãn khác, tách lần đầu/retry. Không suy từ schema cuối hay HTTP 429 |
-| C6 — phần guideline | N2 chốt nội dung ngày 06/12/2026. Nguồn M7 là OPEN_ISSUES_HANDLE_v4 §3.1.6. |
-| C6 — ghi nhận đóng freeze chung | Còn mở. |
+| C1–C4b | Đã triển khai ở `v05` và khóa bằng unit test trên repo pipeline (`validate_labels`, prompt `clause_v1`, `greedy_align_spans` `IoU ≥ 0.5`, `clause_span_scoring.py`). |
+| C5 | **`NOT_MEASURABLE` (kiểm toán 08/12/2026):** lượt 1 (`num_predict=768`) ghi nhận `0/138` trường hợp `OTHER` trộn nhãn khác ở 10 batch hợp lệ, nhưng 2 batch `HDLD002_B2` & `HDLD003_B2` (40 clause) lỗi parse JSON và không lưu raw HTTP body; lượt `RECOVERY2` (`0/40` mixed-`OTHER`) dùng `num_predict=2048` (`848` & `788` token) nên không gộp vào C5 lượt đầu (xem `docs/N2_MS3_EVAL_RECEIPT_2026-12-08.md`). |
+| C6 — phần guideline & xác nhận N1+N2 | **Đã chốt:** N2 công bố ngày `06/12/2026`; N1 + N2 (`Ngô Hoàng Nhật`, N1 kiêm nhiệm N2) đồng xác nhận §14.1–§14.3 và kiểm mẫu `HDLD004_C027` ngày `08/12/2026`. Nguồn M7 là `OPEN_ISSUES_HANDLE_v4` §3.1.6. |
+| C6 — ghi nhận đóng freeze chung (`OI-10 CLOSED`) | **Còn mở:** chờ N3 ký bảng §4 `CLAUSE_TAXONOMY_FREEZE.md` (N3 đã chốt kỹ thuật tại `OPEN_ISSUES_HANDLE_v4` §3.2) và quyết định chung về `C5`. |
 
 Nguồn ghim:
+- [Biên nhận đánh giá D1 M7 / X-26 / C5 (08/12/2026)](N2_MS3_EVAL_RECEIPT_2026-12-08.md)
 - [Quyết định OI-10 §3](https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/e7b55d7e5e52ac52269d15e09b7d9c8f8ba6da31/docs/decisions/OPEN_ISSUES_HANDLE_v4.md)
 - [Hồ sơ freeze](https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/e7b55d7e5e52ac52269d15e09b7d9c8f8ba6da31/docs/CLAUSE_TAXONOMY_FREEZE.md)
 - [Validator và định nghĩa](https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/e7b55d7e5e52ac52269d15e09b7d9c8f8ba6da31/backend/app/clause/taxonomy.py)
@@ -344,3 +352,9 @@ Changelog 2026-11-02: thêm liên kết provenance, tách rõ policy đang dùng
 Changelog 2026-12-06: công bố hướng dẫn Dev của N2, gồm hai quy tắc ở §14.3,
 alignment M7 và điểm khác nhau giữa dữ liệu lịch sử với đầu vào Clause v05.
 C5 chưa đo và C6 còn mở.
+
+Changelog 2026-12-08: N1 + N2 (`Ngô Hoàng Nhật`, N1 kiêm nhiệm N2) đồng xác nhận
+chốt phần N1+N2 của OI-10 (§14.1–§14.3), ghi kết quả đối chiếu mẫu `HDLD004_C027`,
+cập nhật số đo D1 `v05` và kiểm toán `C5 = NOT_MEASURABLE`; giữ nguyên
+`docs/annotation_guideline.md` theo hash đóng băng `current_freeze_2026-11-06`.
+Chờ N3 ký đóng §4 `CLAUSE_TAXONOMY_FREEZE.md` trước khi đánh dấu `OI-10 CLOSED`.
