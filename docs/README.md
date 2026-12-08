@@ -7,7 +7,8 @@ Các báo cáo theo mốc nằm trong archive để không lẫn với hướng 
 
 - [data_sources.md](data_sources.md): nguồn hợp đồng, ID HDLD/SRC/SIM và trạng thái nhận dữ liệu.
 - [dataset_schema.md](dataset_schema.md): cấu trúc thư mục, schema CSV, version và split.
-- [annotation_guideline.md](annotation_guideline.md): quy tắc tách/gán nhãn, cần đọc trước annotate.
+- [annotation_guideline.md](annotation_guideline.md): quy tắc tách/gán nhãn, cần đọc trước annotate (giữ nguyên hash theo `current_freeze_2026-11-06`).
+- [annotation_guideline_oi10_draft.md](annotation_guideline_oi10_draft.md): phụ lục hướng dẫn Clause `v05` & chính sách đa nhãn `OI-10` đã được N1 + N2 đồng xác nhận chốt ngày 08/12/2026 (chờ N3 ký đóng freeze chung).
 - [clause_taxonomy_v03.md](clause_taxonomy_v03.md): định nghĩa 12 nhãn đang dùng.
 - [HIGHLIGHT_HANDOFF.md](HIGHLIGHT_HANDOFF.md): offset, EXACT/CONTEXT và bàn giao highlight.
 
