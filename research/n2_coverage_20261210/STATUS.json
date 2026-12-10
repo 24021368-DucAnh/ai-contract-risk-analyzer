@@ -1,6 +1,6 @@
 {
   "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_4",
-  "state": "TASKS_1_4_PREPARATION_COMPLETE_FRESH_TECHNICAL_REVIEW_PENDING_HUMAN_LEGAL_REVIEW_PENDING",
+  "state": "TASKS_1_4_TECHNICAL_PREPARATION_COMPLETE_HUMAN_LEGAL_REVIEW_PENDING",
   "authorized_tasks": [
     1,
     2,
@@ -67,6 +67,22 @@
     "human_legal_review": "PENDING",
     "current_gold_support": "UNKNOWN_NOT_RECOUNTED",
     "matrix_snapshot_unchanged": true,
-    "runtime_authorized": false
+    "runtime_authorized": false,
+    "technical_review": {
+      "type": "FRESH_AI_TECHNICAL_REVIEW",
+      "reviewed_commit": "c229842",
+      "Critical": 0,
+      "Important": 5,
+      "Minor": 2,
+      "author_regraded_minor_to_important": 2,
+      "single_fix_pass": true,
+      "targeted_fixes_verified_by_author": true,
+      "fresh_reviewer_rereviewed_fixes": false,
+      "legal_acceptance": false
+    },
+    "completed_preparation_date": "2026-12-11",
+    "research_cutoff": "2026-12-10",
+    "new_selected_scope_source": "L44 signed2page resolution for new finding only",
+    "remaining_legal_and_source_gaps": "See STEP34_README, PACK_COVERAGE and P0_CITATION_TRACE; tasks5-9 NOT_STARTED"
   }
 }

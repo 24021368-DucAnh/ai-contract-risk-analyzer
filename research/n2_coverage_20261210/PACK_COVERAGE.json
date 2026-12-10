@@ -56,12 +56,23 @@
       "inherited_reference_policy": "Kept at baseline5ab9527; no source audit/model/test reruns",
       "open_gaps": [
         "35/36/41 kế thừa corpus chưa tái audit",
+        "BR015 runtime citation HOLD",
+        "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026",
+        "40 consequences versus41;125(3) dismissal grounds/context only inherited metadata; no new adjudication or source audit, HOLD preserved",
+        "35/36/41 kế thừa corpus chưa tái audit",
         "46–48 ngoài lần bổ sung; không chốt trợ cấp hay thời hạn quyết toán",
         "BR015 runtime citation HOLD",
         "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
       ],
       "legal_review": "PENDING",
-      "runtime": "OFF"
+      "runtime": "OFF",
+      "inherited_disposition_ref": "INHERITED_PROVISION_DISPOSITIONS.jsonl:termination",
+      "inherited_citation_ids_added": [
+        "BLLD2019:art40:cl1",
+        "BLLD2019:art40:cl2",
+        "BLLD2019:art40:cl3",
+        "BLLD2019:art125:cl3"
+      ]
     },
     {
       "pack": "working_time_leave",
@@ -120,7 +131,8 @@
         "ngưỡng tối thiểu liên quan ND293 chỉ tham chiếu/HOLD"
       ],
       "legal_review": "PENDING",
-      "runtime": "OFF"
+      "runtime": "OFF",
+      "inherited_disposition_ref": "INHERITED_PROVISION_DISPOSITIONS.jsonl:pay_and_benefits"
     },
     {
       "pack": "training_and_discipline",
@@ -151,7 +163,8 @@
         "NĐ129/128 thẩm quyền và sửa NĐ145 chưa đối chiếu điều-khoản; không cố định cơ quan cũ"
       ],
       "legal_review": "PENDING",
-      "runtime": "OFF"
+      "runtime": "OFF",
+      "inherited_disposition_ref": "INHERITED_PROVISION_DISPOSITIONS.jsonl:training_and_discipline"
     }
   ],
   "untouched_matrix": "RISK_COVERAGE.csv remains the original authorizedDev191 snapshot; new candidate does not change its SOURCE_STATUS",

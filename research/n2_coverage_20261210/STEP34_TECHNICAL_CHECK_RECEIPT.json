@@ -1,6 +1,6 @@
 {
   "scope": "NEW_STEP3_4_ARTIFACT_CHECK_ONLY_NOT_LEGAL_OR_MODEL_QA",
-  "client_date": "2026-12-10",
+  "client_date": "2026-12-11",
   "all_passed": true,
   "checks": [
     "48 unique source IDs",
@@ -263,17 +263,21 @@
   "model_calls": 0,
   "legal_acceptance": false,
   "inputs": {
-    "LEGAL_SOURCES.csv": "f4899fd5cf84dba997435a5841874e8b63df837d98d407b0c1308769ebdf1b0f",
-    "LEGAL_LINEAGE.csv": "9a68178781828c1139522ca5a08fe8c619a276ddaf53f708678e40c7d905f6b3",
-    "APPLICABILITY_CASES.jsonl": "aebf36bd58dc90a74c3907aa96e3476a511ace205c2d04aa072a0279ae420906",
+    "LEGAL_SOURCES.csv": "3e460996b4149f5d022628d7d3120bac7e5eb501608f86c03c104b7c69602c3e",
+    "LEGAL_LINEAGE.csv": "da888c47bb581597bc085c660b605f3541eb0559d6ee83134cf6421e7fff3d25",
+    "LEGAL_SPECIAL_MEASURES.jsonl": "e031237dfa0f5d9afccc756cc9bc568566bbef8cbf8ef532693ea4a1e336d282",
+    "APPLICABILITY_CASES.jsonl": "d8e93f1be5ca2595d97e064aa62b1975f825729a18791bd2adad2f0db8cbdd09",
     "P0_CITATION_TRACE.csv": "8a657c81e4831f591cebd06b6d8da8922aca76da4a9e222690eae35c0f623df9",
+    "INHERITED_PROVISION_DISPOSITIONS.jsonl": "df4df43a5af2d9675b1a25e788b0d14390215850a4d165d09528290cbd0bca30",
     "rules\\term_and_changes.jsonl": "2d5521f6ef2d1703963b859aed3951b5a87086e363243c4341e991af3d07b3e5",
-    "rules\\termination.jsonl": "5b813df580ff479c0e1d33b975c42725e6f5bd0f3caf5b97d687947037760975",
+    "rules\\termination.jsonl": "8d5836c858c121d04aa15b1d949f993132a399e72a8c6ea131febbcbdd44eef1",
     "rules\\working_time_leave.jsonl": "8490885557b6877975aa163e5eb321b1343b9a1325bee4126fd846f3327e8cc6",
     "rules\\pay_and_benefits.jsonl": "7c01efdd3321af11b49e69b3a7309db11c086f97ae8fd66e4cebea8577431797",
     "rules\\training_and_discipline.jsonl": "13d2de3ac08ec994c0239130d3cf22dedb12a324812f8def84f18d0f1c2ebb3c",
-    "rules\\SYNTHETIC_REVIEW_CASES.jsonl": "d3f6c94bf2c291d72845240bafbf62551ac007a9e686867e21087ad5cc88cbf7",
+    "rules\\SYNTHETIC_REVIEW_CASES.jsonl": "e2a7d1576496fb02638e07eb1536bed1d152c7039b90104c81404ed49c000e76",
     "corpus_candidate\\manifest.yaml": "88d59e8b922bcd27e933e4a17fee3eee41b39ff2dca6bd8baa450c7440998675",
-    "corpus_candidate\\PROVENANCE.jsonl": "49c8a3420e451635192f692403df32d09b971ac9cddc9194b374cebdb3fc4abf"
-  }
+    "corpus_candidate\\PROVENANCE.jsonl": "49c8a3420e451635192f692403df32d09b971ac9cddc9194b374cebdb3fc4abf",
+    "source_packs\\NQ44_SELECTED_SCOPE_RECEIPT.json": "b8f675be642e701dc930749049e2a93e829a1bc0ccfa0fbfe01c8a58f739e445"
+  },
+  "research_cutoff": "2026-12-10"
 }
