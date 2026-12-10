@@ -1,0 +1,45 @@
+{
+  "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_2",
+  "state": "PREPARED_PENDING_TECHNICAL_REVIEW",
+  "authorized_tasks": [
+    1,
+    2
+  ],
+  "tasks": {
+    "1": "PREPARED_PENDING_TECHNICAL_REVIEW",
+    "2": "PREPARED_PENDING_TECHNICAL_REVIEW",
+    "3_to_9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN"
+  },
+  "data_branch": "n2/law-coverage-20261210",
+  "baseline_data_commit": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
+  "baseline_pipeline_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+  "matrix": {
+    "rows": 26,
+    "risk_labels": 21,
+    "all_rows_review_pending": true,
+    "current_gold_support": "UNKNOWN_NOT_RECOUNTED",
+    "priority_rows": {
+      "P0": 20,
+      "P1": 6
+    }
+  },
+  "holds": {
+    "HOLD_RUNTIME": 16,
+    "ATVSLD_HOLD_REPRODUCIBILITY": 2,
+    "BR011_BR015_runtime_citation": "HOLD",
+    "C5": "INCOMPLETE_FIRST_ATTEMPT",
+    "C6": "OPEN",
+    "X25": "PENDING_INDEPENDENT_SIGNOFF",
+    "ND293_runtime": "EXCLUDED"
+  },
+  "legal_acceptance": false,
+  "new_human_signatures": false,
+  "runtime_changed": false,
+  "new_model_requests": 0,
+  "D1_scorer_runs": 0,
+  "D3_runs": 0,
+  "T1_T2_opened": false,
+  "old_test_suites_rerun": false,
+  "pushed": false,
+  "merged": false
+}
