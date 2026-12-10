@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-11",
+  "base_data_commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+  "inputs": [
+    {
+      "repo": "Data",
+      "commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+      "path": "research/n2_coverage_20261210/rules/SYNTHETIC_REVIEW_CASES.jsonl",
+      "git_blob_sha256": "e2a7d1576496fb02638e07eb1536bed1d152c7039b90104c81404ed49c000e76",
+      "checkout_sha256": "e2a7d1576496fb02638e07eb1536bed1d152c7039b90104c81404ed49c000e76",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Data",
+      "commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+      "path": "research/n2_coverage_20261210/RISK_COVERAGE.csv",
+      "git_blob_sha256": "232ee2ec917d6e72b4826e301fc1a499c371e2d8fa81a9a6cc095bc29febb3e5",
+      "checkout_sha256": "232ee2ec917d6e72b4826e301fc1a499c371e2d8fa81a9a6cc095bc29febb3e5",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Data",
+      "commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+      "path": "docs/data_sources.md",
+      "git_blob_sha256": "480427b3ee9ec0e12a888f003d815a5f78379c18fc839b462566fe103400a5ac",
+      "checkout_sha256": "480427b3ee9ec0e12a888f003d815a5f78379c18fc839b462566fe103400a5ac",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Data",
+      "commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+      "path": "docs/CONTRACT_SOURCE_HOLDER_REQUEST_AND_REVIEW.md",
+      "git_blob_sha256": "d612e23cb6e6d46c370d951f231937110c46948b7e41c9ecd2d0c0aee18e1da6",
+      "checkout_sha256": "d612e23cb6e6d46c370d951f231937110c46948b7e41c9ecd2d0c0aee18e1da6",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Data",
+      "commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+      "path": "docs/annotation_guideline.md",
+      "git_blob_sha256": "ec86c083e8f38c801662ef7b7ec5a5352385f911439a2f642c32bb6349ca8278",
+      "checkout_sha256": "ec86c083e8f38c801662ef7b7ec5a5352385f911439a2f642c32bb6349ca8278",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "review/n2_20261208/guideline/annotation_guideline_n2_review_20261208.md",
+      "git_blob_sha256": "11f1e32d94a50e3a83720c2ec2d0f4e3b53f6fd35661b71df60fe31ccfdaccbf",
+      "checkout_sha256": "11f1e32d94a50e3a83720c2ec2d0f4e3b53f6fd35661b71df60fe31ccfdaccbf",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "backend/app/clause/taxonomy.py",
+      "git_blob_sha256": "68d3a7bceab0a49b68c89c2c5dd227bf6a3b1626bb8b2b1ce3b923add33268e8",
+      "checkout_sha256": "1cb85bd09442103600954da0095237bed08c9e1614a853282296f11542147f65",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "backend/app/risk/taxonomy.py",
+      "git_blob_sha256": "bee13e05c7741da382fc935aff3a5882360c8bd6e99751b1488eb16f932219c7",
+      "checkout_sha256": "dd417703682b7f46411a7e70659c0f90922a353793a93ab77591e81747d782c8",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "docs/splitted_docs/TDD/19_18-evaluation-harness-va-gold-format.md",
+      "git_blob_sha256": "ae75137faf6d4db572c6339ecc2d2f79345612ffcf02a37b8dd9d333de6e5d7c",
+      "checkout_sha256": "d54f74cb69dc0e60ee13386498e35d2b63720a9c2fae68938297e9e07e043fd1",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Source/protocol/metadata only; not contract or locked-set content"
+    }
+  ],
+  "old_audits_or_scorers_rerun": false
+}

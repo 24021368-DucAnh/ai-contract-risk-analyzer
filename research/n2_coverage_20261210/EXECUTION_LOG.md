@@ -33,3 +33,11 @@ Final review on c229842:0Critical/5Important/2Minor. Regrade missing commonBHYTd
 Final: fixed checkout bytes, temporal stages, relation typing, inherited40/125(3), hardnegative facts, BHYTdate and canonicalIDs/types — new targeted regressions observed RED before this single fix pass. No old suites/models.
 Ruling: declined-to-judge legal acceptance, completeness of later amendments, realfamily/splits, Gold quality and runtime accuracy remain UNKNOWN/PENDING because no authority/evidence was granted; draft preparation makes no such claims. Cost: no legal/runtime readiness claim.
 Final fix verification11/12:all4 new regression groupsGREEN and244artifactchecksPASS after onefixpass; byte-filter check bindsWindowscheckout tolocal/source hashes. ReceiptFIX_CHECK_RECEIPT. No fresh rereview claimed. Task3–4 technical preparation complete, legal/source applicability gaps remain pending; tasks5–9NOT_STARTED. AllHOLD unchanged, no runtime/push/merge.
+
+## Authorized continuation2026-12-11 — tasks5–6
+User authorized5–6 only; BASE1d6c710, Data main34dea22 and Pipeline5ab9527 verified. No old tasks repeated.
+Ruling: only reuse the88project-authored synthetic vignettes under the user-authorized local preparation scope; accept no new real/publictemplate contracts without source-specific rights. Cost: zero new real-contract intake and no representative-contract coverage claim.
+Ruling: group the entire shared P0 authoring packet as one conservative family, retain22rulegroups only as strata, assign no dataset split and mark overlap with closed setsUNKNOWN. Cost: cannot use this packet as an independent held-out estimate.
+Ruling: prepare candidate metadata and protocol, not labels/spans/human decisions; old Gold/RC02 never opened. Cost: zero confirmed new Gold and human work still pending.
+Task5: preparation complete within local rights scope — one synthetic collection, conservative family and unassigned split; zero new real intake. Missing external permissions stay pending, not accepted.
+Task6: protocol and provisional88case index prepared; decisions header-only, support grid distinguishes intent from confirmed Gold. New360metadata/provenance checks pass, no old tests/models. Next: fresh technical review, not legal approval.

@@ -10,3 +10,6 @@ NhánhData riêng n2/law-coverage-20261210, base34dea22. Checkoutthưa docs/rese
 
 ## Tiếp tục bước3–4 đã được giao
 Đoạn trên là trạng thái lịch sử bước1–2, được giữ để không viết lại bằng chứng. ĐọcSTEP34_README.md vàSTATUS.json cho trạng thái mới; candidate ởresearch không thay corpus được phép.
+
+## Tiếp tục bước5–6,11/12/2026
+Userđãgiaobước5–6; cácđoạnkhônglàmbước3–9ởtrên/SCOPElàtrạngtháilịchsử. ĐọcSTEP56_README vàSTATUSchoủyquyền/trạngtháimới; chưa cóannotation/Goldaccepted/runtime.

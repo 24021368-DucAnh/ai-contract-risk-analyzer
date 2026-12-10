@@ -1,0 +1,30 @@
+{
+  "scope": "PREPARATION_ONLY_NOT_COMPLETED_GOLD",
+  "source_collections": 1,
+  "synthetic_review_vignettes_indexed": 88,
+  "conservative_authoring_families": 1,
+  "new_accepted_real_contracts": 0,
+  "new_confirmed_gold": 0,
+  "annotation_decision_rows": 0,
+  "human_slots_assigned": 0,
+  "tasks": {
+    "5": "REGISTER_AND_SPLIT_PROPOSAL_PREPARED_AVAILABLE_LOCAL_RIGHTS_SCOPE_ONLY",
+    "6": "PROTOCOL_AND_PROVISIONAL_INDEX_PREPARED_HUMAN_ANNOTATION_NOT_STARTED"
+  },
+  "real_intake_status": "NO_SOURCE_WITH_NEW_PERMISSION_IN_THIS_PACKET_DO_NOT_INGEST",
+  "full_contract_context": "NOT_AVAILABLE_FOR_VIGNETTES",
+  "rights_scope": "LOCAL_METADATA_AND_PROTOCOL_REVIEW_ONLY",
+  "old_gold_current_support": "UNKNOWN_NOT_READ",
+  "closed_set_overlap": "UNKNOWN_NOT_CHECKED",
+  "legal_signoff": false,
+  "gold_promotion": false,
+  "next_dependencies": [
+    "Source-specific permission and privacy review for any real document",
+    "Human A/B and legal adjudicator designated with actual evidence",
+    "Complete facts/context and correct law/provision versions",
+    "Authorized new family metadata check without opening old closed sets"
+  ],
+  "tasks7_to9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN",
+  "runtime_changed": false,
+  "model_calls": 0
+}

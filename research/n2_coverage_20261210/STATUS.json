@@ -1,18 +1,22 @@
 {
-  "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_4",
-  "state": "TASKS_1_4_TECHNICAL_PREPARATION_COMPLETE_HUMAN_LEGAL_REVIEW_PENDING",
+  "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_6",
+  "state": "TASKS_5_6_DRAFT_PREPARED_PENDING_NEW_CHECK_AND_TECHNICAL_REVIEW",
   "authorized_tasks": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
   ],
   "tasks": {
     "1": "PREPARATION_COMPLETE_NOT_PRODUCT_SCOPE_APPROVAL",
     "2": "PREPARATION_COMPLETE_NOT_LEGAL_OR_GOLD_ACCEPTANCE",
     "3": "TECHNICAL_REGISTRY_PREPARATION_COMPLETE_LEGAL_REVIEW_PENDING",
     "4": "DRAFT_SOURCE_PACK_PREPARATION_COMPLETE_LEGAL_AND_APPLICABILITY_REVIEW_PENDING",
-    "5_to_9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN"
+    "5": "DRAFT_RIGHTS_REGISTER_AND_SPLIT_PROPOSAL_PREPARED",
+    "6": "DRAFT_PROTOCOL_AND_PROVISIONAL_INDEX_PREPARED_NO_ANNOTATION",
+    "7_to_9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN"
   },
   "data_branch": "n2/law-coverage-20261210",
   "baseline_data_commit": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
@@ -84,5 +88,19 @@
     "research_cutoff": "2026-12-10",
     "new_selected_scope_source": "L44 signed2page resolution for new finding only",
     "remaining_legal_and_source_gaps": "See STEP34_README, PACK_COVERAGE and P0_CITATION_TRACE; tasks5-9 NOT_STARTED"
+  },
+  "step56": {
+    "base_commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+    "synthetic_vignettes_reused_not_regenerated": 88,
+    "source_collections": 1,
+    "conservative_root_families": 1,
+    "new_real_contracts": 0,
+    "new_confirmed_gold": 0,
+    "annotation_decisions": 0,
+    "current_old_gold_support": "UNKNOWN_NOT_OPENED",
+    "scope": "LOCAL_METADATA_PROTOCOL_ONLY",
+    "runtime_authorized": false,
+    "human_legal_review": "PENDING",
+    "closed_set_overlap": "UNKNOWN_NOT_CHECKED"
   }
 }
