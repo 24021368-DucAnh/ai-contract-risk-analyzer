@@ -26,5 +26,11 @@
   ],
   "tasks7_to9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN",
   "runtime_changed": false,
-  "model_calls": 0
+  "model_calls": 0,
+  "annotation_task_rows": 0,
+  "canonical_vignette_text_hashes": 88,
+  "blind_views_created": 0,
+  "isolated_submission_channels_created": 0,
+  "initial_decision_freezing_done": false,
+  "review_limitation": "Future human annotation still requires permission, task assignment, isolated channels and actual evidence; current artifacts are schema/protocol only"
 }

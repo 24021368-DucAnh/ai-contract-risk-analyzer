@@ -305,6 +305,8 @@
     "Pinned metadata/source input backend/app/clause/taxonomy.py",
     "Pinned metadata/source input backend/app/risk/taxonomy.py",
     "Pinned metadata/source input docs/splitted_docs/TDD/19_18-evaluation-harness-va-gold-format.md",
+    "Pinned metadata/source input docs/splitted_docs/RISK_TAXO/02_quy-trinh-gan-nhan-theo-vai-tro-cua-phien.md",
+    "Pinned metadata/source input docs/splitted_docs/TDD/16_15-risk-analysis-citation-validation-va-assembly.md",
     "HOLDs all unchanged",
     "No runtime/heldout/model/scorer/remote work",
     "Onlytasks5–6 new authorization",
@@ -360,6 +362,7 @@
     "New artifact LF UTF8 REVIEWER_ROLES.json",
     "New artifact LF UTF8 GOLD_CANDIDATE_INDEX.csv",
     "New artifact LF UTF8 ANNOTATOR_DECISIONS.csv",
+    "New artifact LF UTF8 ANNOTATION_TASKS.csv",
     "New artifact LF UTF8 ANNOTATION_SUPPORT.csv",
     "New artifact LF UTF8 ANNOTATION_READINESS.json",
     "New artifact LF UTF8 STEP56_INPUT_RECEIPTS.json",
@@ -387,13 +390,14 @@
     "SOURCE_REUSE_DECISIONS.csv": "ffe1a21cf15735499db3603dc7c65e05eb91084d19a4a06172caf225b812aa9e",
     "INTAKE_REQUIREMENTS.md": "d0ed6c2adc1330c27b75f9b54de70b4a906416c8a6167b9adcf11895a15e5816",
     "SPLIT_PLAN.md": "dcd696f5d19c27ad8333766ffbd2ef2cc041e249d0a027c7f7d0517e889244d1",
-    "ANNOTATION_PROTOCOL.md": "10e61ddda9081a2a90c0bcd29fcebd84a0c57255bd7b211b0734d9bce8309bc0",
+    "ANNOTATION_PROTOCOL.md": "800471a6a3a8491b77d2a6abfd0065c00869d7cdfa15ca613cbfe9353864d282",
     "REVIEWER_ROLES.json": "ff33e0ddf7753ca876a0268c56f938fa15c5b784230dec05a229094fdf2f0a18",
-    "GOLD_CANDIDATE_INDEX.csv": "510b7afde926248c9ef06ec8a721a7314d4d39f153bdbd1d8d0c5968d6b62846",
-    "ANNOTATOR_DECISIONS.csv": "fae474b09754187b90e3c0a24d349f6d38b68d155bda8e6fb153d6eb50be3302",
+    "GOLD_CANDIDATE_INDEX.csv": "6816869a4ede281216c4d82b97d79a8b9972cce8ba26404a7f14928a56c9573b",
+    "ANNOTATOR_DECISIONS.csv": "73fc2949f6fa0b2a0a35a31749b0bd554d82d9ba8ccc9b8d54235ea06b9d73a2",
+    "ANNOTATION_TASKS.csv": "db8532a1521a34e3b98f2a3ecce72ddf8b47fbcf93640007aa97303b98e01097",
     "ANNOTATION_SUPPORT.csv": "dd1f2c40f00fc17b553e749508c4a2c3ad91d38fb42bd0744b5b968d94eeef00",
-    "ANNOTATION_READINESS.json": "81e0c6a284f97ab7a5c9f9a117013f92e29c894c36c99e8ffc4955eaf4d3dcba",
-    "STEP56_INPUT_RECEIPTS.json": "2b32f95974bc11fac6b92db6907598e062b2ebc18fc9c9a6fd13a821885448cf",
-    "STEP56_README.md": "1673b02def3d2277ff0665b5fe3982435cbafcd87852556f3734fa208927ffd3"
+    "ANNOTATION_READINESS.json": "3ae2185c0c3ba97167469214b7a65b7383a649e3bb1cd28167fb65aeb4d72437",
+    "STEP56_INPUT_RECEIPTS.json": "3ef8d98b51dca622569140db8071478790a8395b46f5688ae46ae754310bfde8",
+    "STEP56_README.md": "7ca0f38f1a3936439f5f5bb482155febb767db1cb7eddabeb86797bbafd77a95"
   }
 }

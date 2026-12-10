@@ -9,3 +9,5 @@ Chỉ dùng lại 88 vignette giả do dự án tạo ở bước 4 để lập 
 Quyền hiện có là ủy quyền của người dùng cho chuẩn bị metadata/protocol cục bộ, không phải giấy phép bên thứ ba hoặc quyền đưa vignette vào Gold/model. Quyền/phê duyệt ngoài phạm vi chưa kiểm thì giữ chờ; không khẳng định toàn project thiếu quyền.
 
 Bước 5–6 hoàn tất phần chuẩn bị trong phạm vi đủ căn cứ. Annotation, phân xử, pháp lý và dataset release chưa thực hiện. Chưa chia Dev/test hoặc chứng minh không trùng T1/T2. Giữ mọi HOLD, Gold gốc, RC02, main và runtime. Chưa push, merge hoặc gửi ai. Bước 7–9 chưa được giao.
+
+Sau review: `ANNOTATION_TASKS.csv` chỉ có schema, chưa phân công; index ghim thêm hash chuỗi scenario, chưa gán clause/span. Protocol quy định cùng role, ưu tiên basis, citation trống khi thiếu bằng chứng, anchor nguồn/view và hai kênh nộp tách biệt trước khi khóa/hợp nhất. Chưa tạo view mù hoặc kênh nộp thực tế.

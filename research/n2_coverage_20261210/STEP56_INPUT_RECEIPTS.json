@@ -82,6 +82,24 @@
       "checkout_sha256": "d54f74cb69dc0e60ee13386498e35d2b63720a9c2fae68938297e9e07e043fd1",
       "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
       "use": "Source/protocol/metadata only; not contract or locked-set content"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "docs/splitted_docs/RISK_TAXO/02_quy-trinh-gan-nhan-theo-vai-tro-cua-phien.md",
+      "git_blob_sha256": "238aff472757d9b06efaf839f2418e3c7c7ed661a044540302cd5efb3945aed9",
+      "checkout_sha256": "4c4dd174891b52ad76ab149e95e9a8632b304d25564026602e3972dd0da2bc7c",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Pinned basis and evidence-status policy for new review finding; no old test or model"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "docs/splitted_docs/TDD/16_15-risk-analysis-citation-validation-va-assembly.md",
+      "git_blob_sha256": "ceb2d2092e8f3847315ea51e937c86eac30f4ecdd2981a3e7d89aea6d9861848",
+      "checkout_sha256": "863912cd7a64aecda45c86d1942779c9be3e6a8680d1e95f59b4e735ff311eb9",
+      "byte_policy": "EXACT_GIT_BLOB_HASH_PLUS_EXACT_CHECKOUT_HASH; only CRLF/LF differences permitted; no content rewrite",
+      "use": "Pinned basis and evidence-status policy for new review finding; no old test or model"
     }
   ],
   "old_audits_or_scorers_rerun": false

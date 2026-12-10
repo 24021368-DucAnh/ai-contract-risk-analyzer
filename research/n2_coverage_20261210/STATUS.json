@@ -1,6 +1,6 @@
 {
   "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_6",
-  "state": "TASKS_5_6_DRAFT_PREPARED_PENDING_NEW_CHECK_AND_TECHNICAL_REVIEW",
+  "state": "TASKS_1_6_PREPARATION_COMPLETE_ANNOTATION_LEGAL_AND_SOURCE_GATES_PENDING",
   "authorized_tasks": [
     1,
     2,
@@ -14,8 +14,8 @@
     "2": "PREPARATION_COMPLETE_NOT_LEGAL_OR_GOLD_ACCEPTANCE",
     "3": "TECHNICAL_REGISTRY_PREPARATION_COMPLETE_LEGAL_REVIEW_PENDING",
     "4": "DRAFT_SOURCE_PACK_PREPARATION_COMPLETE_LEGAL_AND_APPLICABILITY_REVIEW_PENDING",
-    "5": "DRAFT_RIGHTS_REGISTER_AND_SPLIT_PROPOSAL_PREPARED",
-    "6": "DRAFT_PROTOCOL_AND_PROVISIONAL_INDEX_PREPARED_NO_ANNOTATION",
+    "5": "SOURCE_REGISTER_AND_FAMILY_SPLIT_PREPARATION_COMPLETE_ZERO_NEW_REAL_INTAKE",
+    "6": "PROTOCOL_AND_PROVISIONAL_INDEX_PREPARATION_COMPLETE_HUMAN_ANNOTATION_NOT_STARTED",
     "7_to_9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN"
   },
   "data_branch": "n2/law-coverage-20261210",
@@ -87,7 +87,10 @@
     "completed_preparation_date": "2026-12-11",
     "research_cutoff": "2026-12-10",
     "new_selected_scope_source": "L44 signed2page resolution for new finding only",
-    "remaining_legal_and_source_gaps": "See STEP34_README, PACK_COVERAGE and P0_CITATION_TRACE; tasks5-9 NOT_STARTED"
+    "remaining_legal_and_source_gaps": "See STEP34_README, PACK_COVERAGE and P0_CITATION_TRACE; tasks5-9 NOT_STARTED",
+    "as_of_commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+    "as_of_date": "2026-12-11",
+    "historical_status_note": "Any tasks5-9 NOT_STARTED text in step34 is historical at the sealed step34 commit. Current authorization/status is top-level tasks and step56."
   },
   "step56": {
     "base_commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
@@ -101,6 +104,24 @@
     "scope": "LOCAL_METADATA_PROTOCOL_ONLY",
     "runtime_authorized": false,
     "human_legal_review": "PENDING",
-    "closed_set_overlap": "UNKNOWN_NOT_CHECKED"
+    "closed_set_overlap": "UNKNOWN_NOT_CHECKED",
+    "canonical_vignette_text_hashes": 88,
+    "annotation_task_rows": 0,
+    "blind_views_created": 0,
+    "isolated_submission_channels_created": 0,
+    "preparation_completed_on": "2026-12-11",
+    "technical_review": {
+      "reviewed_commit": "92a27861430a3340249d825b7d3d260e4492e08c",
+      "reviewer_findings": {
+        "Critical": 0,
+        "Important": 3,
+        "Minor": 1
+      },
+      "author_regraded_minor_to_important": 1,
+      "single_fix_pass": true,
+      "targeted_regressions_observed_red_then_green": true,
+      "fresh_reviewer_rereviewed_fixes": false,
+      "human_legal_approval": false
+    }
   }
 }
