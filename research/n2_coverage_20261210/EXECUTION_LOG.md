@@ -10,3 +10,12 @@ Pre-flight:Task1 supplies scope/baselines/evidence refs;Task2 consumes the same 
 Task1: prepared —SCOPE/baseline/constraints and completed-work register created; no new acceptance inferred.
 Task2: prepared —26rulequestions/21labels, explicit missing/partial, currentGoldUNKNOWN, reference-only andHOLD rows split.
 Next: structural verification of the new packet, fresh whole-branch technical review, then mark preparation complete if supported. No tasks3–9.
+
+Final review: fresh AI technical reviewer on34dea22..a175ead —0Critical,3Important,2Minor.
+Final: fixed ND28343/44 selector gap — targetcheck false→true; no runtime effect.
+Final: fixed missing collective agreement fact/unknown policy — targetcheck false→true.
+Final: fixed v04 historical-category refs — targetcheck false→true; Gold current remainsUNKNOWN; no case adjudication implied.
+Final: fixed minors art5 selector and C5 units; fixed Gitblob/checkouthash byte-policy binding found by author. Targeted metadata checks pass; no old suites/scorers/models.
+Task1: complete (technical scope/baseline/completed-work preparation only; human scope approval still pending).
+Task2: complete (26questionrows/21labels with evidence/status/backlog; legal/currentGold acceptance still pending).
+Tasks3–9 not started. No push/merge/PR changes. No deferred review finding in authorized scope.

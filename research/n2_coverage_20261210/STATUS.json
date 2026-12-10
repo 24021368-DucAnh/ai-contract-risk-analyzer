@@ -1,13 +1,13 @@
 {
   "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_2",
-  "state": "PREPARED_PENDING_TECHNICAL_REVIEW",
+  "state": "TASKS_1_2_TECHNICAL_PREPARATION_COMPLETE_HUMAN_REVIEW_PENDING",
   "authorized_tasks": [
     1,
     2
   ],
   "tasks": {
-    "1": "PREPARED_PENDING_TECHNICAL_REVIEW",
-    "2": "PREPARED_PENDING_TECHNICAL_REVIEW",
+    "1": "PREPARATION_COMPLETE_NOT_PRODUCT_SCOPE_APPROVAL",
+    "2": "PREPARATION_COMPLETE_NOT_LEGAL_OR_GOLD_ACCEPTANCE",
     "3_to_9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN"
   },
   "data_branch": "n2/law-coverage-20261210",
@@ -41,5 +41,16 @@
   "T1_T2_opened": false,
   "old_test_suites_rerun": false,
   "pushed": false,
-  "merged": false
+  "merged": false,
+  "technical_review": {
+    "type": "FRESH_AI_TECHNICAL_REVIEW",
+    "reviewed_commit": "a175ead7db2aac9200b421298778c8185c7b0391",
+    "Critical": 0,
+    "Important": 3,
+    "Minor": 2,
+    "findings_addressed_in_one_fix_pass": true,
+    "fixes_verified_by_author_targeted_metadata_checks": true,
+    "fresh_reviewer_rereviewed_fixes": false,
+    "human_legal_acceptance": false
+  }
 }

@@ -25,6 +25,12 @@ Nhật/N1 xem quan hệ Clause/retrieval/pin; Tú/N3 xem risk/citation/điều k
 
 ## Bằng chứng đã có, không làm lại
 
-Danh sách và hash ở BASELINE_RECEIPTS.json: phần giaoSang đã nhận quaNhật; savedD1scorer; source/context và10delta; C5 subset0/20; sửaN1 ở7b3af3c;6GUIDES ở5ab9527. M7≈0,6553 là Clause trên đầu vào lịch sử, không là RiskF1 hiện tại. C5 subset không đóngC5 toàn D1. SupportGold hiện hành chưa xác minh vẫnUNKNOWN, không ghi0 hoặc dùng mappingweight thay sốmẫu.
+Danh sách và hash ở BASELINE_RECEIPTS.json: phần giaoSang đã nhận quaNhật; savedD1scorer; source/context và10delta; C5 subset:0 mục mixed_OTHER trên20mục raw ởlần thửđầu của tậpcon; sửaN1 ở7b3af3c;6GUIDES ở5ab9527. M7≈0,6553 là Clause trên đầu vào lịch sử, không là RiskF1 hiện tại. C5 subset không đóngC5 toàn D1. SupportGold hiện hành chưa xác minh vẫnUNKNOWN, không ghi0 hoặc dùng mappingweight thay sốmẫu.
 
 Các trạng thái PARTIAL/MISSING trong CSV chỉ nói về selectedIDs trong snapshot và giới hạn review, không phán nguồn tồn tại/không tồn tại ở ngoài snapshot. Các candidate selectors/nguồn ngoài là danh sách cần kiểm, không citation được cấp cho model.
+
+## Facts, thỏa ước và đơn vị bằng chứng
+
+Thỏa ước lao động tập thể, nội quy/quy chế áp dụng là facts cần đối chiếu ở các nhóm liên quan như lương, thưởng, giờ/nghỉ, điều chuyển, kỷ luật và thanh toán cuối. Gói này chưa thu thập facts hoặc tài liệu doanh nghiệp; không có thì UNKNOWN, không suy NO_RISK. Các facts trong CSV là danh mục cần biết, không phải dữ kiện đã xác nhận của một hợp đồng.
+
+Hồ sơ Dev v04 lịch sử có78role tuples trên6nhãn: D1v04 có18trên4nhãn, D2 có60trên2nhãn. Metadata tổng hợp đã lưu được liên kết riêng; không mở Gold để đếm lại. D2 là bản phái sinh cùngfamilyD1, hai vai trò không là hai hợp đồng độc lập. Bằng chứng loại nhãn không là xác nhận case BR011/BR015; currentGold vẫnUNKNOWN. C5 lưu0mixed_OTHER/20raw first-attempt items của tập con, không phải0rủi ro hoặc tỷ lệ toànD1.
