@@ -1,14 +1,18 @@
 {
-  "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_2",
-  "state": "TASKS_1_2_TECHNICAL_PREPARATION_COMPLETE_HUMAN_REVIEW_PENDING",
+  "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_4",
+  "state": "TASKS_1_4_PREPARATION_COMPLETE_FRESH_TECHNICAL_REVIEW_PENDING_HUMAN_LEGAL_REVIEW_PENDING",
   "authorized_tasks": [
     1,
-    2
+    2,
+    3,
+    4
   ],
   "tasks": {
     "1": "PREPARATION_COMPLETE_NOT_PRODUCT_SCOPE_APPROVAL",
     "2": "PREPARATION_COMPLETE_NOT_LEGAL_OR_GOLD_ACCEPTANCE",
-    "3_to_9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN"
+    "3": "TECHNICAL_REGISTRY_PREPARATION_COMPLETE_LEGAL_REVIEW_PENDING",
+    "4": "DRAFT_SOURCE_PACK_PREPARATION_COMPLETE_LEGAL_AND_APPLICABILITY_REVIEW_PENDING",
+    "5_to_9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN"
   },
   "data_branch": "n2/law-coverage-20261210",
   "baseline_data_commit": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
@@ -52,5 +56,17 @@
     "fixes_verified_by_author_targeted_metadata_checks": true,
     "fresh_reviewer_rereviewed_fixes": false,
     "human_legal_acceptance": false
+  },
+  "step34": {
+    "sources": 48,
+    "applicability_cases": 20,
+    "packs": 5,
+    "rule_questions": 22,
+    "synthetic_review_vignettes": 88,
+    "candidate_nodes": 49,
+    "human_legal_review": "PENDING",
+    "current_gold_support": "UNKNOWN_NOT_RECOUNTED",
+    "matrix_snapshot_unchanged": true,
+    "runtime_authorized": false
   }
 }

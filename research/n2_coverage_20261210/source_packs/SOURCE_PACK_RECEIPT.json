@@ -1,0 +1,18 @@
+{
+  "client_date": "2026-12-10",
+  "official_pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+  "official_pdf_url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf",
+  "public_law_only": true,
+  "newly_extracted_article_count": 47,
+  "reused_art29_proposal_count": 2,
+  "extraction_scope": "New P0 articles only. No re-audit of ten old deltas, BR cases or model evidence.",
+  "source_bytes_retained": "BLLD18_VBHN_SOURCE.pdf",
+  "research_snapshot_sha256": "5a1c33cfa3abb152aee69e4beff9d89b5590374ad7df05553f1ecbb3488733e3",
+  "unresolved": [
+    "No exhaustive post-consolidation amendment audit",
+    "Metadata-only law sources lack signed fulltext hashes",
+    "Article29cl3/cl4 not newly prepared",
+    "ND145 amended guidance pending scoped comparison"
+  ],
+  "human_legal_signoff": false
+}

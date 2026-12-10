@@ -19,3 +19,13 @@ Final: fixed minors art5 selector and C5 units; fixed Gitblob/checkouthash byte-
 Task1: complete (technical scope/baseline/completed-work preparation only; human scope approval still pending).
 Task2: complete (26questionrows/21labels with evidence/status/backlog; legal/currentGold acceptance still pending).
 Tasks3–9 not started. No push/merge/PR changes. No deferred review finding in authorized scope.
+
+## Authorized continuation 2026-12-10 — tasks3–4
+User authorized tasks3–4 only on this Data branch; no push/merge/runtime. BASE=6b9f77d18de4eb8186cbbaaa38776da0009b7e58. Pipeline5ab9527 and remote Data main34dea22 unchanged at preflight.
+Ruling: reuse 47-source research receipt; document hashes absent remain explicitly missing, never substitute a research-note hash for law bytes. Cost: metadata-only sources cannot support executable rules.
+Ruling: candidate is an isolated article-level public-source draft, empty retrieval weights and no asserted manual graph edges; facts/cases stay review-only. Cost: not an integrated fine-grained retrieval corpus or accepted law rules.
+Ruling: only verify new artifacts with existing loader allow_draft and targeted checks, no old test/model/scorer/audit rerun; tasks5–9 remain unstarted. Cost: no new model accuracy or whole-project acceptance claim.
+Ruling: special implementation measures66.16/66.18/44 and unverified399 replacement scope are sidecar candidates, not asserted textual-amendment/replacement edges. Cost: applicability still needs signed-clause review.
+Task3: registry preparation complete within evidence scope —48sources,20source-only cases,68P0selectors each with new binding or explicit gap; no legal acceptance.
+Task4: five DRAFT review packs prepared —22questions/88synthetic vignettes/49candidate nodes; partial guidance and branch gaps explicit. Existingloaderdefault rejectsDRAFT; allow_draft structural validation passed.
+New-artifact check:244 targeted assertions passed; no old suites/models. First check rejected a one-line inherited clause because of an overstrict newline predicate; corrected check to distinguish clause from article, source unchanged.

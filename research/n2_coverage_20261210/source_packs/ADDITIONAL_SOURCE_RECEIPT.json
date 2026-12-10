@@ -1,0 +1,19 @@
+{
+  "checked_on_client_date": "2026-12-10",
+  "evidence_kind": "OFFICIAL_METADATA_AND_GOVERNMENT_EXPLANATION_NOT_SIGNED_LAW",
+  "official_explanation_url": "https://xaydungchinhsach.chinhphu.vn/gioi-thieu-luat-thue-thu-nhap-ca-nhan-so-109-2025-qh15-119260123145437408.htm",
+  "paraphrased_facts": {
+    "document": "109/2025/QH15",
+    "promulgated_at": "2025-12-10",
+    "general_effective_from": "2026-07-01",
+    "resident_business_salary_income_tax_period": "2026"
+  },
+  "warning": "Tax period is not a substitute for determining a monthly withholding event; original article locator and signed bytes missing.",
+  "refreshed_metadata_this_turn": [
+    "L05",
+    "L44",
+    "L45",
+    "L46"
+  ],
+  "full_document_downloaded": false
+}

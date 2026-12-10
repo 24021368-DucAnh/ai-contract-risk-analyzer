@@ -7,3 +7,6 @@ CSV dùng UTF-8, comma, LF, một dòng/rule question; danh sách trong ô ngăn
 Tất cả26 dòng đang PENDING_HUMAN_LEGAL_REVIEW, Gold support hiện hànhUNKNOWN. Không row nào là rule đã ký, model acceptance hay hoàn tất một nhãn. Không tạo mới corpus hoặc annotation. Chủ ý chưa cóLEGAL_SOURCES/rulepacks/Gold mới: đó là bước 3 trở đi chưa được giao.
 
 NhánhData riêng n2/law-coverage-20261210, base34dea22. Checkoutthưa docs/research để không mở bộ hợp đồng/T1/T2. Pipeline5ab9527 và main/Gold/RC02 giữ nguyên. Chưa push/merge.
+
+## Tiếp tục bước3–4 đã được giao
+Đoạn trên là trạng thái lịch sử bước1–2, được giữ để không viết lại bằng chứng. ĐọcSTEP34_README.md vàSTATUS.json cho trạng thái mới; candidate ởresearch không thay corpus được phép.
