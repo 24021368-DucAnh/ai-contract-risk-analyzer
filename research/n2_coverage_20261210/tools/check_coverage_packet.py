@@ -25,6 +25,8 @@ EXPECTED_HOLDS = {'HOLD_RUNTIME': 16, 'ATVSLD_HOLD_REPRODUCIBILITY': 2,
     'C6': 'OPEN', 'X25': 'PENDING_INDEPENDENT_SIGNOFF', 'ND293_runtime': 'EXCLUDED'}
 PROVISION_FIELDS = {'citation_id', 'document_id', 'document_name', 'version', 'article', 'clause',
     'point', 'parent_path', 'content', 'effective_from', 'effective_to'}
+BOOKKEEPING_EXCLUSIONS = {'PACKET_MANIFEST.json', 'STATUS.json', 'EXECUTION_LOG.md', 'REVIEW_DECISIONS.csv',
+    'TECHNICAL_CHECK_RECEIPT.json', 'STEP789_TECHNICAL_REVIEW.md', 'STEP789_FIX_CHECK_RECEIPT.json'}
 
 
 @dataclass(frozen=True)
@@ -184,47 +186,90 @@ def _date(value):
 def check_packet(root: Path) -> list[Finding]:
     r = _Reader(Path(root))
     try:
-        policy = r.doc('CHECK_POLICY.json', ['risk_labels', 'clause_labels', 'rule_files', 'source_files', 'protected_files'])
+        policy = r.doc('CHECK_POLICY.json', ['risk_labels', 'clause_labels', 'rule_files', 'source_files', 'protected_files', 'baseline_data_commit', 'review_request_ids', 'payload_files'])
         status = r.doc('STATUS.json', ['holds'])
         for key, expected in EXPECTED_HOLDS.items():
             if status['holds'].get(key) != expected:
                 r.add('HOLD_CHANGED', 'STATUS.json', key, 'Historical gate must not be closed by technical checks.')
-        for key in ['legal_acceptance', 'runtime_changed', 'new_human_signatures', 'new_model_requests', 'D1_scorer_runs', 'D3_runs', 'T1_T2_opened', 'pushed', 'merged']:
-            if status.get(key, False) not in (False, 0):
+        bool_fields = ['legal_acceptance', 'runtime_changed', 'new_human_signatures', 'old_test_suites_rerun', 'T1_T2_opened', 'pushed', 'merged']
+        int_fields = ['new_model_requests', 'D1_scorer_runs', 'D3_runs']
+        for key in bool_fields + int_fields:
+            kind = bool if key in bool_fields else int
+            if key not in status or type(status[key]) is not kind:
+                r.add('STATE_SCHEMA_MISMATCH', 'STATUS.json', key, 'Current authorization field is mandatory and must have exact boolean/integer type.')
+            elif status[key] not in (False, 0):
                 r.add('UNAUTHORIZED_STATE_CHANGE', 'STATUS.json', key, 'Outside preparation scope.')
-        for step in ['step34', 'step56', 'step789']:
+        for step in ['step34', 'step56']:
             state = status.get(step, {})
             for key in ['integration_ready', 'legal_acceptance', 'runtime_authorized']:
                 if state.get(key, False) not in (False, 0):
                     r.add('UNAUTHORIZED_STATE_CHANGE', 'STATUS.json', step + '.' + key, 'Phase readiness cannot override global HOLDs or authorization.')
-        if r.path('RUN_AUTHORIZATION.json').exists():
-            run = r.doc('RUN_AUTHORIZATION.json', ['authorized_model_requests', 'model_run_allowed'])
-            if run['authorized_model_requests'] != 0 or run['model_run_allowed'] is not False:
-                r.add('MODEL_RUN_NOT_AUTHORIZED', 'RUN_AUTHORIZATION.json', message='Preparation scope has zero model requests and no execution permission.')
+        phase = status.get('step789')
+        if not isinstance(phase, dict):
+            r.add('STATE_SCHEMA_MISMATCH', 'STATUS.json', 'step789', 'Current phase fields are required.')
+            phase = {}
+        for key in ['runtime_authorized', 'integration_ready', 'legal_acceptance']:
+            if key not in phase or type(phase[key]) is not bool:
+                r.add('STATE_SCHEMA_MISMATCH', 'STATUS.json', 'step789.' + key, 'Mandatory current phase boolean is missing/invalid.')
+            elif phase[key]:
+                r.add('UNAUTHORIZED_STATE_CHANGE', 'STATUS.json', 'step789.' + key, 'Preparation does not grant legal/integration/runtime approval.')
+        expected_requests = policy['review_request_ids']
+        if not isinstance(expected_requests, list) or not expected_requests or len(set(expected_requests)) != len(expected_requests):
+            raise ValueError('invalid expected review request inventory')
+        counts = {'review_requests_prepared': len(expected_requests), 'requests_sent': 0, 'new_human_reviews_received': 0, 'authorized_model_requests': 0}
+        for key, expected in counts.items():
+            if type(phase.get(key)) is not int or phase[key] != expected:
+                r.add('PREPARATION_COUNT_MISMATCH', 'STATUS.json', key, 'Prepared/unsent/unreviewed/zero-request counts must match this local-only packet.')
+        run = r.doc('RUN_AUTHORIZATION.json', ['authorized_model_requests', 'model_run_allowed'])
+        if type(run['authorized_model_requests']) is not int or run['authorized_model_requests'] != 0 or run['model_run_allowed'] is not False:
+            r.add('MODEL_RUN_NOT_AUTHORIZED', 'RUN_AUTHORIZATION.json', message='Mandatory run authorization must contain integer0 and booleanfalse.')
+
+        review_manifest = r.doc('PACKET_MANIFEST.json', ['files', 'excluded_bookkeeping', 'baseline_data_content_commit'])
+        review_digest = _sha(r.raw('PACKET_MANIFEST.json'))
+        declared = review_manifest['files']
+        expected_payload = policy['payload_files']
+        if not isinstance(declared, dict) or not isinstance(expected_payload, list):
+            raise ValueError('invalid payload inventory type')
+        actual_payload = {p.relative_to(r.root).as_posix() for p in r.root.rglob('*') if p.is_file()
+            and not any(part in {'__pycache__', '.pytest_cache'} for part in p.relative_to(r.root).parts)} - BOOKKEEPING_EXCLUSIONS
+        inventory_ok = (set(review_manifest['excluded_bookkeeping']) == BOOKKEEPING_EXCLUSIONS
+            and bool(expected_payload) and len(set(expected_payload)) == len(expected_payload)
+            and set(declared) == set(expected_payload) == actual_payload)
+        if not inventory_ok:
+            r.add('MANIFEST_INVENTORY_MISMATCH', 'PACKET_MANIFEST.json', message='Payload paths must exactly match frozen policy and on-disk names minus fixed bookkeeping exclusions; unlisted content was not read.')
+            return r.findings
+        if review_manifest['baseline_data_content_commit'] != policy['baseline_data_commit']:
+            r.add('REVIEW_TARGET_MISMATCH', 'PACKET_MANIFEST.json', message='Manifest baseline differs from frozen policy.')
+        # Inventory is checked before reading any declared payload content.
+        for name, digest in declared.items():
+            if not _matches_binding(r.raw(name), digest):
+                r.add('REVIEW_SNAPSHOT_MISMATCH', 'PACKET_MANIFEST.json', name, 'Review payload changed after target snapshot.')
         for name, binding in policy['protected_files'].items():
-            raw = r.raw(name)
-            if not _matches_binding(raw, binding):
+            if not _matches_binding(r.raw(name), binding):
                 r.add('PROTECTED_BASELINE_CHANGED', name, message='Previously sealed evidence changed.')
-        review_digest = None
-        if r.path('PACKET_MANIFEST.json').exists():
-            review_manifest = r.doc('PACKET_MANIFEST.json', ['files'])
-            review_digest = _sha(r.raw('PACKET_MANIFEST.json'))
-            for name, digest in review_manifest['files'].items():
-                if not _matches_binding(r.raw(name), digest):
-                    r.add('REVIEW_SNAPSHOT_MISMATCH', 'PACKET_MANIFEST.json', name, 'Review payload changed after target snapshot.')
-        if r.path('REVIEW_DECISIONS.csv').exists():
-            decisions = r.table('REVIEW_DECISIONS.csv', ['request_id', 'decision_status', 'actual_reviewer_login', 'reviewed_commit', 'reviewed_manifest_sha256', 'evidence_url'])
-            r.keyed(decisions, 'request_id', 'REVIEW_DECISIONS.csv')
-            for decision in decisions:
-                if decision['decision_status'] not in {'PENDING', 'ACCEPTED', 'CHANGES_REQUESTED'}:
-                    r.add('INVALID_REVIEW_STATE', 'REVIEW_DECISIONS.csv', decision['request_id'], 'Unknown review status.')
-                if decision['decision_status'] != 'PENDING':
-                    if not all(decision[k] for k in ['actual_reviewer_login', 'reviewed_commit', 'reviewed_manifest_sha256', 'evidence_url']):
-                        r.add('REVIEW_ACCEPTANCE_WITHOUT_EVIDENCE', 'REVIEW_DECISIONS.csv', decision['request_id'], 'No actual reviewer or exact target/evidence for nonpending decision.')
-                    elif review_digest and decision['reviewed_manifest_sha256'] != review_digest:
-                        r.add('REVIEW_TARGET_MISMATCH', 'REVIEW_DECISIONS.csv', decision['request_id'], 'Review refers to different payload snapshot.')
-                    else:
-                        r.add('HUMAN_REVIEW_PROOF_UNVERIFIED', 'REVIEW_DECISIONS.csv', decision['request_id'], 'Metadata cannot authenticate legal/human authority.', 'PENDING')
+
+        decisions = r.table('REVIEW_DECISIONS.csv', ['request_id', 'decision_status', 'actual_reviewer_login', 'reviewed_commit', 'reviewed_manifest_sha256', 'evidence_url',
+            'target_manifest_ref', 'target_manifest_sha256', 'target_baseline_data_commit', 'delivery_status'])
+        keyed_decisions = r.keyed(decisions, 'request_id', 'REVIEW_DECISIONS.csv')
+        if set(keyed_decisions) != set(expected_requests) or len(decisions) != len(expected_requests):
+            r.add('REVIEW_REQUEST_SET_MISMATCH', 'REVIEW_DECISIONS.csv', message='Mandatory request IDs must match complete frozen inventory, not an empty/header-only ledger.')
+        for decision in decisions:
+            rid = decision['request_id']
+            if (decision['target_manifest_ref'] != 'PACKET_MANIFEST.json' or decision['target_manifest_sha256'] != review_digest
+                    or decision['target_baseline_data_commit'] != policy['baseline_data_commit']):
+                r.add('REVIEW_TARGET_MISMATCH', 'REVIEW_DECISIONS.csv', rid, 'Every request, including PENDING, must bind this exact manifest and baseline.')
+            if decision['delivery_status'] != 'NOT_SENT_LOCAL_ONLY':
+                r.add('PREPARATION_COUNT_MISMATCH', 'REVIEW_DECISIONS.csv', rid, 'This local packet has no delivered requests.')
+            if decision['decision_status'] not in {'PENDING', 'ACCEPTED', 'CHANGES_REQUESTED'}:
+                r.add('INVALID_REVIEW_STATE', 'REVIEW_DECISIONS.csv', rid, 'Unknown review status.')
+            if decision['decision_status'] != 'PENDING':
+                r.add('PREPARATION_COUNT_MISMATCH', 'REVIEW_DECISIONS.csv', rid, 'No new human decision exists for this unpublished snapshot.')
+                if not all(decision[k] for k in ['actual_reviewer_login', 'reviewed_commit', 'reviewed_manifest_sha256', 'evidence_url']):
+                    r.add('REVIEW_ACCEPTANCE_WITHOUT_EVIDENCE', 'REVIEW_DECISIONS.csv', rid, 'No actual reviewer or exact target/evidence for nonpending decision.')
+                elif decision['reviewed_manifest_sha256'] != review_digest:
+                    r.add('REVIEW_TARGET_MISMATCH', 'REVIEW_DECISIONS.csv', rid, 'Review refers to different payload snapshot.')
+                else:
+                    r.add('HUMAN_REVIEW_PROOF_UNVERIFIED', 'REVIEW_DECISIONS.csv', rid, 'Metadata cannot authenticate legal/human authority.', 'PENDING')
 
         sources = r.keyed(r.table('LEGAL_SOURCES.csv', ['source_id', 'sha256', 'evidence_level', 'source_evidence_ref', 'source_evidence_sha256']), 'source_id', 'LEGAL_SOURCES.csv')
         for sid, source in sources.items():
@@ -414,7 +459,7 @@ def check_packet(root: Path) -> list[Finding]:
         r.add('QUALITY_NOT_EVALUATED', 'ANNOTATION_SUPPORT.csv', message='Counts are review intentions; no new Gold/model/independence estimate.', severity='PENDING')
     except _Invalid:
         pass
-    except (ValueError, TypeError, KeyError, AttributeError, yaml.YAMLError, UnicodeError):
+    except (ValueError, TypeError, KeyError, AttributeError, OSError, yaml.YAMLError, UnicodeError):
         r.add('INVALID_DOCUMENT', 'packet', message='Invalid field types, YAML/JSON or missing required schema fields.')
     return r.findings
 

@@ -37,51 +37,19 @@
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "CHECK_POLICY.json": {
-      "sha256": "bd692de9a9a6d8deda5385d9ae0f96ce2ba12d62de4fd2d0fc80707b509784d3",
+      "sha256": "a8c1a0f3f7269cf0821d6fdf9e23923d8c90ae204e044746159d5d606477187a",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "CONTRACT_SOURCE_REGISTER.csv": {
       "sha256": "95d795dbf60dd8edb4f8a26f0a542cce5ce6654bc36ba4acb27f4d91fcf43817",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
-    "corpus_candidate/edges.jsonl": {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "corpus_candidate/label_map.yaml": {
-      "sha256": "6ddd239c9929ba0c3248fd6c6606ec0d9c2a1c843a6771a45c6dceb3b1e37ad6",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "corpus_candidate/manifest.yaml": {
-      "sha256": "88d59e8b922bcd27e933e4a17fee3eee41b39ff2dca6bd8baa450c7440998675",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "corpus_candidate/PROVENANCE.jsonl": {
-      "sha256": "49c8a3420e451635192f692403df32d09b971ac9cddc9194b374cebdb3fc4abf",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "corpus_candidate/provisions.jsonl": {
-      "sha256": "8757514bae2d8582b7500115a892cb4451c3acb98dda01ef8425a292e3af5c22",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "corpus_candidate/README.md": {
-      "sha256": "313f6d3d3752f8894f09293ad1df7d529357a2388eb7e677f47db7855634d9f7",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
     "EVALUATION_CRITERIA.csv": {
-      "sha256": "37427737d9f412b2552e8e741b656c19c8518a0aecdf8234d2227d53cab08c3a",
+      "sha256": "74b61cc3e3e583509e4ddb82deba332cb475db41aed4b2856e219d528baf1986",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "EVALUATION_PLAN.md": {
-      "sha256": "e0d0520304267a58182100af33fb273c452c8586598807e0b5fa0028609e1316",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "evidence/CITATION_METADATA.json": {
-      "sha256": "a691b51c0495427d11adcd40ba6b50f8b8fffbb20a4bb94dbeca036c88611411",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "evidence/HISTORICAL_SUPPORT_V04.json": {
-      "sha256": "202097d0183c2971aee66a89720c473440f5fb7ba9fedf5fbfd425e65b5cbefd",
+      "sha256": "bae04facd420cda5a60c6468bba7a8c477d6bb63b784b391f738d1cf7ca4aedf",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "FAMILY_REGISTRY.csv": {
@@ -148,40 +116,16 @@
       "sha256": "2b6b5284f08d67f5e73b46a6972993710056c4ef733c3a4766a852cfb513a713",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
-    "REVIEW_PACKET.md": {
-      "sha256": "5ed1082865655c67112309d37c52e175ffc7f95d91448a8e4148b5aca2aeb59c",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
     "REVIEWER_ROLES.json": {
       "sha256": "ff33e0ddf7753ca876a0268c56f938fa15c5b784230dec05a229094fdf2f0a18",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
+    "REVIEW_PACKET.md": {
+      "sha256": "5ed1082865655c67112309d37c52e175ffc7f95d91448a8e4148b5aca2aeb59c",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
     "RISK_COVERAGE.csv": {
       "sha256": "232ee2ec917d6e72b4826e301fc1a499c371e2d8fa81a9a6cc095bc29febb3e5",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "rules/pay_and_benefits.jsonl": {
-      "sha256": "7c01efdd3321af11b49e69b3a7309db11c086f97ae8fd66e4cebea8577431797",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "rules/SYNTHETIC_REVIEW_CASES.jsonl": {
-      "sha256": "e2a7d1576496fb02638e07eb1536bed1d152c7039b90104c81404ed49c000e76",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "rules/term_and_changes.jsonl": {
-      "sha256": "2d5521f6ef2d1703963b859aed3951b5a87086e363243c4341e991af3d07b3e5",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "rules/termination.jsonl": {
-      "sha256": "8d5836c858c121d04aa15b1d949f993132a399e72a8c6ea131febbcbdd44eef1",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "rules/training_and_discipline.jsonl": {
-      "sha256": "13d2de3ac08ec994c0239130d3cf22dedb12a324812f8def84f18d0f1c2ebb3c",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "rules/working_time_leave.jsonl": {
-      "sha256": "8490885557b6877975aa163e5eb321b1343b9a1325bee4126fd846f3327e8cc6",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "RUN_AUTHORIZATION.json": {
@@ -190,46 +134,6 @@
     },
     "SCOPE.md": {
       "sha256": "5b7690be0f79908612e34e95ad8722e60b6585969924e829d34dad842717b198",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "source_packs/ADDITIONAL_SOURCE_RECEIPT.json": {
-      "sha256": "7aed3b8244d6541df64c6be819815771dec863628373cece389137db67c7961f",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "source_packs/BLLD18_VBHN_SOURCE.pdf": {
-      "sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
-      "byte_policy": "EXACT_BINARY"
-    },
-    "source_packs/BLLD_CONSOLIDATION_FOOTNOTES.jsonl": {
-      "sha256": "4ac569a4c92eb95f702894f3af727564e810df517466631dc15f205311bd0af9",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "source_packs/BLLD_P0_ARTICLE_EXCERPTS.jsonl": {
-      "sha256": "cd12c7d3d55b08d41491920716bf07a138756bc4280c1c6267cc54a29f808428",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "source_packs/LAW_MAP_RESEARCH_SNAPSHOT.md": {
-      "sha256": "5a1c33cfa3abb152aee69e4beff9d89b5590374ad7df05553f1ecbb3488733e3",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "source_packs/NQ44_2026_SOURCE.pdf": {
-      "sha256": "79531a3abaa097ce6a81b91196da0d299ed092e055a4b72d0e56347f189d1a99",
-      "byte_policy": "EXACT_BINARY"
-    },
-    "source_packs/NQ44_SELECTED_SCOPE_RECEIPT.json": {
-      "sha256": "b8f675be642e701dc930749049e2a93e829a1bc0ccfa0fbfe01c8a58f739e445",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "source_packs/README.md": {
-      "sha256": "95c0e95629ed55853f7449383fac4d038e465728d7d15f4f2e687669e3aedc0f",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "source_packs/REUSED_ART29_PROPOSAL.json": {
-      "sha256": "35aa3b4c36c237272982472ed4e21b683ba1166397e8ec46f8b5c9628b13c588",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "source_packs/SOURCE_PACK_RECEIPT.json": {
-      "sha256": "9d3da03e218e3d8573970ad05ebc32b08da214f81fc4325553b68652be953487",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "SOURCE_REUSE_DECISIONS.csv": {
@@ -296,20 +200,116 @@
       "sha256": "1ac08793ab3234a75c6d531cccaf8ce55a35a96eef64eb3e433e20415dc230a8",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
+    "corpus_candidate/PROVENANCE.jsonl": {
+      "sha256": "49c8a3420e451635192f692403df32d09b971ac9cddc9194b374cebdb3fc4abf",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "corpus_candidate/README.md": {
+      "sha256": "313f6d3d3752f8894f09293ad1df7d529357a2388eb7e677f47db7855634d9f7",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "corpus_candidate/edges.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "corpus_candidate/label_map.yaml": {
+      "sha256": "6ddd239c9929ba0c3248fd6c6606ec0d9c2a1c843a6771a45c6dceb3b1e37ad6",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "corpus_candidate/manifest.yaml": {
+      "sha256": "88d59e8b922bcd27e933e4a17fee3eee41b39ff2dca6bd8baa450c7440998675",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "corpus_candidate/provisions.jsonl": {
+      "sha256": "8757514bae2d8582b7500115a892cb4451c3acb98dda01ef8425a292e3af5c22",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "evidence/CITATION_METADATA.json": {
+      "sha256": "a691b51c0495427d11adcd40ba6b50f8b8fffbb20a4bb94dbeca036c88611411",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "evidence/HISTORICAL_SUPPORT_V04.json": {
+      "sha256": "202097d0183c2971aee66a89720c473440f5fb7ba9fedf5fbfd425e65b5cbefd",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "rules/SYNTHETIC_REVIEW_CASES.jsonl": {
+      "sha256": "e2a7d1576496fb02638e07eb1536bed1d152c7039b90104c81404ed49c000e76",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "rules/pay_and_benefits.jsonl": {
+      "sha256": "7c01efdd3321af11b49e69b3a7309db11c086f97ae8fd66e4cebea8577431797",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "rules/term_and_changes.jsonl": {
+      "sha256": "2d5521f6ef2d1703963b859aed3951b5a87086e363243c4341e991af3d07b3e5",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "rules/termination.jsonl": {
+      "sha256": "8d5836c858c121d04aa15b1d949f993132a399e72a8c6ea131febbcbdd44eef1",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "rules/training_and_discipline.jsonl": {
+      "sha256": "13d2de3ac08ec994c0239130d3cf22dedb12a324812f8def84f18d0f1c2ebb3c",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "rules/working_time_leave.jsonl": {
+      "sha256": "8490885557b6877975aa163e5eb321b1343b9a1325bee4126fd846f3327e8cc6",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "source_packs/ADDITIONAL_SOURCE_RECEIPT.json": {
+      "sha256": "7aed3b8244d6541df64c6be819815771dec863628373cece389137db67c7961f",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "source_packs/BLLD18_VBHN_SOURCE.pdf": {
+      "sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+      "byte_policy": "EXACT_BINARY"
+    },
+    "source_packs/BLLD_CONSOLIDATION_FOOTNOTES.jsonl": {
+      "sha256": "4ac569a4c92eb95f702894f3af727564e810df517466631dc15f205311bd0af9",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "source_packs/BLLD_P0_ARTICLE_EXCERPTS.jsonl": {
+      "sha256": "cd12c7d3d55b08d41491920716bf07a138756bc4280c1c6267cc54a29f808428",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "source_packs/LAW_MAP_RESEARCH_SNAPSHOT.md": {
+      "sha256": "5a1c33cfa3abb152aee69e4beff9d89b5590374ad7df05553f1ecbb3488733e3",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "source_packs/NQ44_2026_SOURCE.pdf": {
+      "sha256": "79531a3abaa097ce6a81b91196da0d299ed092e055a4b72d0e56347f189d1a99",
+      "byte_policy": "EXACT_BINARY"
+    },
+    "source_packs/NQ44_SELECTED_SCOPE_RECEIPT.json": {
+      "sha256": "b8f675be642e701dc930749049e2a93e829a1bc0ccfa0fbfe01c8a58f739e445",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "source_packs/README.md": {
+      "sha256": "95c0e95629ed55853f7449383fac4d038e465728d7d15f4f2e687669e3aedc0f",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "source_packs/REUSED_ART29_PROPOSAL.json": {
+      "sha256": "35aa3b4c36c237272982472ed4e21b683ba1166397e8ec46f8b5c9628b13c588",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "source_packs/SOURCE_PACK_RECEIPT.json": {
+      "sha256": "9d3da03e218e3d8573970ad05ebc32b08da214f81fc4325553b68652be953487",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
     "tests/pytest.ini": {
       "sha256": "aaabed120d2fb059160bb38bf8843dc0bbb6abca5f013dffb5228bfffb9a3404",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "tests/test_coverage_packet.py": {
-      "sha256": "d7b7ca4bdf1bb7bd90f02d1fea3f27da1a65aa49031363c18fbc6ee93bbfac0a",
-      "byte_policy": "GIT_BLOB_LF_TEXT"
-    },
-    "tools/check_coverage_packet.py": {
-      "sha256": "0a5bbe748b019ef6576fc2f32c4c1306cec471b1ee1e5808eaa95df010d462a1",
+      "sha256": "7d111f19264f829fe402957b523cd8ea754a32d481e3365e8a991e9ad6852257",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "tools/README.md": {
-      "sha256": "38a0facfa4522bad70e51c563982bb0e4836488827e86d42071995726123d54c",
+      "sha256": "2ad3799fd05eab7b0678a36661e0ead214b0fc747d376ad2e21e354786ce4278",
+      "byte_policy": "GIT_BLOB_LF_TEXT"
+    },
+    "tools/check_coverage_packet.py": {
+      "sha256": "d45188c34344a8503c21ac45535f376b9fa90dd73430a23da1778dee8506855b",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     }
   },
@@ -322,5 +322,13 @@
     "STEP789_TECHNICAL_REVIEW.md": "Fresh reviewer report authored after review snapshot",
     "STEP789_FIX_CHECK_RECEIPT.json": "Fix verification receipt authored after review; hash separately receipted"
   },
-  "warning": "SHA identifies bytes/declaredLFrepresentation; no legal/human authorization or completeness implied."
+  "warning": "SHA identifies bytes/declaredLFrepresentation; no legal/human authorization or completeness implied.",
+  "supersedes_manifest_sha256": "580429b627499ee7e65b72f9da7eee99bd0ed78aa718fa9e705cdd26fafa87cb",
+  "initial_technical_review_commit": "32ddfde",
+  "current_target_status": "UPDATED_DRAFT_AFTER_TECHNICAL_REVIEW_NOT_HUMAN_ACCEPTED",
+  "excluded_generated_directories": [
+    "__pycache__",
+    ".pytest_cache"
+  ],
+  "inventory_note": "These tooling cache directories are excluded by fixed checker policy; they are never source payload. All other path names must match frozen inventory before content reads."
 }

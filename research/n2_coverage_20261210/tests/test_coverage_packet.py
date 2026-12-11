@@ -56,6 +56,18 @@ def sync_manifest(root):
     (root / 'corpus_candidate/manifest.yaml').write_text(yaml.safe_dump(data), encoding='utf8')
 
 
+BOOKKEEPING = {'PACKET_MANIFEST.json', 'STATUS.json', 'EXECUTION_LOG.md', 'REVIEW_DECISIONS.csv',
+    'TECHNICAL_CHECK_RECEIPT.json', 'STEP789_TECHNICAL_REVIEW.md', 'STEP789_FIX_CHECK_RECEIPT.json'}
+
+
+def retarget_requests(root):
+    rr = read_table(root, 'REVIEW_DECISIONS.csv')
+    h = sha((root/'PACKET_MANIFEST.json').read_bytes())
+    for row in rr:
+        row['target_manifest_sha256'] = h
+    table(root, 'REVIEW_DECISIONS.csv', rr)
+
+
 @pytest.fixture
 def packet(tmp_path):
     r = tmp_path / 'packet'
@@ -117,7 +129,24 @@ def packet(tmp_path):
     table(r, 'ANNOTATOR_DECISIONS.csv', [], ['decision_id', 'annotator_id', 'decision_status'])
     table(r, 'ANNOTATION_TASKS.csv', [], ['annotation_task_id', 'assignment_status'])
     write(r, 'STATUS.json', {'holds': dict(checker.EXPECTED_HOLDS), 'legal_acceptance': False, 'runtime_changed': False,
-        'new_human_signatures': False, 'new_model_requests': 0, 'D3_runs': 0, 'T1_T2_opened': False, 'pushed': False, 'merged': False})
+        'new_human_signatures': False, 'new_model_requests': 0, 'D1_scorer_runs': 0, 'D3_runs': 0,
+        'old_test_suites_rerun': False, 'T1_T2_opened': False, 'pushed': False, 'merged': False,
+        'step789': {'runtime_authorized': False, 'integration_ready': False, 'legal_acceptance': False,
+            'authorized_model_requests': 0, 'review_requests_prepared': 2, 'requests_sent': 0, 'new_human_reviews_received': 0}})
+    write(r, 'RUN_AUTHORIZATION.json', {'authorized_model_requests': 0, 'model_run_allowed': False})
+    (r/'EVALUATION_PLAN.md').write_text('# Synthetic review target\nNo model run proposed.\n', encoding='utf8')
+    table(r, 'REVIEW_DECISIONS.csv', [dict(request_id=rid, decision_status='PENDING', actual_reviewer_login='',
+        reviewed_commit='', reviewed_manifest_sha256='', evidence_url='', target_manifest_ref='PACKET_MANIFEST.json',
+        target_manifest_sha256='', target_baseline_data_commit='0'*40, delivery_status='NOT_SENT_LOCAL_ONLY') for rid in ['R1','R2']])
+    pp=json.loads((r/'CHECK_POLICY.json').read_text())
+    pp['baseline_data_commit']='0'*40
+    pp['review_request_ids']=['R1','R2']
+    pp['payload_files']=sorted(p.relative_to(r).as_posix() for p in r.rglob('*') if p.is_file() and p.relative_to(r).as_posix() not in BOOKKEEPING)
+    write(r, 'CHECK_POLICY.json', pp)
+    write(r, 'PACKET_MANIFEST.json', {'baseline_data_content_commit':'0'*40,
+        'files':{name:sha((r/name).read_bytes()) for name in pp['payload_files']},
+        'excluded_bookkeeping':{name:'Synthetic bookkeeping exclusion' for name in BOOKKEEPING}})
+    retarget_requests(r)
     return r
 
 
@@ -276,13 +305,13 @@ def test_rule_case_roles_cannot_alias_positive_as_hard_negative(packet):
 
 
 def test_review_acceptance_needs_actual_reviewer_and_exact_target_evidence(packet):
-    table(packet, 'REVIEW_DECISIONS.csv', [{'request_id': 'R1', 'decision_status': 'ACCEPTED', 'actual_reviewer_login': '',
-        'reviewed_commit': '', 'reviewed_manifest_sha256': '', 'evidence_url': ''}])
+    rows=read_table(packet,'REVIEW_DECISIONS.csv')
+    rows[0]['decision_status']='ACCEPTED'
+    table(packet,'REVIEW_DECISIONS.csv',rows)
     assert 'REVIEW_ACCEPTANCE_WITHOUT_EVIDENCE' in codes(packet)
 
 
 def test_review_target_manifest_detects_payload_change(packet):
-    write(packet, 'PACKET_MANIFEST.json', {'files': {'RISK_COVERAGE.csv': sha((packet/'RISK_COVERAGE.csv').read_bytes())}})
     with (packet/'RISK_COVERAGE.csv').open('a') as f:
         f.write('\n')
     assert 'REVIEW_SNAPSHOT_MISMATCH' in codes(packet)
@@ -292,7 +321,10 @@ def test_review_target_supports_explicit_git_lf_policy_across_windows_checkout(p
     name = 'RISK_COVERAGE.csv'
     raw = (packet/name).read_bytes()
     (packet/name).write_bytes(raw.replace(b'\n', b'\r\n'))
-    write(packet, 'PACKET_MANIFEST.json', {'files': {name: {'sha256': sha(raw), 'byte_policy': 'GIT_BLOB_LF_TEXT'}}})
+    manifest=json.loads((packet/'PACKET_MANIFEST.json').read_text())
+    manifest['files'][name]={'sha256':sha(raw),'byte_policy':'GIT_BLOB_LF_TEXT'}
+    write(packet,'PACKET_MANIFEST.json',manifest)
+    retarget_requests(packet)
     assert not codes(packet)
 
 
@@ -306,3 +338,62 @@ def test_step_readiness_flag_cannot_override_global_holds(packet):
     s['step789'] = {'integration_ready': True}
     write(packet, 'STATUS.json', s)
     assert 'UNAUTHORIZED_STATE_CHANGE' in codes(packet)
+
+
+@pytest.mark.parametrize('name',['PACKET_MANIFEST.json','REVIEW_DECISIONS.csv','RUN_AUTHORIZATION.json'])
+def test_final_packet_mandatory_files_cannot_be_deleted(packet,name):
+    (packet/name).unlink()
+    assert 'INVALID_DOCUMENT' in codes(packet)
+
+
+@pytest.mark.parametrize('empty',[False,True])
+def test_final_review_request_set_cannot_lose_rows(packet,empty):
+    rr=read_table(packet,'REVIEW_DECISIONS.csv')
+    table(packet,'REVIEW_DECISIONS.csv',[] if empty else rr[:1],list(rr[0]))
+    assert 'REVIEW_REQUEST_SET_MISMATCH' in codes(packet)
+
+
+@pytest.mark.parametrize('field,value',[('target_manifest_sha256','0'*64),('target_manifest_ref','OTHER.json'),('target_baseline_data_commit','f'*40)])
+def test_pending_requests_need_same_exact_payload_target(packet,field,value):
+    rr=read_table(packet,'REVIEW_DECISIONS.csv');rr[0][field]=value
+    table(packet,'REVIEW_DECISIONS.csv',rr)
+    assert 'REVIEW_TARGET_MISMATCH' in codes(packet)
+
+
+@pytest.mark.parametrize('empty',[False,True])
+def test_manifest_inventory_cannot_omit_payload(packet,empty):
+    m=json.loads((packet/'PACKET_MANIFEST.json').read_text())
+    if empty:m['files']={}
+    else:m['files'].pop('EVALUATION_PLAN.md')
+    write(packet,'PACKET_MANIFEST.json',m);retarget_requests(packet)
+    assert 'MANIFEST_INVENTORY_MISMATCH' in codes(packet)
+
+
+def test_undeclared_file_is_reported_by_name_without_reading_it(packet,monkeypatch):
+    extra=packet/'unreviewed_payload.txt';extra.write_text('PRIVATE_SYNTHETIC_FIXTURE_ONLY',encoding='utf8')
+    old=Path.read_bytes
+    def guarded(path):
+        assert path.resolve()!=extra.resolve(),'Undeclared content must not be opened'
+        return old(path)
+    monkeypatch.setattr(Path,'read_bytes',guarded)
+    assert 'MANIFEST_INVENTORY_MISMATCH' in codes(packet)
+
+
+@pytest.mark.parametrize('field',['requests_sent','new_human_reviews_received','authorized_model_requests','review_requests_prepared'])
+def test_review_run_counts_cannot_launder_execution_or_signoff(packet,field):
+    s=json.loads((packet/'STATUS.json').read_text());s['step789'][field]=1
+    write(packet,'STATUS.json',s)
+    assert 'PREPARATION_COUNT_MISMATCH' in codes(packet)
+
+
+@pytest.mark.parametrize('field',['legal_acceptance','new_model_requests','old_test_suites_rerun'])
+def test_current_authorization_flags_are_mandatory(packet,field):
+    s=json.loads((packet/'STATUS.json').read_text());s.pop(field)
+    write(packet,'STATUS.json',s)
+    assert 'STATE_SCHEMA_MISMATCH' in codes(packet)
+
+
+@pytest.mark.parametrize('value',[False,'0'])
+def test_model_budget_requires_integer_zero_not_boolean_or_string(packet,value):
+    write(packet,'RUN_AUTHORIZATION.json',{'authorized_model_requests':value,'model_run_allowed':False})
+    assert 'MODEL_RUN_NOT_AUTHORIZED' in codes(packet)

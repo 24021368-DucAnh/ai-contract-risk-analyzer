@@ -1,21 +1,24 @@
 {
   "date": "2026-12-11",
-  "scope": "NEW_PREPARATION_PACKET_STRUCTURE_AND_PROVENANCE_ONLY",
+  "scope": "LOCAL_NEW_PACKET_STRUCTURE_PROVENANCE_AND_REVIEW_TARGET_ONLY",
   "base_data_commit": "6aef6d8e67f514b2bcf758440519670bae005c8f",
-  "review_manifest_sha256": "580429b627499ee7e65b72f9da7eee99bd0ed78aa718fa9e705cdd26fafa87cb",
-  "checker_sha256": "0a5bbe748b019ef6576fc2f32c4c1306cec471b1ee1e5808eaa95df010d462a1",
-  "tests_sha256": "d7b7ca4bdf1bb7bd90f02d1fea3f27da1a65aa49031363c18fbc6ee93bbfac0a",
+  "initial_technical_review_commit": "32ddfde",
+  "superseded_manifest_sha256": "580429b627499ee7e65b72f9da7eee99bd0ed78aa718fa9e705cdd26fafa87cb",
+  "review_manifest_sha256": "9312dc2fe8cf1b2e5842aa4047c8aaace066b9b874d7e1718e32170534664acb",
+  "checker_sha256": "d45188c34344a8503c21ac45535f376b9fa90dd73430a23da1778dee8506855b",
+  "tests_sha256": "7d111f19264f829fe402957b523cd8ea754a32d481e3365e8a991e9ad6852257",
   "test_result": {
-    "new_tests_passed": 34,
-    "observed_summary": "34 passed in0.93s",
-    "old_suites_rerun": false,
-    "red_then_green_groups": [
-      27,
-      4,
-      1,
-      2
-    ],
-    "test_command": "python -B -m pytest -c research/n2_coverage_20261210/tests/pytest.ini --noconftest -o addopts= -p no:cacheprovider -p no:asyncio -q research/n2_coverage_20261210/tests/test_coverage_packet.py"
+    "new_tests_passed": 54,
+    "observed_summary": "54 passed in2.27s",
+    "original34tests_observed_red_then_green": true,
+    "review_regressions_observed_red_then_green": true,
+    "old_suites_rerun": false
+  },
+  "metric_document_checks": {
+    "M3a_analysis_date_inherited": true,
+    "event_applicability_separate": true,
+    "M2_M2b_M7_alignment_explicit": true,
+    "unmatched_FN_FP_explicit": true
   },
   "packet_check": {
     "scope": "STRUCTURE_AND_PROVENANCE_ONLY",
@@ -371,11 +374,12 @@
     "6aef6d8e67f514b2bcf758440519670bae005c8f",
     "--json"
   ],
-  "git_scope_checked_by_changed_filenames_only": true,
   "bookkeeping_hashes": {
-    "STATUS.json": "4f3b1ef5be48f63897738c1fdf66a8fd6a361353fd19b8c3e9f135e0082ab9df",
-    "REVIEW_DECISIONS.csv": "eb4a62f4daa92fa997358eaad02029dff67ac31da4bd0e09a2e280877925ffe5",
-    "EXECUTION_LOG.md": "f38907b3726bf08e940c288b74b0bd2db275528055c0cab3a40935b6fd77e744"
+    "STATUS.json": "9b73208931560787081ff4757ed97e1c09ecf399c3ea191447164c6b2afdc86a",
+    "REVIEW_DECISIONS.csv": "b69c6a8bc92fa6454f94bb5f7f12c0a1ad29128e38e7e731af04ce07e415f029",
+    "EXECUTION_LOG.md": "4787b2115acf027cc4a3dfa01fa45f2cd5ce92a3184c670369b3b02f846b0a3e",
+    "STEP789_TECHNICAL_REVIEW.md": "3526585fa45b4cb9dff8fbded169a775b2aee0aadb477d02241fc5e429046256",
+    "STEP789_FIX_CHECK_RECEIPT.json": "9d91313f6699ab470ea8dd15e26e13824a466e10f5f574d58c1980990a8871d1"
   },
   "new_model_calls": 0,
   "runtime_changed": false,
@@ -388,10 +392,13 @@
     "actual_human_decisions": 0
   },
   "integration_ready": false,
+  "fresh_reviewer_rereviewed_fixes": false,
+  "pending_record_interpretation": "46M-only source rows plus HUMAN_REVIEW_PENDING and QUALITY_NOT_EVALUATED; not independent task count or completion percentage",
   "limitations": [
-    "Metadata/hash/schema only, not law/permission/identity interpretation",
-    "No Gold/model/heldout-family quality claim",
-    "Pending records are not closed by exit0",
-    "Bookkeeping hashes record this observation, do not cover later appends"
+    "No legal/rights/identity authenticity judgment",
+    "No existing/new Gold quality or closed-family independence estimate",
+    "No metric/model execution",
+    "Known law/fact/permission/human/common-pin gaps remain",
+    "Bookkeeping hashes bind this observation; later changes require new receipt"
   ]
 }

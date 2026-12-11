@@ -1,6 +1,6 @@
 {
   "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_9",
-  "state": "TASKS_1_9_PREPARATION_COMPLETE_FRESH_TECHNICAL_REVIEW_PENDING_ALL_HUMAN_GATES_PRESERVED",
+  "state": "TASKS_1_9_PREPARATION_COMPLETE_HUMAN_LEGAL_DATA_AND_INTEGRATION_GATES_PENDING",
   "authorized_tasks": [
     1,
     2,
@@ -134,7 +134,7 @@
   },
   "step789": {
     "base_data_commit": "6aef6d8e67f514b2bcf758440519670bae005c8f",
-    "new_checker_tests": 34,
+    "new_checker_tests": 54,
     "old_tests_rerun": false,
     "review_requests_prepared": 8,
     "requests_sent": 0,
@@ -145,6 +145,23 @@
     "integration_ready": false,
     "legal_acceptance": false,
     "scope": "LOCAL_TECHNICAL_GUARD_REVIEW_PACKET_AND_CONDITIONS_ONLY",
-    "pending_gate_table": "INTEGRATION_GATES.csv"
+    "pending_gate_table": "INTEGRATION_GATES.csv",
+    "technical_review": {
+      "type": "FRESH_AI_TECHNICAL_REVIEW",
+      "reviewed_commit": "32ddfde",
+      "Critical": 0,
+      "Important": 4,
+      "Minor": 1,
+      "author_regraded_alignment_minor_to_important": true,
+      "single_fix_pass": true,
+      "fresh_reviewer_rereviewed_fixes": false,
+      "human_legal_acceptance": false,
+      "fixes_verified_by_author": true,
+      "new_unit_test_count": 54,
+      "metric_document_assertions": 4
+    },
+    "completed_preparation_on": "2026-12-11",
+    "review_target_manifest_sha256": "9312dc2fe8cf1b2e5842aa4047c8aaace066b9b874d7e1718e32170534664acb",
+    "completion_means": "Only current local preparation/structural guard/documents; human/source/legal/Gold/runtime/integration not accepted"
   }
 }
