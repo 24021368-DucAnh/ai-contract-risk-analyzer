@@ -66,6 +66,9 @@ def retarget_requests(root):
     for row in rr:
         row['target_manifest_sha256'] = h
     table(root, 'REVIEW_DECISIONS.csv', rr)
+    status=json.loads((root/'STATUS.json').read_text(encoding='utf8'))
+    status['step789']['review_target_manifest_sha256']=h
+    write(root, 'STATUS.json', status)
 
 
 @pytest.fixture
@@ -100,7 +103,7 @@ def packet(tmp_path):
     sync_manifest(r)
     table(r, 'RISK_COVERAGE.csv', [{'rule_id': 'M1', 'risk_label': 'CONTRACT_TERM_TYPE', 'priority': 'P0',
         'candidate_citation_selectors': 'BLLD2019:art20*', 'review_status': 'PENDING_HUMAN_LEGAL_REVIEW',
-        'allowed_role_basis': 'EMPLOYEE:LEGAL_VIOLATION', 'source_status': 'MISSING'}])
+        'allowed_role_basis': 'EMPLOYEE:LEGAL_VIOLATION', 'source_status': 'MISSING', 'clause_labels': 'OTHER'}])
     table(r, 'P0_CITATION_TRACE.csv', [{'matrix_rule_id': 'M1', 'selector': 'BLLD2019:art20*', 'source_ids': 'L02',
         'new_candidate_citation_ids': 'BLLD2019:art20', 'new_candidate_source_sha256': law_h,
         'new_candidate_article_locator': 'Fixture article20', 'missing_evidence': 'Legal review pending', 'status': 'NEW_PUBLIC_DRAFT_CONTENT_PENDING_LEGAL'}])
@@ -397,3 +400,30 @@ def test_current_authorization_flags_are_mandatory(packet,field):
 def test_model_budget_requires_integer_zero_not_boolean_or_string(packet,value):
     write(packet,'RUN_AUTHORIZATION.json',{'authorized_model_requests':value,'model_run_allowed':False})
     assert 'MODEL_RUN_NOT_AUTHORIZED' in codes(packet)
+
+
+@pytest.mark.parametrize('labels',['EMPLOYER_RIGHTS_OBLIGATIONS, JOB_INFO','NOT_A_CLAUSE_LABEL'])
+def test_n1_review_rejects_invalid_clause_reference_tokens(packet,labels):
+    n1_clause_fixture(packet, labels)
+    assert 'CLAUSE_VOCABULARY_MISMATCH' in {x.code for x in checker.check_packet(packet)}
+
+
+def n1_clause_fixture(packet, labels):
+    policy=json.loads((packet/'CHECK_POLICY.json').read_text(encoding='utf8'))
+    policy['clause_labels']=['OTHER','EMPLOYER_RIGHTS_OBLIGATIONS','JOB_INFO']
+    write(packet,'CHECK_POLICY.json',policy)
+    rows=read_table(packet,'RISK_COVERAGE.csv');rows[0]['clause_labels']=labels;table(packet,'RISK_COVERAGE.csv',rows)
+    p=packet/'PACKET_MANIFEST.json';m=json.loads(p.read_text(encoding='utf8'))
+    for name in ['CHECK_POLICY.json','RISK_COVERAGE.csv']:m['files'][name]=sha((packet/name).read_bytes())
+    write(packet,'PACKET_MANIFEST.json',m);retarget_requests(packet)
+
+
+def test_n1_review_accepts_semicolon_between_allowed_labels(packet):
+    n1_clause_fixture(packet,'EMPLOYER_RIGHTS_OBLIGATIONS;JOB_INFO')
+    assert not [x for x in checker.check_packet(packet) if x.severity=='ERROR']
+
+
+def test_n1_review_rejects_stale_current_phase_target(packet):
+    p=packet/'STATUS.json';status=json.loads(p.read_text(encoding='utf8'))
+    status['step789']['review_target_manifest_sha256']='0'*64;write(packet,'STATUS.json',status)
+    assert 'REVIEW_TARGET_MISMATCH' in {x.code for x in checker.check_packet(packet)}

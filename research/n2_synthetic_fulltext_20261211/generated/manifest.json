@@ -17,7 +17,7 @@
     "documents/SYN12-0010.txt": "4ca4f7c879e8fc2df8cedc13351ccff63c3bfaea92d9879352a48ccc75df7ee2",
     "documents/SYN12-0011.txt": "d0a68d9bbb1f378559181dcb2d3f232db5344f2111e297283600f066abb50343",
     "documents/SYN12-0012.txt": "73afecef51bbc2fd5b7968af1313154008264376c6d1280eddc3129fbb4dd857",
-    "records.jsonl": "8ee20cf2554054ff2ddaa033339f5bd28b2baed7d51ccd6fa6d23b6365a7beb9",
+    "records.jsonl": "66e43116adbf6c25c7a891b1031981fddb3c229e6fda2b513bd9ec3539783950",
     "review_intents.jsonl": "693a46d2e2fa9a301c0992183e6ec36553de5e94c6e0f95f15c34f865e8da205",
     "statistics.json": "5b08eb6e8daec4f61d4ef58cb5e99d5ee87753ff4289353e5b946ee4b79c1f8e"
   },
@@ -32,6 +32,6 @@
   },
   "legal_acceptance": false,
   "model_requests": 0,
-  "spec_file_sha256": "4c0c32b00da736a71480899109237274a7f0ad7287c89fe9c4b420955a351c56",
-  "spec_sha256": "2c997fd2082578c47d6ad88d8181e16e2cb499d777519a38f2b9769bb96d806e"
+  "spec_file_sha256": "3a00acfefc9fb60ff2bfe342f1cdb6aab19113aa36ca1e7b5968f047f9f2f5a2",
+  "spec_sha256": "6e1ab3155528fc5b67db9b25d6511caf548f07d41304e4439fdb5288cafa81d7"
 }

@@ -225,3 +225,9 @@ def test_review_authored_coherence(spec):
     assert '10 tháng' in g3['variants'][0]['target_body']
     for g in [g2,g3]:
         assert 'áp dụng mục riêng của hợp đồng' not in next(x['body'] for x in g['sections'] if x['section_id']=='S03')
+
+
+def test_n1_review_reserved_target_name_never_points_elsewhere(spec):
+    for group in spec['templates']:
+        misleading=[s for s in group['sections'] if s['section_id']=='TARGET' and group['target_section_id']!='TARGET']
+        assert not misleading

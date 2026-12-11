@@ -161,7 +161,12 @@
       "metric_document_assertions": 4
     },
     "completed_preparation_on": "2026-12-11",
-    "review_target_manifest_sha256": "9312dc2fe8cf1b2e5842aa4047c8aaace066b9b874d7e1718e32170534664acb",
-    "completion_means": "Only current local preparation/structural guard/documents; human/source/legal/Gold/runtime/integration not accepted"
+    "review_target_manifest_sha256": "ccc3beb8a56e43903880a96e78c764b70695b3639cf92151cc3b2d2252bcaf9b",
+    "completion_means": "Only current local preparation/structural guard/documents; human/source/legal/Gold/runtime/integration not accepted",
+    "previous_review_target_before_N1_20261211": {
+      "sha256": "9312dc2fe8cf1b2e5842aa4047c8aaace066b9b874d7e1718e32170534664acb",
+      "status": "HISTORICAL_BEFORE_METADATA_CORRECTION",
+      "human_acceptance": false
+    }
   }
 }

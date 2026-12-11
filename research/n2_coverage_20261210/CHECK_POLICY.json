@@ -135,7 +135,7 @@
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "RISK_COVERAGE.csv": {
-      "sha256": "232ee2ec917d6e72b4826e301fc1a499c371e2d8fa81a9a6cc095bc29febb3e5",
+      "sha256": "ac78c1c91fc1887fa7753717cd40b4a2f343eba86bfe2b4dcc226e2e4924ed3d",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "SCOPE.md": {
@@ -391,5 +391,13 @@
   "generated_cache_directory_exclusions": [
     "__pycache__",
     ".pytest_cache"
-  ]
+  ],
+  "authorized_metadata_corrections": {
+    "RISK_COVERAGE.csv": {
+      "previous_sha256": "232ee2ec917d6e72b4826e301fc1a499c371e2d8fa81a9a6cc095bc29febb3e5",
+      "current_sha256": "ac78c1c91fc1887fa7753717cd40b4a2f343eba86bfe2b4dcc226e2e4924ed3d",
+      "review": "https://github.com/24021368-DucAnh/ai-contract-risk-analyzer/pull/36#pullrequestreview-6292692609",
+      "scope": "Two Clause label delimiters only, no new risk/role/basis/source/annotation decision"
+    }
+  }
 }

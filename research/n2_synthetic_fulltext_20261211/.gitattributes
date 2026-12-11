@@ -6,3 +6,4 @@
 *.py text eol=lf
 *.ini text eol=lf
 *.pdf binary
+generated/documents/*.txt text eol=lf whitespace=-blank-at-eof

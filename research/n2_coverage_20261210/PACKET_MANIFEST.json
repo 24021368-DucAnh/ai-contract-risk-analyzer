@@ -37,7 +37,7 @@
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "CHECK_POLICY.json": {
-      "sha256": "a8c1a0f3f7269cf0821d6fdf9e23923d8c90ae204e044746159d5d606477187a",
+      "sha256": "615a4b3017ea54680f1e289a53434a9b5aa79e5a3d9070fef6c67b0e144c69d5",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "CONTRACT_SOURCE_REGISTER.csv": {
@@ -125,7 +125,7 @@
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "RISK_COVERAGE.csv": {
-      "sha256": "232ee2ec917d6e72b4826e301fc1a499c371e2d8fa81a9a6cc095bc29febb3e5",
+      "sha256": "ac78c1c91fc1887fa7753717cd40b4a2f343eba86bfe2b4dcc226e2e4924ed3d",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "RUN_AUTHORIZATION.json": {
@@ -301,7 +301,7 @@
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "tests/test_coverage_packet.py": {
-      "sha256": "7d111f19264f829fe402957b523cd8ea754a32d481e3365e8a991e9ad6852257",
+      "sha256": "0e0620862becf06ed7d48c7bc6d56fbf6a6f7021eff886334eff52ec4b7c074c",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "tools/README.md": {
@@ -309,7 +309,7 @@
       "byte_policy": "GIT_BLOB_LF_TEXT"
     },
     "tools/check_coverage_packet.py": {
-      "sha256": "d45188c34344a8503c21ac45535f376b9fa90dd73430a23da1778dee8506855b",
+      "sha256": "646b0781f8fdcf0b364f32aeab126973797006f8dbaca5fe1f2fe5f9bc9c8499",
       "byte_policy": "GIT_BLOB_LF_TEXT"
     }
   },

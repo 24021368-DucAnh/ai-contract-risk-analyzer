@@ -226,6 +226,9 @@ def check_packet(root: Path) -> list[Finding]:
 
         review_manifest = r.doc('PACKET_MANIFEST.json', ['files', 'excluded_bookkeeping', 'baseline_data_content_commit'])
         review_digest = _sha(r.raw('PACKET_MANIFEST.json'))
+        if phase.get('review_target_manifest_sha256') != review_digest:
+            r.add('REVIEW_TARGET_MISMATCH', 'STATUS.json', 'step789.review_target_manifest_sha256',
+                'Current phase must bind the current manifest; earlier receipts remain historical.')
         declared = review_manifest['files']
         expected_payload = policy['payload_files']
         if not isinstance(declared, dict) or not isinstance(expected_payload, list):
@@ -359,9 +362,13 @@ def check_packet(root: Path) -> list[Finding]:
         if not isinstance(labels, dict) or not labels or any(k not in policy['clause_labels'] or v != {} for k, v in labels.items()):
             r.add('UNREVIEWED_RETRIEVAL_WEIGHTS', 'corpus_candidate/label_map.yaml', message='Only canonical empty-weight placeholders in this packet.')
 
-        matrix = r.keyed(r.table('RISK_COVERAGE.csv', ['rule_id', 'risk_label', 'priority', 'candidate_citation_selectors', 'allowed_role_basis', 'review_status']), 'rule_id', 'RISK_COVERAGE.csv')
+        matrix = r.keyed(r.table('RISK_COVERAGE.csv', ['rule_id', 'risk_label', 'priority', 'candidate_citation_selectors', 'allowed_role_basis', 'review_status', 'clause_labels']), 'rule_id', 'RISK_COVERAGE.csv')
         if {x['risk_label'] for x in matrix.values()} != set(policy['risk_labels']):
             r.add('RISK_VOCABULARY_MISMATCH', 'RISK_COVERAGE.csv', message='Risk vocabulary differs from frozen check policy.')
+        for q in matrix.values():
+            tokens = q['clause_labels'].split(';')
+            if not tokens or any(token not in policy['clause_labels'] for token in tokens):
+                r.add('CLAUSE_VOCABULARY_MISMATCH', 'RISK_COVERAGE.csv', q['rule_id'], 'Clause references must be semicolon-separated exact canonical labels.')
         traces = r.table('P0_CITATION_TRACE.csv', ['matrix_rule_id', 'selector', 'source_ids', 'new_candidate_citation_ids', 'new_candidate_source_sha256', 'new_candidate_article_locator', 'missing_evidence'])
         expected = {(q['rule_id'], s) for q in matrix.values() if q['priority'] == 'P0' for s in q['candidate_citation_selectors'].split(';') if s}
         trace_keys = [(x['matrix_rule_id'], x['selector']) for x in traces]
