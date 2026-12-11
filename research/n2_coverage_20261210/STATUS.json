@@ -1,13 +1,16 @@
 {
-  "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_6",
-  "state": "TASKS_1_6_PREPARATION_COMPLETE_ANNOTATION_LEGAL_AND_SOURCE_GATES_PENDING",
+  "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_9",
+  "state": "TASKS_1_9_PREPARATION_COMPLETE_FRESH_TECHNICAL_REVIEW_PENDING_ALL_HUMAN_GATES_PRESERVED",
   "authorized_tasks": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9
   ],
   "tasks": {
     "1": "PREPARATION_COMPLETE_NOT_PRODUCT_SCOPE_APPROVAL",
@@ -16,7 +19,9 @@
     "4": "DRAFT_SOURCE_PACK_PREPARATION_COMPLETE_LEGAL_AND_APPLICABILITY_REVIEW_PENDING",
     "5": "SOURCE_REGISTER_AND_FAMILY_SPLIT_PREPARATION_COMPLETE_ZERO_NEW_REAL_INTAKE",
     "6": "PROTOCOL_AND_PROVISIONAL_INDEX_PREPARATION_COMPLETE_HUMAN_ANNOTATION_NOT_STARTED",
-    "7_to_9": "NOT_STARTED_NOT_AUTHORIZED_THIS_TURN"
+    "7": "TECHNICAL_PACKET_CHECK_COMPLETE_HUMAN_LEGAL_AND_QUALITY_PENDING",
+    "8": "LOCAL_REVIEW_PACKET_PREPARED_NOT_SENT_NO_NEW_HUMAN_ACCEPTANCE",
+    "9": "CONDITIONS_PREPARED_INTEGRATION_AND_MODEL_EXECUTION_NOT_AUTHORIZED"
   },
   "data_branch": "n2/law-coverage-20261210",
   "baseline_data_commit": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
@@ -122,6 +127,24 @@
       "targeted_regressions_observed_red_then_green": true,
       "fresh_reviewer_rereviewed_fixes": false,
       "human_legal_approval": false
-    }
+    },
+    "as_of_commit": "6aef6d8e67f514b2bcf758440519670bae005c8f",
+    "as_of_date": "2026-12-11",
+    "historical_status_note": "Task7–9 NOT_STARTED fields in step56 artifacts describe prior sealed preparation; current status is top-level tasks/step789."
+  },
+  "step789": {
+    "base_data_commit": "6aef6d8e67f514b2bcf758440519670bae005c8f",
+    "new_checker_tests": 34,
+    "old_tests_rerun": false,
+    "review_requests_prepared": 8,
+    "requests_sent": 0,
+    "new_human_reviews_received": 0,
+    "pipeline_reference_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+    "runtime_authorized": false,
+    "authorized_model_requests": 0,
+    "integration_ready": false,
+    "legal_acceptance": false,
+    "scope": "LOCAL_TECHNICAL_GUARD_REVIEW_PACKET_AND_CONDITIONS_ONLY",
+    "pending_gate_table": "INTEGRATION_GATES.csv"
   }
 }

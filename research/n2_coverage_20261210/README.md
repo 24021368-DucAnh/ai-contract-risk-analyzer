@@ -13,3 +13,6 @@ NhánhData riêng n2/law-coverage-20261210, base34dea22. Checkoutthưa docs/rese
 
 ## Tiếp tục bước5–6,11/12/2026
 Userđãgiaobước5–6; cácđoạnkhônglàmbước3–9ởtrên/SCOPElàtrạngtháilịchsử. ĐọcSTEP56_README vàSTATUSchoủyquyền/trạngtháimới; chưa cóannotation/Goldaccepted/runtime.
+
+## Tiếp tục bước7–9, ngày11/12/2026
+Đã được giao bộ kiểm mới và chuẩn bị hồ sơ review/điều kiện tích hợp. ĐọcSTEP789_README, REVIEW_PACKET vàSTATUS cho trạng thái mới; cácđoạnscope cũ cómốc riêng. Quyền/human/legal/model/runtime gates khôngđổi từ việc hoàn thành hồ sơ chuẩn bị.
