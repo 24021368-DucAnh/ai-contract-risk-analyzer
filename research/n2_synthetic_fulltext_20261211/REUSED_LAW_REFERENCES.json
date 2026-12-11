@@ -8,8 +8,12 @@
     "BLLD2019:art61",
     "BLLD2019:art62",
     "BLLD2019:art105",
-    "BLLD2019:art109"
+    "BLLD2019:art109",
+    "BLLD2019:art29:cl1",
+    "BLLD2019:art29:cl2"
   ],
   "scope": "Previously prepared source content reused, not reaudit/Gold/legalapproval",
-  "new_delta_ref": "legal_delta/PROVISIONS.jsonl"
+  "new_delta_ref": "legal_delta/PROVISIONS.jsonl",
+  "local_snapshot": "legal_delta/REUSED_PROVISIONS.jsonl",
+  "local_snapshot_sha256": "bc580dd4b6d66948ec44ca4692abc8edb4d537b61c26cbdbef9e765bfe57c647"
 }

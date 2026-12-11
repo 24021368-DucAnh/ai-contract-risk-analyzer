@@ -17,7 +17,7 @@ EXPECTED_HOLDS={'HOLD_RUNTIME':16,'ATVSLD_HOLD_REPRODUCIBILITY':2,'BR011_BR015_r
     'C5':'INCOMPLETE_FIRST_ATTEMPT','C6':'OPEN','X25':'PENDING_INDEPENDENT_SIGNOFF','ND293_runtime':'EXCLUDED'}
 PII=re.compile(r'\b[^\s@]+@[^\s@]+\.[^\s@]+\b|\b\d{9,12}\b')
 SOURCE_INPUTS=('RIGHTS_AND_SCOPE.json','REUSED_LAW_REFERENCES.json','legal_delta/PROVISIONS.jsonl','legal_delta/SOURCE_RECEIPTS.json',
-    'legal_delta/BLLD18_SELECTED_CONTEXT_PAGES.pdf','legal_delta/ND145_SELECTED_CONTEXT_PAGES.pdf')
+    'legal_delta/BLLD18_SELECTED_CONTEXT_PAGES.pdf','legal_delta/ND145_SELECTED_CONTEXT_PAGES.pdf','legal_delta/REUSED_PROVISIONS.jsonl')
 
 
 @dataclass(frozen=True)
@@ -62,6 +62,12 @@ def _validate_spec(s):
         vs=t['variants']
         if len(vs)!=4 or {v['kind'] for v in vs}!=set(KINDS):
             raise ValueError('Need base/potential/exception/missingfact once each')
+        bodies=[nfc(v['target_body']).strip() for v in vs]
+        if len(set(bodies))!=4:raise ValueError('Four distinct canonical variant bodies required')
+        keys=set(vs[0]['facts'])
+        if any(set(v['facts'])!=keys for v in vs):raise ValueError('Consistent fact fields required')
+        mf=next(v for v in vs if v['kind']=='MISSING_FACT')
+        if not any(x is None for x in mf['facts'].values()):raise ValueError('Missing-fact variant must retain an UNKNOWN')
         target=next(x for x in rows if x['section_id']==t['target_section_id'])
         base=next(v for v in vs if v['kind']=='BASE')
         if nfc(base['target_body'])!=nfc(target['body']):
@@ -166,7 +172,24 @@ def check_batch(root):
                 or rights.get('model_inference_authorized') is not False or rights.get('publication_authorized') is not False
                 or rights.get('merge_authorized') is not False or not {'LOCAL_AUTHORING','LOCAL_GENERATOR_VALIDATOR','LOCAL_REVIEW'}<=set(rights.get('allowed_use',[]))):
             add('RIGHTS_SCOPE_CHANGED',message='Only user-authorized local project-authored fiction is permitted.')
+        if status.get('assistance')!='AI-assisted' or status.get('data_status')!='PROVISIONAL' or status.get('split')!='UNASSIGNED_REVIEW_ONLY':
+            add('SCOPE_CHANGED',message='Provisional assistance and unassigned split required.')
+        if (set(rights.get('allowed_use',[]))!={'LOCAL_AUTHORING','LOCAL_GENERATOR_VALIDATOR','LOCAL_REVIEW'}
+            or rights.get('legal_ownership_claim') is not False or rights.get('human_permission_signature_created') is not False
+            or type(rights.get('project_model_requests')) is not int or rights['project_model_requests']!=0):
+            add('RIGHTS_SCOPE_CHANGED',message='No extra rights, ownership, signatures or model authorization.')
+        reused=doc('REUSED_LAW_REFERENCES.json');snapshot=lines('legal_delta/REUSED_PROVISIONS.jsonl')
+        ids=[x['citation_id'] for x in snapshot]
+        if (len(set(ids))!=len(ids) or set(ids)!=set(reused['reused_ids']) or reused.get('local_snapshot')!='legal_delta/REUSED_PROVISIONS.jsonl'
+            or sha(_safe(root,reused['local_snapshot']).read_bytes())!=reused.get('local_snapshot_sha256')):
+            add('CITATION_UNRESOLVED',message='Reused snapshot must match declared IDs/hash.')
+        declared=set(ids)|{x['citation_id'] for x in lines('legal_delta/PROVISIONS.jsonl')}
+        if any(c not in declared for t in spec['templates'] for c in t['basis_references']):
+            add('CITATION_UNRESOLVED',message='Every intent citation must resolve in the bound local inventory.')
         manifest=doc('generated/manifest.json')
+        expected_flags={'batch_id':spec['batch_id'],'data_status':'PROVISIONAL','assistance':'AI-assisted','codepoint_spans_not_gold':True,'model_requests':0,'legal_acceptance':False}
+        if any(type(manifest.get(k)) is not type(v) or manifest.get(k)!=v for k,v in expected_flags.items()):
+            add('MANIFEST_METADATA_MISMATCH',message='Manifest flags must bind provisional local-only output.')
         file_names={r['relative_path'] for r in expected['records']}|{'records.jsonl','changes.jsonl','review_intents.jsonl','statistics.json'}
         actual={p.relative_to(out).as_posix() for p in out.rglob('*') if p.is_file()}-{'manifest.json'}
         if actual!=file_names or set(manifest['files'])!=file_names:
@@ -178,7 +201,7 @@ def check_batch(root):
             add('SPEC_BINDING_MISMATCH',message='Authoring source changed since generation.')
         if manifest.get('data_status')!='PROVISIONAL' or manifest.get('legal_acceptance') is not False or manifest.get('model_requests')!=0:
             add('GOLD_PROMOTION_NOT_ALLOWED',message='Manifest is provisional and does not authorize model or legal acceptance.')
-        if set(manifest.get('input_files',{}))!=set(SOURCE_INPUTS):add('INPUT_BINDING_MISMATCH',message='All six local source/rights input files must be bound.')
+        if set(manifest.get('input_files',{}))!=set(SOURCE_INPUTS):add('INPUT_BINDING_MISMATCH',message='All local source/rights input files must be bound.')
         for name in SOURCE_INPUTS:
             if sha(_safe(root,name).read_bytes())!=manifest.get('input_files',{}).get(name):add('INPUT_BINDING_MISMATCH',name,'Local source/rights input differs from generation input.')
         rr=lines('generated/records.jsonl');byid={}
@@ -196,6 +219,7 @@ def check_batch(root):
                 if r['relative_path']!=e['relative_path']:raise ValueError('record path is not expected opaque document path')
             except (ValueError,TypeError):
                 add('UNSAFE_PATH',did,'Refuse unexpected/outside document path before content read.');continue
+            if canonical(r)!=canonical(e):add('RECORD_METADATA_MISMATCH',did,'Every record field must equal deterministic source output.')
             raw=texts[did];text=raw.decode('utf8')
             if sha(raw)!=r['sha256']:add('DOCUMENT_HASH_MISMATCH',did,'Canonical bytes differ from record.')
             if text!=expected['texts'][did]:add('TEXT_SPEC_MISMATCH',did,'Canonical text differs from authored controlled variant.')
@@ -220,6 +244,10 @@ def check_batch(root):
         stats=doc('generated/statistics.json')
         for key,value in {'documents':12,'template_groups':3,'conservative_batch_families':1,'derived_variants':9,'new_real_contracts':0,'accepted_gold':0,'human_decisions':0}.items():
             if type(stats.get(key)) is not int or stats[key]!=value:add('COUNT_MISMATCH',key,'Counts are synthetic document/control units only.')
+        expected_stats={'documents':12,'template_groups':3,'conservative_batch_families':1,'derived_variants':9,
+            'new_real_contracts':0,'accepted_gold':0,'human_decisions':0,'runtime_ready':False,'independent_family_claim':False,
+            'codepoints':{r['document_id']:r['codepoints'] for r in expected['records']}}
+        if canonical(stats)!=canonical(expected_stats):add('STATISTICS_METADATA_MISMATCH',message='All counts and flags must match deterministic output.')
         laws=lines('legal_delta/PROVISIONS.jsonl');receipts=doc('legal_delta/SOURCE_RECEIPTS.json')
         sources={s['source_id']:s for s in receipts['sources']}
         if len(laws)!=4 or set(sources)!={'BLLD18','ND145'}:add('LAW_SOURCE_BINDING_MISMATCH',message='Exactly four scoped newprovisions and two official sourcebindings expected.')

@@ -1,5 +1,5 @@
 {
-  "state": "LOCAL_BATCH_PREPARED_PENDING_TECHNICAL_REVIEW",
+  "state": "LOCAL_PREPARATION_COMPLETE_PROVISIONAL_PENDING_HUMAN_LEGAL_REVIEW",
   "baseline_commit": "8b224be582a05e45b658cf6e1ac141a0ff044acf",
   "assistance": "AI-assisted",
   "data_status": "PROVISIONAL",
@@ -22,5 +22,6 @@
   "T1_T2_opened": false,
   "Gold_RC02_changed": false,
   "pushed": false,
-  "merged": false
+  "merged": false,
+  "technical_review": "ONE_FRESH_AI_TECHNICAL_REVIEW_WITH_SINGLE_AUTHOR_FIX_PASS_NOT_HUMAN_SIGNOFF"
 }

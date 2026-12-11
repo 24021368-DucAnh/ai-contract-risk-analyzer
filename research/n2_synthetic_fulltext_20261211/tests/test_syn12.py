@@ -187,3 +187,41 @@ def test_missing_local_rights_receipt_is_rejected(packet):
 def test_source_delta_content_hash_is_bound(packet):
     p=packet/'legal_delta/PROVISIONS.jsonl';rr=jl(p);rr[0]['content_sha256']='0'*64;writejl(p,rr)
     assert 'LAW_SOURCE_BINDING_MISMATCH' in errors(packet)
+
+
+@pytest.mark.parametrize('field,value',[('variant_kind','MISSING_FACT'),('target_body','wrong'),('codepoints',1),('template_group_id','wrong'),('technical_spans_are_gold_evidence',True)])
+def test_review_complete_record_binding(packet,field,value):
+    alter_record(packet,lambda rr:rr[0].update({field:value}))
+    assert errors(packet)
+
+@pytest.mark.parametrize('file,field,value',[('statistics.json','runtime_ready',True),('statistics.json','independent_family_claim',True),('manifest.json','codepoint_spans_not_gold',False),('manifest.json','assistance','Human-certified')])
+def test_review_all_manifest_statistics_flags(packet,file,field,value):
+    p=packet/'generated'/file;d=json.loads(p.read_text(encoding='utf8'));d[field]=value;p.write_text(json.dumps(d),encoding='utf8')
+    if file!='manifest.json':rebase_manifest(packet)
+    assert errors(packet)
+
+def test_review_identical_variant_not_nine_distinct_changes(spec):
+    g=spec['templates'][2];g['variants'][1]['target_body']=g['variants'][0]['target_body'];g['variants'][1]['facts']=copy.deepcopy(g['variants'][0]['facts'])
+    with pytest.raises(ValueError):tool.build(spec)
+
+def test_review_missing_fact_must_remain_unknown(spec):
+    g=spec['templates'][2];g['variants'][3]['facts']['funding']='chưa được xác định'
+    g['variants'][3]['facts']['fixed_penalty']='chưa chốt'
+    g['variants'][3]['facts']['employer_training_budget']='chưa có'
+    with pytest.raises(ValueError):tool.build(spec)
+
+def test_review_all_citations_declared_and_resolved(packet):
+    s=json.loads((packet/'spec.json').read_text(encoding='utf8'));s['templates'][0]['basis_references'].append('UNKNOWN:NOT_A_SOURCE')
+    (packet/'spec.json').write_text(json.dumps(s,ensure_ascii=False),encoding='utf8')
+    # check may also detect old output; source resolver must specifically reject unknownID.
+    assert 'CITATION_UNRESOLVED' in errors(packet)
+
+def test_review_authored_coherence(spec):
+    g2=spec['templates'][1];g3=spec['templates'][2]
+    risk=g2['variants'][1]['target_body']
+    assert 'làm liên tục đến lúc bàn giao' not in risk
+    assert '05 phút' in risk and '30 phút liên tục' in risk and 'được tính vào giờ làm việc' in risk
+    assert 'khoản chi thực tế 24.000.000 đồng' not in g3['variants'][1]['target_body']
+    assert '10 tháng' in g3['variants'][0]['target_body']
+    for g in [g2,g3]:
+        assert 'áp dụng mục riêng của hợp đồng' not in next(x['body'] for x in g['sections'] if x['section_id']=='S03')

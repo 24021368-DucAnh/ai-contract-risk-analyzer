@@ -14,7 +14,7 @@ Trước khi hết hạn, hai bên trao đổi về nhu cầu tiếp tục, tìn
 
 Điều 3. Công việc, địa điểm và bàn giao
 Bên B thực hiện công việc đóng gói sản phẩm thông thường, không mô phỏng công việc nặng nhọc hoặc nguy hiểm tại [NOI_LAM_VIEC_GIA_B]. Phạm vi nhiệm vụ gồm nhận yêu cầu, thực hiện công việc theo phân công đã thống nhất, ghi nhận kết quả và bàn giao cho người tiếp nhận. Người quản lý trực tiếp được xác định bằng token [QUAN_LY_GIA_B]; yêu cầu vượt phạm vi nhiệm vụ được trao đổi trước khi thực hiện.
-Bên A cung cấp mô tả công việc và hướng dẫn sử dụng thiết bị. Bên B kiểm tra yêu cầu, báo cáo việc không rõ hoặc điều kiện có thể ảnh hưởng an toàn/chất lượng. Thay đổi địa điểm hoặc nội dung công việc không mặc nhiên được cho phép bởi một chỉ dẫn miệng; nếu thuộc điều chuyển tạm thời thì áp dụng mục riêng của hợp đồng, nếu sửa thỏa thuận lâu dài thì phải xác định hình thức và sự đồng ý cần thiết.
+Bên A cung cấp mô tả công việc và hướng dẫn sử dụng thiết bị. Bên B kiểm tra yêu cầu, báo cáo việc không rõ hoặc điều kiện có thể ảnh hưởng an toàn/chất lượng. Thay đổi địa điểm hoặc nội dung công việc không mặc nhiên được cho phép bởi một chỉ dẫn miệng; mọi đề nghị điều chuyển tạm thời cần văn bản riêng làm rõ căn cứ, thời gian, thông báo và tiền lương trước khi thực hiện; nếu sửa thỏa thuận lâu dài thì phải xác định hình thức và sự đồng ý cần thiết.
 
 Điều 4. Tiền lương và phương thức thanh toán
 Tiền lương công việc theo hợp đồng là 20.000.000 đồng mỗi tháng. Các khoản bổ sung hoặc thưởng, nếu được thỏa thuận riêng, phải nêu điều kiện, thời điểm và cách xác định, không ngầm dùng để thay tiền lương công việc. Trường hợp chuyển tạm thời, nghỉ hoặc tham gia chương trình học được đối chiếu với mục tương ứng và diễn biến thực tế.
