@@ -1,0 +1,10 @@
+{
+  "files_sha256": {
+    "research/n2_coverage_20261210/corpus_candidate/PROVENANCE.jsonl": "49c8a3420e451635192f692403df32d09b971ac9cddc9194b374cebdb3fc4abf",
+    "research/n2_coverage_20261210/corpus_candidate/manifest.yaml": "88d59e8b922bcd27e933e4a17fee3eee41b39ff2dca6bd8baa450c7440998675",
+    "research/n2_coverage_20261210/corpus_candidate/provisions.jsonl": "8757514bae2d8582b7500115a892cb4451c3acb98dda01ef8425a292e3af5c22"
+  },
+  "published_input_commit": "8ff3087529231f901003e8a1b3c99d97594c4bc0",
+  "scope": "EXISTING_PUBLIC_DRAFT_ONLY_NO_PDF_REEXTRACTION",
+  "source_count": 49
+}
