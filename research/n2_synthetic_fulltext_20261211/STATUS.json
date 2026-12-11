@@ -1,0 +1,26 @@
+{
+  "state": "LOCAL_BATCH_PREPARED_PENDING_TECHNICAL_REVIEW",
+  "baseline_commit": "8b224be582a05e45b658cf6e1ac141a0ff044acf",
+  "assistance": "AI-assisted",
+  "data_status": "PROVISIONAL",
+  "holds": {
+    "HOLD_RUNTIME": 16,
+    "ATVSLD_HOLD_REPRODUCIBILITY": 2,
+    "BR011_BR015_runtime_citation": "HOLD",
+    "C5": "INCOMPLETE_FIRST_ATTEMPT",
+    "C6": "OPEN",
+    "X25": "PENDING_INDEPENDENT_SIGNOFF",
+    "ND293_runtime": "EXCLUDED"
+  },
+  "family_status": "ONE_CONSERVATIVE_BATCH_FAMILY_NOT_PROOF_OF_INDEPENDENCE",
+  "split": "UNASSIGNED_REVIEW_ONLY",
+  "legal_acceptance": false,
+  "new_gold": 0,
+  "human_reviews_completed": 0,
+  "runtime_changed": false,
+  "project_model_requests": 0,
+  "T1_T2_opened": false,
+  "Gold_RC02_changed": false,
+  "pushed": false,
+  "merged": false
+}

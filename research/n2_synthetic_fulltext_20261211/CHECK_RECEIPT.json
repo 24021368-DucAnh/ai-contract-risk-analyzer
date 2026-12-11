@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "kind": "LOCAL_TECHNICAL_CHECK_NOT_LEGAL_ACCEPTANCE",
+  "test_result": "28 passed in 2.49s",
+  "test_scope": "Only new tests/test_syn12.py; old tests/audits/scorers not rerun",
+  "tests_command": "python -B -m pytest -c research/n2_synthetic_fulltext_20261211/tests/pytest.ini --noconftest -o addopts= -p no:cacheprovider -p no:asyncio -q research/n2_synthetic_fulltext_20261211/tests/test_syn12.py --tb=short",
+  "errors": 0,
+  "pending": [
+    "LEGAL_REVIEW_PENDING",
+    "INDEPENDENCE_NOT_ESTABLISHED"
+  ],
+  "documents": 12,
+  "derived_variants": 9,
+  "conservative_families": 1,
+  "accepted_gold": 0,
+  "human_reviews_completed": 0,
+  "project_model_requests": 0,
+  "source_additions": [
+    "BLLD29cl3",
+    "BLLD29cl4",
+    "ND145Art63",
+    "ND145Art64"
+  ],
+  "local_files_sha256": {
+    "tools/syn12.py": "b78889dc737d718641c9bf95e751a7380f5f3c6ed483fd6b8c002e20ae29517a",
+    "tests/test_syn12.py": "63e9feaa1333378befe79d0234ccc6e552c4ba676458f93557d3da0bf2697ace",
+    "spec.json": "dd2f88506330203cff55622864670918909a009823d587525e0de6062b90e427",
+    "generated/manifest.json": "38f9828d8a73213d18d8613f33539ab579229f6f0531f2b255ce6898e6889b8a"
+  }
+}
