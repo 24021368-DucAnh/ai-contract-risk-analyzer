@@ -1,0 +1,82 @@
+{
+  "observed_date": "2026-12-11",
+  "scope": "LOCAL_STRUCTURAL_TECHNICAL_ONLY",
+  "base_commit": "76d5769d045d3245df6f908cbf1d035735e456ae",
+  "input_published_commit": "8ff3087529231f901003e8a1b3c99d97594c4bc0",
+  "technical_check": {
+    "errors": [],
+    "sources": 49,
+    "units_by_kind": {
+      "ARTICLE": 47,
+      "CLAUSE": 132,
+      "POINT": 74,
+      "INHERITED_CLAUSE": 2
+    },
+    "units": 255,
+    "pending_records": 111,
+    "pending_by_code": {
+      "LEGAL_AND_EFFECTIVITY_REVIEW_PENDING": 49,
+      "DISPLAY_LINE_JOINS_NOT_PARAGRAPH_ADJUDICATION": 48,
+      "UNNUMBERED_ARTICLE": 11,
+      "UNNUMBERED_LIST_REQUIRES_REVIEW": 1,
+      "MISSING_ARTICLE_CONTEXT": 2
+    },
+    "new_law_sources": 0,
+    "new_gold": 0,
+    "model_calls": 0,
+    "runtime_authorized_units": 0,
+    "scope": "LOCAL_STRUCTURAL_TECHNICAL_ONLY",
+    "holds": {
+      "HOLD_RUNTIME": 16,
+      "ATVSLD": "2_HOLD_REPRODUCIBILITY_STOP",
+      "BR011_BR015": "CITATION_HOLD",
+      "C5": "INCOMPLETE_FIRST_ATTEMPT",
+      "C6": "OPEN",
+      "X25": "PENDING_INDEPENDENT_SIGNOFF",
+      "ND293": "EXCLUDED_FROM_RUNTIME"
+    },
+    "verification_boundary": {
+      "source_files": [
+        "research/n2_coverage_20261210/corpus_candidate/PROVENANCE.jsonl",
+        "research/n2_coverage_20261210/corpus_candidate/manifest.yaml",
+        "research/n2_coverage_20261210/corpus_candidate/provisions.jsonl"
+      ],
+      "package_descriptors": [
+        "INPUTS.json"
+      ],
+      "generated_files": [
+        "manifest.json",
+        "review_queue.jsonl",
+        "units.jsonl"
+      ],
+      "uncovered_package_files": [
+        "CHECK_RECEIPT.json",
+        "README.md",
+        "OTHER_FILES_OUTSIDE_GENERATED"
+      ],
+      "generator_bytes_bound_by_generated_manifest": true
+    }
+  },
+  "independent_invariant_checks": {
+    "all_unit_raw_spans_and_hashes": 255,
+    "all_whitespace_edits_replayed": true,
+    "nonwhitespace_characters_preserved": true,
+    "versioned_parent_containment_and_prefix_context": true,
+    "child_spans_partition_parent_body_after_intro": true
+  },
+  "tests": {
+    "new_package_tests": 35,
+    "passed": 35,
+    "old_suites_rerun": false
+  },
+  "lint": "SCOPED_RUFF_PASS",
+  "protected_tracked_files_unchanged": true,
+  "source_audit_rerun": false,
+  "new_pdfs": 0,
+  "model_calls": 0,
+  "pushed": false,
+  "merged": false,
+  "legal_acceptance": false,
+  "human_reviews_added": 0,
+  "final_ai_review": "FINDINGS_FIXED_BY_AUTHOR_9_REGRESSIONS_RED_TO_GREEN_NOT_REREVIEWED_NOT_HUMAN_SIGNOFF"
+}

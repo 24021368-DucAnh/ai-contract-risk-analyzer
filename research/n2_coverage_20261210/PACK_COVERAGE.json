@@ -1,0 +1,189 @@
+{
+  "scope": "FIVE_P0_REVIEW_PACKS_NOT_ALL21_RISKS_COMPLETED",
+  "packs": [
+    {
+      "pack": "term_and_changes",
+      "rule_ids": [
+        "N2P0-A01",
+        "N2P0-A02",
+        "N2P0-A03",
+        "N2P0-A04",
+        "N2P0-A05"
+      ],
+      "candidate_citation_ids": [
+        "BLLD2019:art18",
+        "BLLD2019:art19",
+        "BLLD2019:art20",
+        "BLLD2019:art22",
+        "BLLD2019:art23",
+        "BLLD2019:art28",
+        "BLLD2019:art30",
+        "BLLD2019:art31",
+        "BLLD2019:art32",
+        "BLLD2019:art33",
+        "BLLD2019:art34",
+        "BLLD2019:art29:cl1",
+        "BLLD2019:art29:cl2"
+      ],
+      "inherited_reference_policy": "Kept at baseline5ab9527; no source audit/model/test reruns",
+      "open_gaps": [
+        "BLLĐ14 chỉ kế thừa metadata; hình thức điện tử337/TT08/NQ44 còn pending",
+        "BR011 citation runtime HOLD",
+        "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026",
+        "art29 cl3/cl4 chưa bổ sung; không suy đủ toàn điều từ hai khoản đã có"
+      ],
+      "legal_review": "PENDING",
+      "runtime": "OFF"
+    },
+    {
+      "pack": "termination",
+      "rule_ids": [
+        "N2P0-B01",
+        "N2P0-B02",
+        "N2P0-B03",
+        "N2P0-B04"
+      ],
+      "candidate_citation_ids": [
+        "BLLD2019:art34",
+        "BLLD2019:art37",
+        "BLLD2019:art38",
+        "BLLD2019:art39",
+        "BLLD2019:art42",
+        "BLLD2019:art43",
+        "BLLD2019:art44",
+        "BLLD2019:art45"
+      ],
+      "inherited_reference_policy": "Kept at baseline5ab9527; no source audit/model/test reruns",
+      "open_gaps": [
+        "35/36/41 kế thừa corpus chưa tái audit",
+        "BR015 runtime citation HOLD",
+        "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026",
+        "40 consequences versus41;125(3) dismissal grounds/context only inherited metadata; no new adjudication or source audit, HOLD preserved",
+        "35/36/41 kế thừa corpus chưa tái audit",
+        "46–48 ngoài lần bổ sung; không chốt trợ cấp hay thời hạn quyết toán",
+        "BR015 runtime citation HOLD",
+        "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+      ],
+      "legal_review": "PENDING",
+      "runtime": "OFF",
+      "inherited_disposition_ref": "INHERITED_PROVISION_DISPOSITIONS.jsonl:termination",
+      "inherited_citation_ids_added": [
+        "BLLD2019:art40:cl1",
+        "BLLD2019:art40:cl2",
+        "BLLD2019:art40:cl3",
+        "BLLD2019:art125:cl3"
+      ]
+    },
+    {
+      "pack": "working_time_leave",
+      "rule_ids": [
+        "N2P0-C01",
+        "N2P0-C02",
+        "N2P0-C03",
+        "N2P0-C04",
+        "N2P0-C05"
+      ],
+      "candidate_citation_ids": [
+        "BLLD2019:art105",
+        "BLLD2019:art106",
+        "BLLD2019:art107",
+        "BLLD2019:art108",
+        "BLLD2019:art109",
+        "BLLD2019:art110",
+        "BLLD2019:art111",
+        "BLLD2019:art112",
+        "BLLD2019:art113",
+        "BLLD2019:art114",
+        "BLLD2019:art115",
+        "BLLD2019:art116"
+      ],
+      "inherited_reference_policy": "Kept at baseline5ab9527; no source audit/model/test reruns",
+      "open_gaps": [
+        "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026",
+        "hướng dẫn NĐ145 và sửa đổi chưa đối chiếu đầy đủ",
+        "sửa đổi sau VBHN12/02/26 chưa được chứng minh đầy đủ; ngày lễ mới chưa xác minh không nhập"
+      ],
+      "legal_review": "PENDING",
+      "runtime": "OFF"
+    },
+    {
+      "pack": "pay_and_benefits",
+      "rule_ids": [
+        "N2P0-D01",
+        "N2P0-D02",
+        "N2P0-D03"
+      ],
+      "candidate_citation_ids": [
+        "BLLD2019:art90",
+        "BLLD2019:art91",
+        "BLLD2019:art92",
+        "BLLD2019:art93",
+        "BLLD2019:art99",
+        "BLLD2019:art100",
+        "BLLD2019:art103",
+        "BLLD2019:art104"
+      ],
+      "inherited_reference_policy": "Kept at baseline5ab9527; no source audit/model/test reruns",
+      "open_gaps": [
+        "BHXH/thuế cần mapping riêng",
+        "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026",
+        "ND293 HOLD_RUNTIME; không tính lương vùng",
+        "ngưỡng tối thiểu liên quan ND293 chỉ tham chiếu/HOLD"
+      ],
+      "legal_review": "PENDING",
+      "runtime": "OFF",
+      "inherited_disposition_ref": "INHERITED_PROVISION_DISPOSITIONS.jsonl:pay_and_benefits"
+    },
+    {
+      "pack": "training_and_discipline",
+      "rule_ids": [
+        "N2P0-E01",
+        "N2P0-E02",
+        "N2P0-E03",
+        "N2P0-E04",
+        "N2P0-E05"
+      ],
+      "candidate_citation_ids": [
+        "BLLD2019:art61",
+        "BLLD2019:art62",
+        "BLLD2019:art118",
+        "BLLD2019:art119",
+        "BLLD2019:art120",
+        "BLLD2019:art121",
+        "BLLD2019:art122",
+        "BLLD2019:art123",
+        "BLLD2019:art128"
+      ],
+      "inherited_reference_policy": "Kept at baseline5ab9527; no source audit/model/test reruns",
+      "open_gaps": [
+        "124/130 heading-only trong baseline không là đủ nội dung;125/126/127 kế thừa chưa tái audit",
+        "61(3) đã sửa từ01/01/26; chưa có phiên bản trước đó trong candidate",
+        "8/40/127/129/130 chỉ liên kết kế thừa hoặc còn thiếu; không quyết nghĩa vụ dân sự",
+        "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026",
+        "NĐ129/128 thẩm quyền và sửa NĐ145 chưa đối chiếu điều-khoản; không cố định cơ quan cũ"
+      ],
+      "legal_review": "PENDING",
+      "runtime": "OFF",
+      "inherited_disposition_ref": "INHERITED_PROVISION_DISPOSITIONS.jsonl:training_and_discipline"
+    }
+  ],
+  "untouched_matrix": "RISK_COVERAGE.csv remains the original authorizedDev191 snapshot; new candidate does not change its SOURCE_STATUS",
+  "p0_matrix_rules_without_new_rule_question": [
+    "N2COV-008",
+    "N2COV-013",
+    "N2COV-015",
+    "N2COV-019",
+    "N2COV-020",
+    "N2COV-022",
+    "N2COV-025",
+    "N2COV-026"
+  ],
+  "remaining_branches": [
+    "BHXH/BHYT/BHTN and ND28343/44",
+    "post-employment/IP/BLDS",
+    "protected groups5/8/137/138",
+    "personal data",
+    "ND293 reference HOLD",
+    "ATVSLD2roles HOLD_REPRODUCIBILITY"
+  ]
+}

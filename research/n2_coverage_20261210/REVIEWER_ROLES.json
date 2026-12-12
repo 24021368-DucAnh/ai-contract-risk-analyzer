@@ -1,0 +1,48 @@
+{
+  "state": "PROPOSAL_NOT_ASSIGNMENT_OR_APPROVAL",
+  "roles": [
+    {
+      "slot": "ANNOTATOR_A",
+      "person_id": null,
+      "assignment_status": "UNASSIGNED_PROPOSED",
+      "requirements": [
+        "human",
+        "source/privacy permission for assigned data",
+        "independent of B initial decisions"
+      ],
+      "duty": "First blind annotation, labels/facts/evidence with no access to B"
+    },
+    {
+      "slot": "ANNOTATOR_B",
+      "person_id": null,
+      "assignment_status": "UNASSIGNED_PROPOSED",
+      "requirements": [
+        "human distinct from A",
+        "independent initial annotation"
+      ],
+      "duty": "Second blind annotation, not a copied or AI-generated signoff"
+    },
+    {
+      "slot": "LEGAL_ADJUDICATOR",
+      "person_id": null,
+      "assignment_status": "UNASSIGNED_PROPOSED",
+      "requirements": [
+        "appropriate legal competence",
+        "distinct from A and B for this proposal"
+      ],
+      "duty": "Resolve source/date/exception and annotation disagreements; unresolved remains pending"
+    },
+    {
+      "slot": "SOURCE_PRIVACY_REVIEWER",
+      "person_id": null,
+      "assignment_status": "UNASSIGNED_PROPOSED",
+      "requirements": [
+        "human independent of real-source handler",
+        "verify actual rights and full deidentification before any real-source use"
+      ],
+      "duty": "Check source-specific rights, authorized use, derivatives, retention and privacy"
+    }
+  ],
+  "named_teammates_assigned": false,
+  "AI_may_sign_for_humans": false
+}

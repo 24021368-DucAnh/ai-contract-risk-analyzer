@@ -1,0 +1,132 @@
+[
+  {
+    "source": "L02",
+    "number": "18/VBHN-VPQH",
+    "url": "https://vanban.chinhphu.vn/?docid=217002&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "BLLD18_VBHN_SOURCE.pdf",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf",
+        "sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+        "kind": "REUSED"
+      }
+    ]
+  },
+  {
+    "source": "L13",
+    "number": "10/2020/TT-BLĐTBXH",
+    "url": "https://vbpl.moj.gov.vn/bolaodong/Pages/vbpq-thuoctinh.aspx?ItemID=146696",
+    "preferred_and_reading_files": [
+      {
+        "id": "TT10_OFFICIAL_HUE.pdf",
+        "url": "https://tthc.hue.gov.vn/upload/images/vbqp/VanBanGoc_TT%2010%202020%20BL%C4%90TBXH.pdf",
+        "sha256": "b2b7e891bec31090825b93cd4e3d582cb4c779d34aca5e32e5234d9023efc853",
+        "kind": "REUSED"
+      }
+    ]
+  },
+  {
+    "source": "L14",
+    "number": "41/2024/QH15",
+    "url": "https://vanban.chinhphu.vn/?docid=211199&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "LUAT_BHXH_41_2024.pdf",
+        "url": "https://congbao.chinhphu.vn/van-ban/luat-so-41-2024-qh15-42576.htm",
+        "sha256": "d46db2fcf0a62e8d788f99612071c881bbba0e00ec1992691f615fd1832ce8e8",
+        "kind": "REUSED"
+      }
+    ]
+  },
+  {
+    "source": "L17",
+    "number": "188/2025/NĐ-CP",
+    "url": "https://vanban.chinhphu.vn/?docid=214515&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "L17_G01",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRucBhj0hhD_FoB0s3FGfiZ4hDPMTLbVh36akstdd7SiaouBYISzED9GRUhxWwbDBd0UEnA4L5564Xj86s2izt8A~~&file_name=2025_977+%2B+978_188-2025-N%C4%90-CP.pdf",
+        "sha256": "04ab0a7e57f5bb6574a75298783377b56544cdd0ae47e9d47c7d05c5d2a998fb",
+        "kind": "READING_COPY"
+      }
+    ]
+  },
+  {
+    "source": "L19",
+    "number": "74/2025/QH15",
+    "url": "https://chinhphu.vn/?docid=214560&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "L19_G01",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFRkwQMv8zfILwYUas_TA-ISNau_pf9cP5Ja7I7tVbI2Ct_Xpot4enFBRE2c-6mpNUnt1jIPCjj59tRW-gQt2Hg~~&file_name=2025_967+%2B+968_74-2025-QH15.pdf",
+        "sha256": "63cf9e29dc924956a1dcc6e28dab4ba9b518866241d0eaddca07f7e168761cc7",
+        "kind": "READING_COPY"
+      }
+    ]
+  },
+  {
+    "source": "L21",
+    "number": "84/2015/QH13",
+    "url": "https://vanban.chinhphu.vn/?docid=180606&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "ATVSLD_84_BAN_GOC_DOI_CHIEU.pdf",
+        "url": "https://vanban.chinhphu.vn/?docid=180606&pageid=27160",
+        "sha256": "866cb5dd3089665c6c261996de1c5d6bf09d35d0aa1079dcb9ad36b7c61b5e66",
+        "kind": "REUSED"
+      }
+    ]
+  },
+  {
+    "source": "L30",
+    "number": "91/2025/QH15",
+    "url": "https://vanban.chinhphu.vn/?docid=214590&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "L30_G01",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuioCIaybEOpxNX3PKTjscdOOOXbDZTFoNhQ7JEUgP3Khc8zqLrOVj8VDzwO39Dsy5AZiNfcNR47y1EbY1uJxIw~~&file_name=2025_971+%2B+972_91-2025-QH15.pdf",
+        "sha256": "226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e",
+        "kind": "READING_COPY"
+      }
+    ]
+  },
+  {
+    "source": "L31",
+    "number": "356/2025/NĐ-CP",
+    "url": "https://vanban.chinhphu.vn/?docid=216387&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "L31_G01",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTNxSOe23WukehvU2rZ3YToHs7PSiEDZn92PNIzK7N1sIMkGTH_Q5E37i-ckJTpifxoQyIwHub4vEA2i5FWBBbQ~~&file_name=2026_18_356%2F2025%2FN%C4%90-CP.pdf",
+        "sha256": "f24747bf3c374b04901e66704423ea1e1a60460376c4d052d649ecc8a2a2f1eb",
+        "kind": "READING_COPY"
+      }
+    ]
+  },
+  {
+    "source": "L35",
+    "number": "283/2026/NĐ-CP",
+    "url": "https://vanban.chinhphu.vn/?docid=218871&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "ND283_2026_CONGBAO.pdf",
+        "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-283-2026-nd-cp-470103/67206.htm",
+        "sha256": "ab560daeae424731d6c817ec6bf302358694d6c411f72e2c06123dad4bb82e68",
+        "kind": "REUSED"
+      }
+    ]
+  },
+  {
+    "source": "L36",
+    "number": "91/2015/QH13",
+    "url": "https://vanban.chinhphu.vn/?docid=183188&pageid=27160",
+    "preferred_and_reading_files": [
+      {
+        "id": "L36_G01",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyMvZDHmLExRqqYdacdYeFd4GwomCE4vvRlBXSX_AvxPP3fNTCS5DktCF9JVDsVwq&file_name=91_2015_QH13(13017).pdf",
+        "sha256": "e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e",
+        "kind": "READING_COPY"
+      }
+    ]
+  }
+]

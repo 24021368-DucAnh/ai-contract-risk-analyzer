@@ -1,0 +1,19 @@
+{
+  "authorization_type": "USER_REQUEST_LOCAL_PROJECT_AUTHORED_SYNTHETIC_DATA_ONLY",
+  "request_verbatim": "Oke làm batch 12 tài liệu hợp đồng giả toàn văn cùng bộ tạo/kiểm biến thể trên nhánh Data riêng, bù căn cứ còn thiếu. Ghi PROVISIONAL/AI-assisted, giữ HOLD, không mở T1/T2 hay sửa Gold/RC02, chưa chạy model, push hay merge.",
+  "date": "2026-12-11",
+  "source_kind": "NEW_AI_ASSISTED_FICTION_NOT_REAL_EMPLOYMENT_CONTRACTS",
+  "allowed_use": [
+    "LOCAL_AUTHORING",
+    "LOCAL_GENERATOR_VALIDATOR",
+    "LOCAL_REVIEW"
+  ],
+  "third_party_contracts_used": false,
+  "real_identity_data_used": false,
+  "legal_ownership_claim": false,
+  "human_permission_signature_created": false,
+  "model_inference_authorized": false,
+  "project_model_requests": 0,
+  "publication_authorized": false,
+  "merge_authorized": false
+}

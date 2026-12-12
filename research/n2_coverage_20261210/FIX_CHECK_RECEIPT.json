@@ -1,0 +1,44 @@
+{
+  "scope": "NEW_ARTIFACT_FIX_CHECKS_ONLY",
+  "client_date": "2026-12-11",
+  "reviewed_commit": "c229842",
+  "fresh_reviewer_rereviewed_fixes": false,
+  "all_findings_targeted_checks_red_then_green": true,
+  "all_passed": true,
+  "runtime_changed": false,
+  "old_test_suites_rerun": false,
+  "model_calls": 0,
+  "human_legal_acceptance": false,
+  "results": [
+    {
+      "script": "check_step34_checkout_bytes.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"files\": {\n    \"corpus_candidate/provisions.jsonl\": {\n      \"checkout_filter_preserves_bytes\": true,\n      \"local_sha256\": \"8757514bae2d8582b7500115a892cb4451c3acb98dda01ef8425a292e3af5c22\",\n      \"filtered_sha256\": \"8757514bae2d8582b7500115a892cb4451c3acb98dda01ef8425a292e3af5c22\"\n    },\n    \"corpus_candidate/edges.jsonl\": {\n      \"checkout_filter_preserves_bytes\": true,\n      \"local_sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n      \"filtered_sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"\n    },\n    \"corpus_candidate/label_map.yaml\": {\n      \"checkout_filter_preserves_bytes\": true,\n      \"local_sha256\": \"6ddd239c9929ba0c3248fd6c6606ec0d9c2a1c843a6771a45c6dceb3b1e37ad6\",\n      \"filtered_sha256\": \"6ddd239c9929ba0c3248fd6c6606ec0d9c2a1c843a6771a45c6dceb3b1e37ad6\"\n    },\n    \"source_packs/LAW_MAP_RESEARCH_SNAPSHOT.md\": {\n      \"checkout_filter_preserves_bytes\": true,\n      \"local_sha256\": \"5a1c33cfa3abb152aee69e4beff9d89b5590374ad7df05553f1ecbb3488733e3\",\n      \"filtered_sha256\": \"5a1c33cfa3abb152aee69e4beff9d89b5590374ad7df05553f1ecbb3488733e3\"\n    },\n    \"source_packs/BLLD18_VBHN_SOURCE.pdf\": {\n      \"checkout_filter_preserves_bytes\": true,\n      \"local_sha256\": \"9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27\",\n      \"filtered_sha256\": \"9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27\"\n    }\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "check_step34_temporal_findings.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"TT08 future before20260701\": true,\n  \"TT08 current from20260701\": true,\n  \"canonical source IDs only\": true,\n  \"missing evidence uniform arrays\": true,\n  \"platform boundary different\": true,\n  \"Article6 boundary different\": true,\n  \"retrospective event versus assessment\": true,\n  \"tax residency scope separate\": true,\n  \"amended61 before date blocked\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "check_step34_registry_inheritance_findings.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"BHYT general date retained with exception gap\": true,\n  \"B40 inherited disposition\": true,\n  \"B125cl3 inherited disposition\": true,\n  \"inherited dispositions never legal approval\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "check_step34_relations_cases_findings.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"delegation not asserted textual amendments\": true,\n  \"ND145 relation scope normalized\": true,\n  \"C02 hardnegative has concrete cause and overtime facts\": true,\n  \"D02 hardnegative has concrete cause/full pay\": true,\n  \"hardnegatives still not Gold\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "verify_step34_packet.py",
+      "exit_code": 0,
+      "stdout": "{\"checks_passed\": 244, \"counts\": {\"sources\": 48, \"packs\": 5, \"rules\": 22, \"synthetic_review_cases\": 88, \"applicability_cases\": 20, \"candidate_nodes\": 49, \"p0_selectors\": 68}, \"draft_blocked_by_default\": true, \"human_legal_approval\": false}\n",
+      "stderr": ""
+    }
+  ]
+}

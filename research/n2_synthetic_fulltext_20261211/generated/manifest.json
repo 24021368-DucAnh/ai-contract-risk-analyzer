@@ -1,0 +1,37 @@
+{
+  "assistance": "AI-assisted",
+  "batch_id": "N2_SYN12_20261211",
+  "codepoint_spans_not_gold": true,
+  "data_status": "PROVISIONAL",
+  "files": {
+    "changes.jsonl": "b11f395bf452e02fe70a42f83e08d6e8e763fbab8471b1888de070a706c14871",
+    "documents/SYN12-0001.txt": "42e803fb6f7d76763e6261e112b60d412a2e0496cbacdebc4328b9b3481f41b2",
+    "documents/SYN12-0002.txt": "a938194d19b300a57e25639ad3122851962a2f0f2f8a71b3e3bdcca91d3b69f1",
+    "documents/SYN12-0003.txt": "fc8e09b76841da49fddb81a3cc79537ef31fef9c58503c6a40fd3c73c2967b7d",
+    "documents/SYN12-0004.txt": "a898d159862c8ed5b10303c2fc9c7c9d474e9313d1ceb8d881d6d4fcb2e7156c",
+    "documents/SYN12-0005.txt": "5df939c3315eb3afb154bab2572a2282d777d726825f92f33cb0e1a948170138",
+    "documents/SYN12-0006.txt": "683502d4d39e6e996414bb4d9c0741c78a46f62e5009689652517cf49fab1513",
+    "documents/SYN12-0007.txt": "bdaa7062094e17e18131c2bb2a6f5a2d6b67e57e210515bd03e02a4c22441760",
+    "documents/SYN12-0008.txt": "7a6e891d0c9faeabfc7aa8195b1c3a419456505f3415fe2df601bc9f24a2977a",
+    "documents/SYN12-0009.txt": "24d4a5b1582c9700bcbb6d03ba69d1db7914d59a521e91f5f14e3e6141171f30",
+    "documents/SYN12-0010.txt": "4ca4f7c879e8fc2df8cedc13351ccff63c3bfaea92d9879352a48ccc75df7ee2",
+    "documents/SYN12-0011.txt": "d0a68d9bbb1f378559181dcb2d3f232db5344f2111e297283600f066abb50343",
+    "documents/SYN12-0012.txt": "73afecef51bbc2fd5b7968af1313154008264376c6d1280eddc3129fbb4dd857",
+    "records.jsonl": "66e43116adbf6c25c7a891b1031981fddb3c229e6fda2b513bd9ec3539783950",
+    "review_intents.jsonl": "693a46d2e2fa9a301c0992183e6ec36553de5e94c6e0f95f15c34f865e8da205",
+    "statistics.json": "5b08eb6e8daec4f61d4ef58cb5e99d5ee87753ff4289353e5b946ee4b79c1f8e"
+  },
+  "input_files": {
+    "REUSED_LAW_REFERENCES.json": "9dfbd72ddc54f5431bdcf9dd3f707a123063821119da1f58517152fc4b3153bf",
+    "RIGHTS_AND_SCOPE.json": "aded332fba8f3ac55ad8763358cfd6c10a38a1167c9dbd510a779c1683a9de43",
+    "legal_delta/BLLD18_SELECTED_CONTEXT_PAGES.pdf": "00c89632ca84fb6b7fcfc03d58127cf0952bd375c57b1a1518f94a7bcb9c72c1",
+    "legal_delta/ND145_SELECTED_CONTEXT_PAGES.pdf": "adfb45a63197dd7eb12832638ca405a3489d470fc647a4d1b354247402ec4c9b",
+    "legal_delta/PROVISIONS.jsonl": "8866218f7c24a69ff5fcea34dd1791f996886320db42fb6540016b0ac5e4f10c",
+    "legal_delta/REUSED_PROVISIONS.jsonl": "bc580dd4b6d66948ec44ca4692abc8edb4d537b61c26cbdbef9e765bfe57c647",
+    "legal_delta/SOURCE_RECEIPTS.json": "78067583f07c345263201a445bbb5c0fa5023dc9a1748eab405939bc37700a92"
+  },
+  "legal_acceptance": false,
+  "model_requests": 0,
+  "spec_file_sha256": "3a00acfefc9fb60ff2bfe342f1cdb6aab19113aa36ca1e7b5968f047f9f2f5a2",
+  "spec_sha256": "6e1ab3155528fc5b67db9b25d6511caf548f07d41304e4439fdb5288cafa81d7"
+}

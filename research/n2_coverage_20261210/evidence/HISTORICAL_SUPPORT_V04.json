@@ -1,0 +1,27 @@
+{
+  "scope": "SAVED_AGGREGATE_REPORT_ONLY_NOT_RESCORE_OR_CURRENT_GOLD",
+  "evidence_ref": "P_HISTORY_M2_V04_CATEGORY_ONLY",
+  "report_jsonpaths": [
+    "$.d1_dev.per_label.*.gold_support",
+    "$.d2_dev.per_label.*.gold_support"
+  ],
+  "saved_gold_support_role_tuples": {
+    "d1_dev": {
+      "BONUS_BENEFITS": 5,
+      "WORKING_HOURS_OVERTIME": 1,
+      "REST_AND_LEAVE": 3,
+      "UNILATERAL_CHANGE": 9
+    },
+    "d2_dev": {
+      "DISCIPLINE_OBLIGATION": 20,
+      "DEPOSIT_DOCUMENT_HELD": 40
+    }
+  },
+  "combined_saved_role_tuples": 78,
+  "positive_labels_in_this_old_readout": 6,
+  "family_note": "D2 derives fromD1; role pairs/tuples are not independent contracts",
+  "case_note": "Category support does not establish BR011/BR015 or any case-level adjudication",
+  "current_gold_support": "UNKNOWN_NOT_RECOUNTED",
+  "Gold_rows_opened": false,
+  "scorer_rerun": false
+}

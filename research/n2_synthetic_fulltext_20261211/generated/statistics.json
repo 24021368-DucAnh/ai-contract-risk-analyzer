@@ -1,0 +1,25 @@
+{
+  "accepted_gold": 0,
+  "codepoints": {
+    "SYN12-0001": 10119,
+    "SYN12-0002": 10124,
+    "SYN12-0003": 10139,
+    "SYN12-0004": 10089,
+    "SYN12-0005": 9686,
+    "SYN12-0006": 9725,
+    "SYN12-0007": 9619,
+    "SYN12-0008": 9581,
+    "SYN12-0009": 10737,
+    "SYN12-0010": 10713,
+    "SYN12-0011": 10353,
+    "SYN12-0012": 10185
+  },
+  "conservative_batch_families": 1,
+  "derived_variants": 9,
+  "documents": 12,
+  "human_decisions": 0,
+  "independent_family_claim": false,
+  "new_real_contracts": 0,
+  "runtime_ready": false,
+  "template_groups": 3
+}

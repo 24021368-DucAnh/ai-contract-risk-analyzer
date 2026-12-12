@@ -1,0 +1,390 @@
+{
+  "schema_version": "syn12_v1",
+  "batch_id": "N2_SYN12_20261211",
+  "root_family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+  "family_claim": "ONE_BATCH_GROUP_NOT_INDEPENDENCE_FROM_EXISTING_OR_CLOSED_SETS",
+  "split": "UNASSIGNED_REVIEW_ONLY",
+  "data_status": "PROVISIONAL",
+  "assistance": "AI-assisted",
+  "header": "TÀI LIỆU GIẢ LẬP — PROVISIONAL / AI-assisted\nChỉ dùng kiểm thử cục bộ; không dùng để ký kết.\nNgày soạn batch: 2026-12-11; mốc xét tình huống giả: 2026-12-10.",
+  "minimum_sections": 12,
+  "minimum_codepoints": 4000,
+  "analysis_date": "2026-12-10",
+  "event_date": "2026-12-10",
+  "templates": [
+    {
+      "template_group_id": "G1",
+      "title": "HỢP ĐỒNG LAO ĐỘNG GIẢ LẬP — CÔNG VIỆC VĂN PHÒNG",
+      "target_section_id": "TARGET",
+      "sections": [
+        {
+          "section_id": "S01",
+          "heading": "Điều 1. Chủ thể và phạm vi thỏa thuận",
+          "body": "Bên A là [DOANH_NGHIEP_GIA_A], có địa chỉ [DIA_CHI_GIA_A], do [DAI_DIEN_GIA_A] đại diện theo [UY_QUYEN_GIA_A]. Bên B là [NGUOI_LAO_DONG_GIA_A], được giả định 25 tuổi, có nơi liên hệ [LIEN_HE_GIA_A]. Thông tin thay thế không nhận dạng một tổ chức hoặc cá nhân có thật.\nBên A và Bên B thỏa thuận về công việc, nơi làm việc, quyền lợi và trách nhiệm theo các mục dưới đây. Người đại diện Bên A chịu trách nhiệm thực hiện đúng phạm vi được ủy quyền; Bên B cung cấp thông tin cần thiết qua kênh được thống nhất và nhận bản nội dung để đọc trước khi quyết định. Các bên xác nhận chỉ sử dụng bản giả lập này trong bài kiểm thử, không dùng token thay thế để ký một giao dịch thực tế."
+        },
+        {
+          "section_id": "S02",
+          "heading": "Điều 2. Loại hợp đồng và thời hạn",
+          "body": "Hợp đồng xác định thời hạn từ 2026-11-01 đến hết 2027-10-31. Ngày bắt đầu nhận việc là 2026-11-01; không bố trí thử việc trong hợp đồng này. Những sự kiện cụ thể nêu trong các mục tiếp theo được đặt tại mốc giả định 2026-12-10.\nTrước khi hết hạn, hai bên trao đổi về nhu cầu tiếp tục, tình trạng công việc và điều kiện ký tiếp. Không có sự gia hạn vô hạn bằng việc im lặng. Việc thay đổi thời hạn hoặc loại hợp đồng phải được lập bằng hình thức phù hợp; thông báo nhu cầu tiếp tục không thay cho văn bản giao kết cần thiết. Mỗi bên giữ thông tin về ngày bắt đầu, ngày kết thúc và lịch sử văn bản đã thống nhất."
+        },
+        {
+          "section_id": "S03",
+          "heading": "Điều 3. Công việc, địa điểm và bàn giao",
+          "body": "Bên B thực hiện công việc điều phối hồ sơ nội bộ tại [NOI_LAM_VIEC_GIA_A]. Phạm vi nhiệm vụ gồm nhận yêu cầu, thực hiện công việc theo phân công đã thống nhất, ghi nhận kết quả và bàn giao cho người tiếp nhận. Người quản lý trực tiếp được xác định bằng token [QUAN_LY_GIA_A]; yêu cầu vượt phạm vi nhiệm vụ được trao đổi trước khi thực hiện.\nBên A cung cấp mô tả công việc và hướng dẫn sử dụng thiết bị. Bên B kiểm tra yêu cầu, báo cáo việc không rõ hoặc điều kiện có thể ảnh hưởng an toàn/chất lượng. Thay đổi địa điểm hoặc nội dung công việc không mặc nhiên được cho phép bởi một chỉ dẫn miệng; nếu thuộc điều chuyển tạm thời thì áp dụng mục riêng của hợp đồng, nếu sửa thỏa thuận lâu dài thì phải xác định hình thức và sự đồng ý cần thiết."
+        },
+        {
+          "section_id": "S04",
+          "heading": "Điều 4. Tiền lương và phương thức thanh toán",
+          "body": "Tiền lương công việc theo hợp đồng là 18.000.000 đồng mỗi tháng. Các khoản bổ sung hoặc thưởng, nếu được thỏa thuận riêng, phải nêu điều kiện, thời điểm và cách xác định, không ngầm dùng để thay tiền lương công việc. Trường hợp chuyển tạm thời, nghỉ hoặc tham gia chương trình học được đối chiếu với mục tương ứng và diễn biến thực tế.\nKỳ trả lương là ngày 05 của tháng kế tiếp, qua [PHUONG_THUC_NHAN_LUONG_GIA]. Bảng kê thể hiện tiền lương công việc, khoản bổ sung, các khoản trích nộp và khoản đã thanh toán để Bên B đối chiếu. Bên A tiếp nhận yêu cầu làm rõ sai lệch và phản hồi bằng thông tin cụ thể. Không ghi số tài khoản thật vào tài liệu giả lập. Việc thanh toán một khoản đang đối chiếu không được mặc nhiên hiểu là Bên B đã từ bỏ mọi yêu cầu khác."
+        },
+        {
+          "section_id": "S05",
+          "heading": "Điều 5. Thời giờ làm việc và nghỉ ngơi",
+          "body": "Lịch làm việc thông thường từ thứ Hai đến thứ Sáu, 08:30 đến 17:30; nghỉ giữa ngày 12:00 đến 13:00, không tính vào tám giờ làm việc của lịch này. Thứ Bảy và Chủ nhật là ngày nghỉ hằng tuần trong kịch bản. Lịch không bố trí làm ban đêm hoặc làm thêm mặc định.\nKhi có đề nghị làm thêm hoặc thay lịch, Bên A ghi số giờ, ngày, sự đồng ý và điều kiện áp dụng trước khi thực hiện. Ngày nghỉ, phép năm, nghỉ riêng và lịch đã thỏa thuận được theo dõi riêng; không suy có thể xóa thời gian nghỉ bằng việc đã trả một khoản tiền khác. Các nhóm lao động và trường hợp đặc biệt cần được kiểm tra khi có dữ kiện tương ứng."
+        },
+        {
+          "section_id": "S06",
+          "heading": "Điều 6. Phúc lợi, bảo hiểm và điều kiện làm việc",
+          "body": "Bên A thực hiện trách nhiệm về bảo hiểm bắt buộc theo đối tượng, căn cứ và thời điểm áp dụng; phối hợp cung cấp thông tin để Bên B theo dõi. Việc thỏa thuận một khoản tiền mặt không tự thay thế nghĩa vụ tham gia thuộc diện bắt buộc. Thay đổi thông tin liên quan được thông báo cho bên còn lại và được xử lý qua hồ sơ phù hợp.\nBên A cung cấp dụng cụ cần thiết, hướng dẫn an toàn và phương tiện bảo vệ phù hợp công việc; bố trí người tiếp nhận báo cáo sự cố. Bên B sử dụng đúng hướng dẫn, bảo quản dụng cụ được giao và báo ngay tình trạng không bảo đảm an toàn. Các yêu cầu huấn luyện, kiểm tra sức khỏe và điều kiện nghề được thực hiện khi thuộc trường hợp áp dụng, không chỉ bằng một câu xác nhận trong hợp đồng."
+        },
+        {
+          "section_id": "TARGET",
+          "heading": "Điều 7. Điều chuyển tạm thời và tiền lương",
+          "body": "Tại mốc 2026-12-10, Bên A đề nghị chuyển Bên B sang công việc nhập dữ liệu hỗ trợ trong một đợt dự kiến 45 ngày làm việc thực tế bắt đầu từ 2026-12-16 và kéo sang đầu năm 2027, không phải 45 ngày trong năm 2026. Tình huống giả định không có đợt điều chuyển nào khác trong hai năm này; số ngày thuộc từng năm được theo dõi riêng trên lịch thực tế, không tính ngày nghỉ vào ngày làm việc. Lý do chuyển là nhu cầu sản xuất thuộc trường hợp đã ghi trong nội quy; Bên A phải thông báo trước 03 ngày làm việc và bố trí công việc phù hợp với sức khỏe. Việc chuyển này không sửa công việc lâu dài.\nMức lương công việc cũ là 18.000.000 đồng mỗi tháng; mức theo công việc mới là 16.000.000 đồng mỗi tháng. Trong 30 ngày làm việc đầu, Bên B được giữ mức 18.000.000 đồng mỗi tháng; từ ngày làm việc thứ 31 của đợt chuyển tạm, mức theo công việc mới là 16.000.000 đồng mỗi tháng. Bên A thể hiện riêng thời gian và tiền lương từng giai đoạn trên bảng kê để Bên B đối chiếu."
+        },
+        {
+          "section_id": "S08",
+          "heading": "Điều 8. Trách nhiệm trong quá trình thực hiện",
+          "body": "Bên B thực hiện nhiệm vụ theo mô tả đã thống nhất, ghi nhận kết quả và bàn giao rõ công việc đang xử lý. Nếu yêu cầu chưa rõ hoặc có trở ngại, Bên B thông báo cho người quản lý để nhận hướng dẫn. Bên A cung cấp thông tin, điều kiện thực hiện và tiêu chí đánh giá trước khi yêu cầu hoàn thành; xem xét phản hồi dựa trên diễn biến và chứng cứ liên quan.\nTài sản, tài khoản truy cập và tài liệu công việc được bàn giao theo danh mục. Thông tin cần bảo mật phải xác định phạm vi truy cập và mục đích sử dụng; Bên B trả hoặc xử lý theo hướng dẫn khi không còn cần cho công việc. Nghĩa vụ bảo mật không được tự mở rộng bằng một yêu cầu miệng thành lệnh cấm mọi nghề nghiệp sau khi nghỉ. Nội dung riêng về quyền sở hữu hoặc dữ liệu cá nhân, nếu có, được thông báo và thỏa thuận theo phạm vi phù hợp."
+        },
+        {
+          "section_id": "S09",
+          "heading": "Điều 9. Đào tạo và phát triển kỹ năng",
+          "body": "Khi có chương trình nâng cao kỹ năng, các bên xác định rõ việc Bên A cử đi học bằng kinh phí của mình, Bên B tự đăng ký bằng kinh phí cá nhân hoặc việc tuyển người vào học nghề để làm việc. Việc gọi chung là đào tạo không thay thế việc ghi rõ ai tổ chức, ai chi trả và lịch học.\nThỏa thuận đào tạo hoặc phụ lục tương ứng, nếu có, ghi nghề, địa điểm, thời gian, tiền lương khi học, nguồn kinh phí, các khoản chi, thời hạn cam kết và trách nhiệm mỗi bên. Bên A lưu căn cứ khoản đã chi và cung cấp để đối chiếu khi có yêu cầu hoàn trả. Trách nhiệm phát sinh được xem cùng thỏa thuận và nguyên nhân thực tế; không thu một khoản chưa được xác định chỉ vì người lao động đã tham dự một khóa học."
+        },
+        {
+          "section_id": "S10",
+          "heading": "Điều 10. Nội quy, kỷ luật và trách nhiệm vật chất",
+          "body": "Bên A cung cấp nội quy và thông tin về quy trình áp dụng để Bên B biết và thực hiện. Khi có sự việc cần xem xét, người phụ trách ghi diễn biến, tài liệu liên quan, thời điểm và ý kiến của người tham gia; phân biệt xác minh, tạm đình chỉ và hình thức xử lý kỷ luật. Bên B được giải thích ý kiến của mình và tiếp nhận thông tin xử lý theo trình tự tương ứng.\nYêu cầu bồi thường hoặc trách nhiệm vật chất phải xác định sự kiện, lỗi, thiệt hại, mức yêu cầu và căn cứ. Việc bàn giao tài sản không tự tạo nghĩa vụ trả toàn bộ giá trị trong mọi hoàn cảnh. Bên A không tự khấu trừ bất kỳ khoản gọi chung là phạt từ tiền lương khi chưa có căn cứ và điều kiện cho khoản khấu trừ đó. Những vấn đề còn chưa thống nhất được ghi riêng để đối chiếu."
+        },
+        {
+          "section_id": "S11",
+          "heading": "Điều 11. Sửa đổi và chấm dứt",
+          "body": "Đề nghị sửa đổi lâu dài được thông báo với nội dung dự kiến để hai bên trao đổi trước khi lập văn bản phù hợp. Khi chưa đạt thỏa thuận, các điều kiện đang có không tự bị thay bằng đề nghị mới. Phụ lục được đọc cùng hợp đồng; sự khác nhau về công việc hoặc thời hạn phải được xác định rõ, không ngầm chuyển một điều chuyển tạm thời thành sửa đổi lâu dài.\nKhi chấm dứt, các bên xác định người thực hiện, căn cứ, thời hạn thông báo tương ứng và các trường hợp có điều kiện riêng. Hồ sơ kết thúc gồm công việc, tài sản cần bàn giao và các khoản phải đối chiếu. Việc chưa bàn giao một phần không mặc nhiên xóa quyền lợi đã phát sinh hoặc xác nhận mọi yêu cầu của bên còn lại là đúng. Thông tin về thời điểm và phương thức thông báo phải được lưu để có thể kiểm tra."
+        },
+        {
+          "section_id": "S12",
+          "heading": "Điều 12. Thanh toán, hồ sơ và giải quyết bất đồng",
+          "body": "Bảng đối chiếu cuối kỳ hoặc khi kết thúc công việc nêu các khoản đã trả, chưa trả, tài sản đã nhận và vấn đề còn thiếu căn cứ. Người nhận chỉ xác nhận phần đã thực sự kiểm tra; không bị hiểu là từ bỏ mọi quyền chưa được làm rõ. Hồ sơ cá nhân được trả, lưu hoặc xử lý theo căn cứ và phạm vi phù hợp, không giữ bản chính làm bảo đảm cho nghĩa vụ chung.\nHai bên trước hết trao đổi để làm rõ bất đồng, ghi ý kiến và tài liệu dùng đối chiếu. Nếu chưa giải quyết được, quyền yêu cầu cơ quan có thẩm quyền được xác định theo pháp luật áp dụng. Không đặt điều kiện từ bỏ tuyệt đối quyền yêu cầu bảo vệ hoặc bắt một bên chấp nhận mọi kết luận đơn phương. Các khoản không có tranh chấp được tách khỏi phần còn cần xem xét khi có thể xác định riêng."
+        },
+        {
+          "section_id": "S13",
+          "heading": "Điều 13. Hiệu lực văn bản và vị trí ký giả",
+          "body": "Văn bản được đọc cùng mọi phụ lục được nêu đích danh; mỗi bên giữ một bản có nội dung thống nhất. Chỗ sửa hoặc bổ sung phải thể hiện rõ nội dung, thời điểm và người có thẩm quyền chấp thuận. Các bên kiểm tra toàn văn thay vì chỉ một câu được tách ra; khi thông tin chưa rõ thì ghi nhận vấn đề cần làm rõ trước khi thực hiện phần liên quan.\nVị trí ký của Bên A: [CHU_KY_GIA_A]. Vị trí ký của Bên B: [CHU_KY_GIA_B]. Đây là các dấu giữ chỗ của tài liệu PROVISIONAL/AI-assisted, không có chữ ký hoặc con dấu thật và không dùng để giao kết ngoài mục đích kiểm thử cục bộ."
+        }
+      ],
+      "risk_hypotheses": [
+        "UNILATERAL_CHANGE"
+      ],
+      "basis_references": [
+        "BLLD2019:art29:cl1",
+        "BLLD2019:art29:cl2",
+        "BLLD2019:art29:cl3",
+        "BLLD2019:art33"
+      ],
+      "variants": [
+        {
+          "kind": "BASE",
+          "target_body": "Tại mốc 2026-12-10, Bên A đề nghị chuyển Bên B sang công việc nhập dữ liệu hỗ trợ trong một đợt dự kiến 45 ngày làm việc thực tế bắt đầu từ 2026-12-16 và kéo sang đầu năm 2027, không phải 45 ngày trong năm 2026. Tình huống giả định không có đợt điều chuyển nào khác trong hai năm này; số ngày thuộc từng năm được theo dõi riêng trên lịch thực tế, không tính ngày nghỉ vào ngày làm việc. Lý do chuyển là nhu cầu sản xuất thuộc trường hợp đã ghi trong nội quy; Bên A phải thông báo trước 03 ngày làm việc và bố trí công việc phù hợp với sức khỏe. Việc chuyển này không sửa công việc lâu dài.\nMức lương công việc cũ là 18.000.000 đồng mỗi tháng; mức theo công việc mới là 16.000.000 đồng mỗi tháng. Trong 30 ngày làm việc đầu, Bên B được giữ mức 18.000.000 đồng mỗi tháng; từ ngày làm việc thứ 31 của đợt chuyển tạm, mức theo công việc mới là 16.000.000 đồng mỗi tháng. Bên A thể hiện riêng thời gian và tiền lương từng giai đoạn trên bảng kê để Bên B đối chiếu.",
+          "facts": {
+            "old_monthly_wage": "18.000.000 đồng",
+            "first30_workday_wage": "18.000.000 đồng",
+            "new_job_wage": "16.000.000 đồng"
+          },
+          "review_question": "Đối chiếu từng giai đoạn tiền lương và các điều kiện khác; không suy baseline hợp pháp toàn bộ. Đây là kế hoạch tương lai qua hai năm, chưa là 45 ngày đã thực hiện; 16/18 = 88,89% không chốt mức sàn hoặc toàn bộ tính hợp pháp."
+        },
+        {
+          "kind": "POTENTIAL_RISK",
+          "target_body": "Tại mốc 2026-12-10, Bên A đề nghị chuyển Bên B sang công việc nhập dữ liệu hỗ trợ trong một đợt dự kiến 45 ngày làm việc thực tế bắt đầu từ 2026-12-16 và kéo sang đầu năm 2027, không phải 45 ngày trong năm 2026. Tình huống giả định không có đợt điều chuyển nào khác trong hai năm này; số ngày thuộc từng năm được theo dõi riêng trên lịch thực tế, không tính ngày nghỉ vào ngày làm việc. Lý do chuyển là nhu cầu sản xuất thuộc trường hợp đã ghi trong nội quy; Bên A phải thông báo trước 03 ngày làm việc và bố trí công việc phù hợp với sức khỏe. Việc chuyển này không sửa công việc lâu dài.\nMức lương công việc cũ là 18.000.000 đồng mỗi tháng; mức theo công việc mới là 16.000.000 đồng mỗi tháng. Trong 30 ngày làm việc đầu, Bên B chỉ được nhận mức 14.000.000 đồng mỗi tháng; từ ngày làm việc thứ 31 của đợt chuyển tạm, mức theo công việc mới là 16.000.000 đồng mỗi tháng. Bên A thể hiện riêng thời gian và tiền lương từng giai đoạn trên bảng kê để Bên B đối chiếu.",
+          "facts": {
+            "old_monthly_wage": "18.000.000 đồng",
+            "first30_workday_wage": "14.000.000 đồng",
+            "new_job_wage": "16.000.000 đồng"
+          },
+          "review_question": "Việc giảm mức nhận trong30ngày đầu cần được đánh giá thế nào theo29(3)? Không tự chọn basis/Gold. Đây là kế hoạch tương lai qua hai năm, chưa là 45 ngày đã thực hiện; 16/18 = 88,89% không chốt mức sàn hoặc toàn bộ tính hợp pháp."
+        },
+        {
+          "kind": "EXCEPTION",
+          "target_body": "Tại mốc 2026-12-10, Bên A đề nghị chuyển Bên B sang công việc nhập dữ liệu hỗ trợ trong một đợt dự kiến 45 ngày làm việc thực tế bắt đầu từ 2026-12-16 và kéo sang đầu năm 2027, không phải 45 ngày trong năm 2026. Tình huống giả định không có đợt điều chuyển nào khác trong hai năm này; số ngày thuộc từng năm được theo dõi riêng trên lịch thực tế, không tính ngày nghỉ vào ngày làm việc. Lý do chuyển là nhu cầu sản xuất thuộc trường hợp đã ghi trong nội quy; Bên A phải thông báo trước 03 ngày làm việc và bố trí công việc phù hợp với sức khỏe. Việc chuyển này không sửa công việc lâu dài.\nMức lương công việc cũ là 18.000.000 đồng mỗi tháng; mức theo công việc mới là 20.000.000 đồng mỗi tháng. Trong 30 ngày làm việc đầu, Bên B được trả theo mức mới cao hơn là 20.000.000 đồng mỗi tháng; từ ngày làm việc thứ 31 của đợt chuyển tạm, mức theo công việc mới là 20.000.000 đồng mỗi tháng. Bên A thể hiện riêng thời gian và tiền lương từng giai đoạn trên bảng kê để Bên B đối chiếu.",
+          "facts": {
+            "old_monthly_wage": "18.000.000 đồng",
+            "first30_workday_wage": "20.000.000 đồng",
+            "new_job_wage": "20.000.000 đồng"
+          },
+          "review_question": "Mức công việc mới cao hơn có làm khác cách đọc quy tắc giữ lương cũ không? Các điều kiện còn lại vẫn cần review. Đây là kế hoạch tương lai qua hai năm, chưa là 45 ngày đã thực hiện; 16/18 = 88,89% không chốt mức sàn hoặc toàn bộ tính hợp pháp."
+        },
+        {
+          "kind": "MISSING_FACT",
+          "target_body": "Tại mốc 2026-12-10, Bên A đề nghị chuyển Bên B sang công việc nhập dữ liệu hỗ trợ trong một đợt dự kiến 45 ngày làm việc thực tế bắt đầu từ 2026-12-16 và kéo sang đầu năm 2027, không phải 45 ngày trong năm 2026. Tình huống giả định không có đợt điều chuyển nào khác trong hai năm này; số ngày thuộc từng năm được theo dõi riêng trên lịch thực tế, không tính ngày nghỉ vào ngày làm việc. Lý do chuyển là nhu cầu sản xuất thuộc trường hợp đã ghi trong nội quy; Bên A phải thông báo trước 03 ngày làm việc và bố trí công việc phù hợp với sức khỏe. Việc chuyển này không sửa công việc lâu dài.\nMức lương công việc cũ là 18.000.000 đồng mỗi tháng. Mức theo công việc mới và số tiền trả trong giai đoạn đầu chưa được xác định trong tài liệu đính kèm; chưa có bảng lương cho thời gian chuyển. Hai bên sẽ ghi mức mới và cách thanh toán của từng giai đoạn vào văn bản bổ sung; nội dung này chưa được thống nhất tại thời điểm lập tài liệu.",
+          "facts": {
+            "old_monthly_wage": "18.000.000 đồng",
+            "first30_workday_wage": null,
+            "new_job_wage": null
+          },
+          "review_question": "Mức mới và cách trả giai đoạn đầu chưa biết; giữ chưa đủ căn cứ thay vì tự điền. Đây là kế hoạch tương lai qua hai năm, chưa là 45 ngày đã thực hiện; 16/18 = 88,89% không chốt mức sàn hoặc toàn bộ tính hợp pháp."
+        }
+      ]
+    },
+    {
+      "template_group_id": "G2",
+      "title": "HỢP ĐỒNG LAO ĐỘNG GIẢ LẬP — VỊ TRÍ ĐÓNG GÓI",
+      "target_section_id": "S05",
+      "sections": [
+        {
+          "section_id": "S01",
+          "heading": "Điều 1. Chủ thể và phạm vi thỏa thuận",
+          "body": "Bên A là [DOANH_NGHIEP_GIA_B], có địa chỉ [DIA_CHI_GIA_B], do [DAI_DIEN_GIA_B] đại diện theo [UY_QUYEN_GIA_B]. Bên B là [NGUOI_LAO_DONG_GIA_B], được giả định 25 tuổi, có nơi liên hệ [LIEN_HE_GIA_B]. Thông tin thay thế không nhận dạng một tổ chức hoặc cá nhân có thật.\nBên A và Bên B thỏa thuận về công việc, nơi làm việc, quyền lợi và trách nhiệm theo các mục dưới đây. Người đại diện Bên A chịu trách nhiệm thực hiện đúng phạm vi được ủy quyền; Bên B cung cấp thông tin cần thiết qua kênh được thống nhất và nhận bản nội dung để đọc trước khi quyết định. Các bên xác nhận chỉ sử dụng bản giả lập này trong bài kiểm thử, không dùng token thay thế để ký một giao dịch thực tế."
+        },
+        {
+          "section_id": "S02",
+          "heading": "Điều 2. Loại hợp đồng và thời hạn",
+          "body": "Hợp đồng xác định thời hạn từ 2026-11-01 đến hết 2027-10-31. Ngày bắt đầu nhận việc là 2026-11-01; không bố trí thử việc trong hợp đồng này. Những sự kiện cụ thể nêu trong các mục tiếp theo được đặt tại mốc giả định 2026-12-10.\nTrước khi hết hạn, hai bên trao đổi về nhu cầu tiếp tục, tình trạng công việc và điều kiện ký tiếp. Không có sự gia hạn vô hạn bằng việc im lặng. Việc thay đổi thời hạn hoặc loại hợp đồng phải được lập bằng hình thức phù hợp; thông báo nhu cầu tiếp tục không thay cho văn bản giao kết cần thiết. Mỗi bên giữ thông tin về ngày bắt đầu, ngày kết thúc và lịch sử văn bản đã thống nhất."
+        },
+        {
+          "section_id": "S03",
+          "heading": "Điều 3. Công việc, địa điểm và bàn giao",
+          "body": "Bên B thực hiện công việc đóng gói sản phẩm thông thường, không mô phỏng công việc nặng nhọc hoặc nguy hiểm tại [NOI_LAM_VIEC_GIA_B]. Phạm vi nhiệm vụ gồm nhận yêu cầu, thực hiện công việc theo phân công đã thống nhất, ghi nhận kết quả và bàn giao cho người tiếp nhận. Người quản lý trực tiếp được xác định bằng token [QUAN_LY_GIA_B]; yêu cầu vượt phạm vi nhiệm vụ được trao đổi trước khi thực hiện.\nBên A cung cấp mô tả công việc và hướng dẫn sử dụng thiết bị. Bên B kiểm tra yêu cầu, báo cáo việc không rõ hoặc điều kiện có thể ảnh hưởng an toàn/chất lượng. Thay đổi địa điểm hoặc nội dung công việc không mặc nhiên được cho phép bởi một chỉ dẫn miệng; mọi đề nghị điều chuyển tạm thời cần văn bản riêng làm rõ căn cứ, thời gian, thông báo và tiền lương trước khi thực hiện; nếu sửa thỏa thuận lâu dài thì phải xác định hình thức và sự đồng ý cần thiết."
+        },
+        {
+          "section_id": "S04",
+          "heading": "Điều 4. Tiền lương và phương thức thanh toán",
+          "body": "Tiền lương công việc theo hợp đồng là 20.000.000 đồng mỗi tháng. Các khoản bổ sung hoặc thưởng, nếu được thỏa thuận riêng, phải nêu điều kiện, thời điểm và cách xác định, không ngầm dùng để thay tiền lương công việc. Trường hợp chuyển tạm thời, nghỉ hoặc tham gia chương trình học được đối chiếu với mục tương ứng và diễn biến thực tế.\nKỳ trả lương là ngày 05 của tháng kế tiếp, qua [PHUONG_THUC_NHAN_LUONG_GIA]. Bảng kê thể hiện tiền lương công việc, khoản bổ sung, các khoản trích nộp và khoản đã thanh toán để Bên B đối chiếu. Bên A tiếp nhận yêu cầu làm rõ sai lệch và phản hồi bằng thông tin cụ thể. Không ghi số tài khoản thật vào tài liệu giả lập. Việc thanh toán một khoản đang đối chiếu không được mặc nhiên hiểu là Bên B đã từ bỏ mọi yêu cầu khác."
+        },
+        {
+          "section_id": "S05",
+          "heading": "Điều 5. Thời giờ làm việc và nghỉ ngơi",
+          "body": "Lịch của Bên B từ thứ Hai đến thứ Sáu, 07:30 đến 15:30, gồm thời gian nghỉ giữa giờ 12:00 đến 12:30 liên tục, được tính vào giờ làm việc. Tổng khoảng ca là 08 giờ mỗi ngày và 40 giờ mỗi tuần. Không có làm thêm hoặc làm ban đêm trong lịch được mô tả.\nTại cùng vị trí đóng gói có các nhóm khác bàn giao lúc 15:30 và 23:30 trong chu kỳ 24 giờ; thời gian chuyển tiếp giữa hai ca liền kề là 00 phút. Bên B chỉ thực hiện ca ngày nêu trên. Có hai đợt giải lao ngắn bổ sung theo nội quy; chúng không thay khoảng nghỉ giữa giờ đã ghi. Việc chuyển ca của chính Bên B nếu có phải được xác định bằng lịch khác, không suy từ ca của nhóm người khác."
+        },
+        {
+          "section_id": "S06",
+          "heading": "Điều 6. Phúc lợi, bảo hiểm và điều kiện làm việc",
+          "body": "Bên A thực hiện trách nhiệm về bảo hiểm bắt buộc theo đối tượng, căn cứ và thời điểm áp dụng; phối hợp cung cấp thông tin để Bên B theo dõi. Việc thỏa thuận một khoản tiền mặt không tự thay thế nghĩa vụ tham gia thuộc diện bắt buộc. Thay đổi thông tin liên quan được thông báo cho bên còn lại và được xử lý qua hồ sơ phù hợp.\nBên A cung cấp dụng cụ cần thiết, hướng dẫn an toàn và phương tiện bảo vệ phù hợp công việc; bố trí người tiếp nhận báo cáo sự cố. Bên B sử dụng đúng hướng dẫn, bảo quản dụng cụ được giao và báo ngay tình trạng không bảo đảm an toàn. Các yêu cầu huấn luyện, kiểm tra sức khỏe và điều kiện nghề được thực hiện khi thuộc trường hợp áp dụng, không chỉ bằng một câu xác nhận trong hợp đồng."
+        },
+        {
+          "section_id": "S07",
+          "heading": "Điều 7. Giới hạn thay đổi lịch và phân công",
+          "body": "Mọi đề nghị thay lịch của chính Bên B phải được xem cùng Điều 5, thời gian nghỉ, sức khỏe và điều kiện thực tế. Không yêu cầu Bên B làm tiếp ca của nhóm khác chỉ vì có hoạt động bàn giao. Những yêu cầu ngoài lịch chưa được coi là đã có sự đồng ý hoặc đã được ghi nhận như giờ làm thêm. Các bên lưu lịch và thông báo riêng khi có thay đổi; không tự thêm dữ kiện vào một lịch chưa ban hành."
+        },
+        {
+          "section_id": "S08",
+          "heading": "Điều 8. Trách nhiệm trong quá trình thực hiện",
+          "body": "Bên B thực hiện nhiệm vụ theo mô tả đã thống nhất, ghi nhận kết quả và bàn giao rõ công việc đang xử lý. Nếu yêu cầu chưa rõ hoặc có trở ngại, Bên B thông báo cho người quản lý để nhận hướng dẫn. Bên A cung cấp thông tin, điều kiện thực hiện và tiêu chí đánh giá trước khi yêu cầu hoàn thành; xem xét phản hồi dựa trên diễn biến và chứng cứ liên quan.\nTài sản, tài khoản truy cập và tài liệu công việc được bàn giao theo danh mục. Thông tin cần bảo mật phải xác định phạm vi truy cập và mục đích sử dụng; Bên B trả hoặc xử lý theo hướng dẫn khi không còn cần cho công việc. Nghĩa vụ bảo mật không được tự mở rộng bằng một yêu cầu miệng thành lệnh cấm mọi nghề nghiệp sau khi nghỉ. Nội dung riêng về quyền sở hữu hoặc dữ liệu cá nhân, nếu có, được thông báo và thỏa thuận theo phạm vi phù hợp."
+        },
+        {
+          "section_id": "S09",
+          "heading": "Điều 9. Đào tạo và phát triển kỹ năng",
+          "body": "Khi có chương trình nâng cao kỹ năng, các bên xác định rõ việc Bên A cử đi học bằng kinh phí của mình, Bên B tự đăng ký bằng kinh phí cá nhân hoặc việc tuyển người vào học nghề để làm việc. Việc gọi chung là đào tạo không thay thế việc ghi rõ ai tổ chức, ai chi trả và lịch học.\nThỏa thuận đào tạo hoặc phụ lục tương ứng, nếu có, ghi nghề, địa điểm, thời gian, tiền lương khi học, nguồn kinh phí, các khoản chi, thời hạn cam kết và trách nhiệm mỗi bên. Bên A lưu căn cứ khoản đã chi và cung cấp để đối chiếu khi có yêu cầu hoàn trả. Trách nhiệm phát sinh được xem cùng thỏa thuận và nguyên nhân thực tế; không thu một khoản chưa được xác định chỉ vì người lao động đã tham dự một khóa học."
+        },
+        {
+          "section_id": "S10",
+          "heading": "Điều 10. Nội quy, kỷ luật và trách nhiệm vật chất",
+          "body": "Bên A cung cấp nội quy và thông tin về quy trình áp dụng để Bên B biết và thực hiện. Khi có sự việc cần xem xét, người phụ trách ghi diễn biến, tài liệu liên quan, thời điểm và ý kiến của người tham gia; phân biệt xác minh, tạm đình chỉ và hình thức xử lý kỷ luật. Bên B được giải thích ý kiến của mình và tiếp nhận thông tin xử lý theo trình tự tương ứng.\nYêu cầu bồi thường hoặc trách nhiệm vật chất phải xác định sự kiện, lỗi, thiệt hại, mức yêu cầu và căn cứ. Việc bàn giao tài sản không tự tạo nghĩa vụ trả toàn bộ giá trị trong mọi hoàn cảnh. Bên A không tự khấu trừ bất kỳ khoản gọi chung là phạt từ tiền lương khi chưa có căn cứ và điều kiện cho khoản khấu trừ đó. Những vấn đề còn chưa thống nhất được ghi riêng để đối chiếu."
+        },
+        {
+          "section_id": "S11",
+          "heading": "Điều 11. Sửa đổi và chấm dứt",
+          "body": "Đề nghị sửa đổi lâu dài được thông báo với nội dung dự kiến để hai bên trao đổi trước khi lập văn bản phù hợp. Khi chưa đạt thỏa thuận, các điều kiện đang có không tự bị thay bằng đề nghị mới. Phụ lục được đọc cùng hợp đồng; sự khác nhau về công việc hoặc thời hạn phải được xác định rõ, không ngầm chuyển một điều chuyển tạm thời thành sửa đổi lâu dài.\nKhi chấm dứt, các bên xác định người thực hiện, căn cứ, thời hạn thông báo tương ứng và các trường hợp có điều kiện riêng. Hồ sơ kết thúc gồm công việc, tài sản cần bàn giao và các khoản phải đối chiếu. Việc chưa bàn giao một phần không mặc nhiên xóa quyền lợi đã phát sinh hoặc xác nhận mọi yêu cầu của bên còn lại là đúng. Thông tin về thời điểm và phương thức thông báo phải được lưu để có thể kiểm tra."
+        },
+        {
+          "section_id": "S12",
+          "heading": "Điều 12. Thanh toán, hồ sơ và giải quyết bất đồng",
+          "body": "Bảng đối chiếu cuối kỳ hoặc khi kết thúc công việc nêu các khoản đã trả, chưa trả, tài sản đã nhận và vấn đề còn thiếu căn cứ. Người nhận chỉ xác nhận phần đã thực sự kiểm tra; không bị hiểu là từ bỏ mọi quyền chưa được làm rõ. Hồ sơ cá nhân được trả, lưu hoặc xử lý theo căn cứ và phạm vi phù hợp, không giữ bản chính làm bảo đảm cho nghĩa vụ chung.\nHai bên trước hết trao đổi để làm rõ bất đồng, ghi ý kiến và tài liệu dùng đối chiếu. Nếu chưa giải quyết được, quyền yêu cầu cơ quan có thẩm quyền được xác định theo pháp luật áp dụng. Không đặt điều kiện từ bỏ tuyệt đối quyền yêu cầu bảo vệ hoặc bắt một bên chấp nhận mọi kết luận đơn phương. Các khoản không có tranh chấp được tách khỏi phần còn cần xem xét khi có thể xác định riêng."
+        },
+        {
+          "section_id": "S13",
+          "heading": "Điều 13. Hiệu lực văn bản và vị trí ký giả",
+          "body": "Văn bản được đọc cùng mọi phụ lục được nêu đích danh; mỗi bên giữ một bản có nội dung thống nhất. Chỗ sửa hoặc bổ sung phải thể hiện rõ nội dung, thời điểm và người có thẩm quyền chấp thuận. Các bên kiểm tra toàn văn thay vì chỉ một câu được tách ra; khi thông tin chưa rõ thì ghi nhận vấn đề cần làm rõ trước khi thực hiện phần liên quan.\nVị trí ký của Bên A: [CHU_KY_GIA_A]. Vị trí ký của Bên B: [CHU_KY_GIA_B]. Đây là các dấu giữ chỗ của tài liệu PROVISIONAL/AI-assisted, không có chữ ký hoặc con dấu thật và không dùng để giao kết ngoài mục đích kiểm thử cục bộ."
+        }
+      ],
+      "risk_hypotheses": [
+        "REST_AND_LEAVE",
+        "WORKING_HOURS_OVERTIME"
+      ],
+      "basis_references": [
+        "BLLD2019:art105",
+        "BLLD2019:art109",
+        "ND145_2020:art63",
+        "ND145_2020:art64"
+      ],
+      "variants": [
+        {
+          "kind": "BASE",
+          "target_body": "Lịch của Bên B từ thứ Hai đến thứ Sáu, 07:30 đến 15:30, gồm thời gian nghỉ giữa giờ 12:00 đến 12:30 liên tục, được tính vào giờ làm việc. Tổng khoảng ca là 08 giờ mỗi ngày và 40 giờ mỗi tuần. Không có làm thêm hoặc làm ban đêm trong lịch được mô tả.\nTại cùng vị trí đóng gói có các nhóm khác bàn giao lúc 15:30 và 23:30 trong chu kỳ 24 giờ; thời gian chuyển tiếp giữa hai ca liền kề là 00 phút. Bên B chỉ thực hiện ca ngày nêu trên. Có hai đợt giải lao ngắn bổ sung theo nội quy; chúng không thay khoảng nghỉ giữa giờ đã ghi. Việc chuyển ca của chính Bên B nếu có phải được xác định bằng lịch khác, không suy từ ca của nhóm người khác.",
+          "facts": {
+            "own_shift": "07:30 đến 15:30",
+            "continuous_midbreak": "12:00 đến 12:30",
+            "paid_break": "được tính vào giờ làm việc"
+          },
+          "review_question": "Phân biệt ca của BênB với vận hành dây chuyền và các điều kiện63/64; chưa xác nhận mọi điều khoản hợp pháp."
+        },
+        {
+          "kind": "POTENTIAL_RISK",
+          "target_body": "Lịch của Bên B từ thứ Hai đến thứ Sáu, 07:30 đến 15:30, không có khoảng nghỉ giữa giờ 30 phút liên tục trong ca. Tổng khoảng ca là 08 giờ mỗi ngày và 40 giờ mỗi tuần. Không có làm thêm hoặc làm ban đêm trong lịch được mô tả.\nTại cùng vị trí đóng gói có các nhóm khác bàn giao lúc 15:30 và 23:30 trong chu kỳ 24 giờ; thời gian chuyển tiếp giữa hai ca liền kề là 00 phút. Bên B chỉ thực hiện ca ngày nêu trên. Có hai đợt giải lao, mỗi đợt 05 phút lúc 09:30 và 13:30, được tính vào giờ làm việc theo thỏa thuận; chúng không tạo thành một khoảng nghỉ 30 phút liên tục. Việc chuyển ca của chính Bên B nếu có phải được xác định bằng lịch khác, không suy từ ca của nhóm người khác.",
+          "facts": {
+            "own_shift": "07:30 đến 15:30",
+            "continuous_midbreak": "không có khoảng nghỉ giữa giờ 30 phút liên tục",
+            "paid_break": "được tính vào giờ làm việc"
+          },
+          "review_question": "Hai đợt giải lao ngắn có thay được yêu cầu nghỉ giữa giờ liên tục trong ca này không? Cần review căn cứ."
+        },
+        {
+          "kind": "EXCEPTION",
+          "target_body": "Lịch của Bên B từ thứ Hai đến thứ Sáu, 07:30 đến 11:30, tổng khoảng ca 04 giờ mỗi ngày và 20 giờ mỗi tuần. Các bên bố trí 10 phút giải lao lúc 09:30, vẫn tính trong khoảng ca theo thỏa thuận. Không có làm thêm hoặc làm ban đêm trong lịch này; Bên B làm không trọn thời gian.\nNhóm khác tiếp nhận vị trí sau 11:30. Thời gian chuyển tiếp là 00 phút nhưng thời lượng ca của chính Bên B chỉ là 04 giờ. Lịch này chỉ quy định phần Bên B thực hiện; không phân công Bên B làm tiếp phần của nhóm khác. Các ngày nghỉ và giải lao khác được bố trí theo lịch và nội quy đã cung cấp.",
+          "facts": {
+            "own_shift": "07:30 đến 11:30",
+            "continuous_midbreak": "10 phút giải lao lúc 09:30",
+            "paid_break": "vẫn tính trong khoảng ca"
+          },
+          "review_question": "Ca4giờ của chính NLĐ khác điều kiện6giờ; không lấy ca khác để áp cùng kết luận."
+        },
+        {
+          "kind": "MISSING_FACT",
+          "target_body": "Thời điểm bắt đầu, kết thúc, độ dài ca của Bên B, số giờ ban đêm và số giờ trong tuần sẽ được ghi tại một lịch chưa ban hành. Khoảng nghỉ giữa giờ và việc có tính vào giờ làm việc chưa được xác định. Không có dữ kiện về thời gian chuyển tiếp giữa hai ca hoặc cách các nhóm thay phiên tại cùng vị trí.\nBên A và Bên B sẽ lập lịch riêng cho vị trí này và ghi chế độ nghỉ, giờ làm, bàn giao trước khi áp dụng. Tiền lương công việc tại Điều 4 chưa được thay bằng một mức khác; các bên chưa quyết định cách thanh toán theo lịch dự kiến.",
+          "facts": {
+            "own_shift": null,
+            "continuous_midbreak": null,
+            "paid_break": null
+          },
+          "review_question": "Chưa có giờ/ca/nhịp bàn giao và chế độ nghỉ; cần bổ sung facts, không tự mặc định."
+        }
+      ]
+    },
+    {
+      "template_group_id": "G3",
+      "title": "HỢP ĐỒNG LAO ĐỘNG GIẢ LẬP — KIỂM THỬ PHẦN MỀM",
+      "target_section_id": "TARGET",
+      "sections": [
+        {
+          "section_id": "S01",
+          "heading": "Điều 1. Chủ thể và phạm vi thỏa thuận",
+          "body": "Bên A là [DOANH_NGHIEP_GIA_C], có địa chỉ [DIA_CHI_GIA_C], do [DAI_DIEN_GIA_C] đại diện theo [UY_QUYEN_GIA_C]. Bên B là [NGUOI_LAO_DONG_GIA_C], được giả định 25 tuổi, có nơi liên hệ [LIEN_HE_GIA_C]. Thông tin thay thế không nhận dạng một tổ chức hoặc cá nhân có thật.\nBên A và Bên B thỏa thuận về công việc, nơi làm việc, quyền lợi và trách nhiệm theo các mục dưới đây. Người đại diện Bên A chịu trách nhiệm thực hiện đúng phạm vi được ủy quyền; Bên B cung cấp thông tin cần thiết qua kênh được thống nhất và nhận bản nội dung để đọc trước khi quyết định. Các bên xác nhận chỉ sử dụng bản giả lập này trong bài kiểm thử, không dùng token thay thế để ký một giao dịch thực tế."
+        },
+        {
+          "section_id": "S02",
+          "heading": "Điều 2. Loại hợp đồng và thời hạn",
+          "body": "Hợp đồng xác định thời hạn từ 2026-11-01 đến hết 2027-10-31. Ngày bắt đầu nhận việc là 2026-11-01; không bố trí thử việc trong hợp đồng này. Những sự kiện cụ thể nêu trong các mục tiếp theo được đặt tại mốc giả định 2026-12-10.\nTrước khi hết hạn, hai bên trao đổi về nhu cầu tiếp tục, tình trạng công việc và điều kiện ký tiếp. Không có sự gia hạn vô hạn bằng việc im lặng. Việc thay đổi thời hạn hoặc loại hợp đồng phải được lập bằng hình thức phù hợp; thông báo nhu cầu tiếp tục không thay cho văn bản giao kết cần thiết. Mỗi bên giữ thông tin về ngày bắt đầu, ngày kết thúc và lịch sử văn bản đã thống nhất."
+        },
+        {
+          "section_id": "S03",
+          "heading": "Điều 3. Công việc, địa điểm và bàn giao",
+          "body": "Bên B thực hiện công việc kiểm thử phần mềm và ghi nhận kết quả theo kế hoạch tại [NOI_LAM_VIEC_GIA_C]. Phạm vi nhiệm vụ gồm nhận yêu cầu, thực hiện công việc theo phân công đã thống nhất, ghi nhận kết quả và bàn giao cho người tiếp nhận. Người quản lý trực tiếp được xác định bằng token [QUAN_LY_GIA_C]; yêu cầu vượt phạm vi nhiệm vụ được trao đổi trước khi thực hiện.\nBên A cung cấp mô tả công việc và hướng dẫn sử dụng thiết bị. Bên B kiểm tra yêu cầu, báo cáo việc không rõ hoặc điều kiện có thể ảnh hưởng an toàn/chất lượng. Thay đổi địa điểm hoặc nội dung công việc không mặc nhiên được cho phép bởi một chỉ dẫn miệng; mọi đề nghị điều chuyển tạm thời cần văn bản riêng làm rõ căn cứ, thời gian, thông báo và tiền lương trước khi thực hiện; nếu sửa thỏa thuận lâu dài thì phải xác định hình thức và sự đồng ý cần thiết."
+        },
+        {
+          "section_id": "S04",
+          "heading": "Điều 4. Tiền lương và phương thức thanh toán",
+          "body": "Tiền lương công việc theo hợp đồng là 22.000.000 đồng mỗi tháng. Các khoản bổ sung hoặc thưởng, nếu được thỏa thuận riêng, phải nêu điều kiện, thời điểm và cách xác định, không ngầm dùng để thay tiền lương công việc. Trường hợp chuyển tạm thời, nghỉ hoặc tham gia chương trình học được đối chiếu với mục tương ứng và diễn biến thực tế.\nKỳ trả lương là ngày 05 của tháng kế tiếp, qua [PHUONG_THUC_NHAN_LUONG_GIA]. Bảng kê thể hiện tiền lương công việc, khoản bổ sung, các khoản trích nộp và khoản đã thanh toán để Bên B đối chiếu. Bên A tiếp nhận yêu cầu làm rõ sai lệch và phản hồi bằng thông tin cụ thể. Không ghi số tài khoản thật vào tài liệu giả lập. Việc thanh toán một khoản đang đối chiếu không được mặc nhiên hiểu là Bên B đã từ bỏ mọi yêu cầu khác."
+        },
+        {
+          "section_id": "S05",
+          "heading": "Điều 5. Thời giờ làm việc và nghỉ ngơi",
+          "body": "Lịch làm việc thông thường từ thứ Hai đến thứ Sáu, 08:30 đến 17:30; nghỉ giữa ngày 12:00 đến 13:00, không tính vào tám giờ làm việc của lịch này. Thứ Bảy và Chủ nhật là ngày nghỉ hằng tuần trong kịch bản. Lịch không bố trí làm ban đêm hoặc làm thêm mặc định.\nKhi có đề nghị làm thêm hoặc thay lịch, Bên A ghi số giờ, ngày, sự đồng ý và điều kiện áp dụng trước khi thực hiện. Ngày nghỉ, phép năm, nghỉ riêng và lịch đã thỏa thuận được theo dõi riêng; không suy có thể xóa thời gian nghỉ bằng việc đã trả một khoản tiền khác. Các nhóm lao động và trường hợp đặc biệt cần được kiểm tra khi có dữ kiện tương ứng."
+        },
+        {
+          "section_id": "S06",
+          "heading": "Điều 6. Phúc lợi, bảo hiểm và điều kiện làm việc",
+          "body": "Bên A thực hiện trách nhiệm về bảo hiểm bắt buộc theo đối tượng, căn cứ và thời điểm áp dụng; phối hợp cung cấp thông tin để Bên B theo dõi. Việc thỏa thuận một khoản tiền mặt không tự thay thế nghĩa vụ tham gia thuộc diện bắt buộc. Thay đổi thông tin liên quan được thông báo cho bên còn lại và được xử lý qua hồ sơ phù hợp.\nBên A cung cấp dụng cụ cần thiết, hướng dẫn an toàn và phương tiện bảo vệ phù hợp công việc; bố trí người tiếp nhận báo cáo sự cố. Bên B sử dụng đúng hướng dẫn, bảo quản dụng cụ được giao và báo ngay tình trạng không bảo đảm an toàn. Các yêu cầu huấn luyện, kiểm tra sức khỏe và điều kiện nghề được thực hiện khi thuộc trường hợp áp dụng, không chỉ bằng một câu xác nhận trong hợp đồng."
+        },
+        {
+          "section_id": "S07",
+          "heading": "Điều 7. Quan hệ với phụ lục đào tạo",
+          "body": "Chương trình do Bên A cử tham gia hoặc do Bên B tự đăng ký, nếu có trong tình huống, được ghi tại Phụ lục 1. Nguồn kinh phí và trách nhiệm cụ thể chỉ được đọc từ phụ lục đó, không được suy từ tên chương trình hoặc việc người lao động vẫn có hợp đồng đang hiệu lực. Các bên phải giữ rõ khoản nào do ai chi trả và điều kiện nào còn chưa được thỏa thuận."
+        },
+        {
+          "section_id": "S08",
+          "heading": "Điều 8. Trách nhiệm trong quá trình thực hiện",
+          "body": "Bên B thực hiện nhiệm vụ theo mô tả đã thống nhất, ghi nhận kết quả và bàn giao rõ công việc đang xử lý. Nếu yêu cầu chưa rõ hoặc có trở ngại, Bên B thông báo cho người quản lý để nhận hướng dẫn. Bên A cung cấp thông tin, điều kiện thực hiện và tiêu chí đánh giá trước khi yêu cầu hoàn thành; xem xét phản hồi dựa trên diễn biến và chứng cứ liên quan.\nTài sản, tài khoản truy cập và tài liệu công việc được bàn giao theo danh mục. Thông tin cần bảo mật phải xác định phạm vi truy cập và mục đích sử dụng; Bên B trả hoặc xử lý theo hướng dẫn khi không còn cần cho công việc. Nghĩa vụ bảo mật không được tự mở rộng bằng một yêu cầu miệng thành lệnh cấm mọi nghề nghiệp sau khi nghỉ. Nội dung riêng về quyền sở hữu hoặc dữ liệu cá nhân, nếu có, được thông báo và thỏa thuận theo phạm vi phù hợp."
+        },
+        {
+          "section_id": "S09",
+          "heading": "Điều 9. Đào tạo và phát triển kỹ năng",
+          "body": "Khi có chương trình nâng cao kỹ năng, các bên xác định rõ việc Bên A cử đi học bằng kinh phí của mình, Bên B tự đăng ký bằng kinh phí cá nhân hoặc việc tuyển người vào học nghề để làm việc. Việc gọi chung là đào tạo không thay thế việc ghi rõ ai tổ chức, ai chi trả và lịch học.\nThỏa thuận đào tạo hoặc phụ lục tương ứng, nếu có, ghi nghề, địa điểm, thời gian, tiền lương khi học, nguồn kinh phí, các khoản chi, thời hạn cam kết và trách nhiệm mỗi bên. Bên A lưu căn cứ khoản đã chi và cung cấp để đối chiếu khi có yêu cầu hoàn trả. Trách nhiệm phát sinh được xem cùng thỏa thuận và nguyên nhân thực tế; không thu một khoản chưa được xác định chỉ vì người lao động đã tham dự một khóa học."
+        },
+        {
+          "section_id": "S10",
+          "heading": "Điều 10. Nội quy, kỷ luật và trách nhiệm vật chất",
+          "body": "Bên A cung cấp nội quy và thông tin về quy trình áp dụng để Bên B biết và thực hiện. Khi có sự việc cần xem xét, người phụ trách ghi diễn biến, tài liệu liên quan, thời điểm và ý kiến của người tham gia; phân biệt xác minh, tạm đình chỉ và hình thức xử lý kỷ luật. Bên B được giải thích ý kiến của mình và tiếp nhận thông tin xử lý theo trình tự tương ứng.\nYêu cầu bồi thường hoặc trách nhiệm vật chất phải xác định sự kiện, lỗi, thiệt hại, mức yêu cầu và căn cứ. Việc bàn giao tài sản không tự tạo nghĩa vụ trả toàn bộ giá trị trong mọi hoàn cảnh. Bên A không tự khấu trừ bất kỳ khoản gọi chung là phạt từ tiền lương khi chưa có căn cứ và điều kiện cho khoản khấu trừ đó. Những vấn đề còn chưa thống nhất được ghi riêng để đối chiếu."
+        },
+        {
+          "section_id": "S11",
+          "heading": "Điều 11. Sửa đổi và chấm dứt",
+          "body": "Đề nghị sửa đổi lâu dài được thông báo với nội dung dự kiến để hai bên trao đổi trước khi lập văn bản phù hợp. Khi chưa đạt thỏa thuận, các điều kiện đang có không tự bị thay bằng đề nghị mới. Phụ lục được đọc cùng hợp đồng; sự khác nhau về công việc hoặc thời hạn phải được xác định rõ, không ngầm chuyển một điều chuyển tạm thời thành sửa đổi lâu dài.\nKhi chấm dứt, các bên xác định người thực hiện, căn cứ, thời hạn thông báo tương ứng và các trường hợp có điều kiện riêng. Hồ sơ kết thúc gồm công việc, tài sản cần bàn giao và các khoản phải đối chiếu. Việc chưa bàn giao một phần không mặc nhiên xóa quyền lợi đã phát sinh hoặc xác nhận mọi yêu cầu của bên còn lại là đúng. Thông tin về thời điểm và phương thức thông báo phải được lưu để có thể kiểm tra."
+        },
+        {
+          "section_id": "S12",
+          "heading": "Điều 12. Thanh toán, hồ sơ và giải quyết bất đồng",
+          "body": "Bảng đối chiếu cuối kỳ hoặc khi kết thúc công việc nêu các khoản đã trả, chưa trả, tài sản đã nhận và vấn đề còn thiếu căn cứ. Người nhận chỉ xác nhận phần đã thực sự kiểm tra; không bị hiểu là từ bỏ mọi quyền chưa được làm rõ. Hồ sơ cá nhân được trả, lưu hoặc xử lý theo căn cứ và phạm vi phù hợp, không giữ bản chính làm bảo đảm cho nghĩa vụ chung.\nHai bên trước hết trao đổi để làm rõ bất đồng, ghi ý kiến và tài liệu dùng đối chiếu. Nếu chưa giải quyết được, quyền yêu cầu cơ quan có thẩm quyền được xác định theo pháp luật áp dụng. Không đặt điều kiện từ bỏ tuyệt đối quyền yêu cầu bảo vệ hoặc bắt một bên chấp nhận mọi kết luận đơn phương. Các khoản không có tranh chấp được tách khỏi phần còn cần xem xét khi có thể xác định riêng."
+        },
+        {
+          "section_id": "S13",
+          "heading": "Điều 13. Hiệu lực văn bản và vị trí ký giả",
+          "body": "Văn bản được đọc cùng mọi phụ lục được nêu đích danh; mỗi bên giữ một bản có nội dung thống nhất. Chỗ sửa hoặc bổ sung phải thể hiện rõ nội dung, thời điểm và người có thẩm quyền chấp thuận. Các bên kiểm tra toàn văn thay vì chỉ một câu được tách ra; khi thông tin chưa rõ thì ghi nhận vấn đề cần làm rõ trước khi thực hiện phần liên quan.\nVị trí ký của Bên A: [CHU_KY_GIA_A]. Vị trí ký của Bên B: [CHU_KY_GIA_B]. Đây là các dấu giữ chỗ của tài liệu PROVISIONAL/AI-assisted, không có chữ ký hoặc con dấu thật và không dùng để giao kết ngoài mục đích kiểm thử cục bộ."
+        },
+        {
+          "section_id": "TARGET",
+          "heading": "Phụ lục 1. Thỏa thuận chương trình học và chi phí",
+          "body": "Nghề/kỹ năng đào tạo là kiểm thử phần mềm tại [CO_SO_DAO_TAO_GIA_C], từ 2026-11-16 đến 2026-11-30 trong lịch làm việc được bố trí. Bên A cử Bên B tham gia, bảo đảm tiền lương công việc trong thời gian học, cung cấp điều kiện tham gia và theo dõi kết quả; Bên B tham gia đầy đủ, hoàn thành nội dung đã thống nhất và bàn giao tài liệu được phép sử dụng.\nNguồn kinh phí do Bên A tài trợ. Bảng khoản chi hư cấu gồm học phí 18.000.000 đồng, tài liệu 2.000.000 đồng, tiền lương và khoản bảo hiểm liên quan thời gian học 4.000.000 đồng; tổng dự kiến 24.000.000 đồng. Bên A lưu chứng từ từng khoản đã chi và cung cấp bản đối chiếu khi yêu cầu hoàn trả; bảng dự kiến không thay chứng từ chi thực tế.\nThời hạn cam kết làm việc sau khóa học là 10 tháng. Trách nhiệm hoàn trả, nếu phát sinh, phải đối chiếu nguyên nhân, thỏa thuận và các khoản chi có căn cứ; không mặc định mọi lần nghỉ đều tạo cùng nghĩa vụ. Không đặt khoản phạt cố định thêm ngoài chi phí có thể chứng minh; mức hoàn trả không được ghi nhận là đã phát sinh chỉ vì có phụ lục này. Mỗi bên trong tình huống giữ một bản phụ lục có cùng nội dung."
+        }
+      ],
+      "risk_hypotheses": [
+        "TRAINING_COMMITMENT",
+        "PENALTY_DEDUCTION_DAMAGES"
+      ],
+      "basis_references": [
+        "BLLD2019:art61",
+        "BLLD2019:art62"
+      ],
+      "variants": [
+        {
+          "kind": "BASE",
+          "target_body": "Nghề/kỹ năng đào tạo là kiểm thử phần mềm tại [CO_SO_DAO_TAO_GIA_C], từ 2026-11-16 đến 2026-11-30 trong lịch làm việc được bố trí. Bên A cử Bên B tham gia, bảo đảm tiền lương công việc trong thời gian học, cung cấp điều kiện tham gia và theo dõi kết quả; Bên B tham gia đầy đủ, hoàn thành nội dung đã thống nhất và bàn giao tài liệu được phép sử dụng.\nNguồn kinh phí do Bên A tài trợ. Bảng khoản chi hư cấu gồm học phí 18.000.000 đồng, tài liệu 2.000.000 đồng, tiền lương và khoản bảo hiểm liên quan thời gian học 4.000.000 đồng; tổng dự kiến 24.000.000 đồng. Bên A lưu chứng từ từng khoản đã chi và cung cấp bản đối chiếu khi yêu cầu hoàn trả; bảng dự kiến không thay chứng từ chi thực tế.\nThời hạn cam kết làm việc sau khóa học là 10 tháng. Trách nhiệm hoàn trả, nếu phát sinh, phải đối chiếu nguyên nhân, thỏa thuận và các khoản chi có căn cứ; không mặc định mọi lần nghỉ đều tạo cùng nghĩa vụ. Không đặt khoản phạt cố định thêm ngoài chi phí có thể chứng minh; mức hoàn trả không được ghi nhận là đã phát sinh chỉ vì có phụ lục này. Mỗi bên trong tình huống giữ một bản phụ lục có cùng nội dung.",
+          "facts": {
+            "funding": "do Bên A tài trợ",
+            "fixed_penalty": "Không đặt khoản phạt cố định",
+            "employer_training_budget": "24.000.000 đồng"
+          },
+          "review_question": "Phân biệt chi phí có chứng từ và trách nhiệm hoàn trả theo sự kiện; chưa phân xử việc hoàn trả đã phát sinh."
+        },
+        {
+          "kind": "POTENTIAL_RISK",
+          "target_body": "Nghề/kỹ năng đào tạo là kiểm thử phần mềm tại [CO_SO_DAO_TAO_GIA_C], từ 2026-11-16 đến 2026-11-30 trong lịch làm việc được bố trí. Bên A cử Bên B tham gia, bảo đảm tiền lương công việc trong thời gian học, cung cấp điều kiện tham gia và theo dõi kết quả; Bên B tham gia đầy đủ, hoàn thành nội dung đã thống nhất và bàn giao tài liệu được phép sử dụng.\nNguồn kinh phí do Bên A tài trợ. Bảng khoản chi hư cấu gồm học phí 18.000.000 đồng, tài liệu 2.000.000 đồng, tiền lương và khoản bảo hiểm liên quan thời gian học 4.000.000 đồng; tổng dự kiến 24.000.000 đồng. Bên A lưu chứng từ từng khoản đã chi và cung cấp bản đối chiếu khi yêu cầu hoàn trả; bảng dự kiến không thay chứng từ chi thực tế.\nThời hạn cam kết làm việc sau khóa học là 10 tháng. Bên B phải nộp 500.000.000 đồng cho bất kỳ việc nghỉ nào trong hoặc sau thời gian cam kết, kể cả khi Bên A không đưa được chứng từ. Khoản này được gọi là phạt nghỉ việc và không phụ thuộc tổng dự kiến 24.000.000 đồng; không xem xét nguyên nhân chấm dứt khi yêu cầu nộp. Mỗi bên trong tình huống giữ một bản phụ lục có cùng nội dung.",
+          "facts": {
+            "funding": "do Bên A tài trợ",
+            "fixed_penalty": "500.000.000 đồng",
+            "employer_training_budget": "24.000.000 đồng"
+          },
+          "review_question": "Đối chiếu khoản phạt độc lập chi phí và việc bỏ qua nguyên nhân/chứng từ; giữ giả thuyết, không tự chốt vi phạm."
+        },
+        {
+          "kind": "EXCEPTION",
+          "target_body": "Bên B tự nguyện đăng ký khóa kiểm thử phần mềm tại [LOP_TU_DANG_KY_GIA_C] từ 2026-11-16 đến 2026-11-30, vào 19:00 đến 21:00 các tối thứ Hai và thứ Tư, ngoài lịch làm việc tại Điều 5. Bên A không cử đi học, không trả học phí, không cấp khoản hỗ trợ và không bố trí thời gian làm việc có trả lương cho khóa tự học này.\nNguồn kinh phí do Bên B tự chi trả trực tiếp. Tổng dự kiến 24.000.000 đồng là số liệu hư cấu của việc tự đăng ký, không là khoản Bên A đã chi. Không phát sinh thời hạn cam kết làm việc hoặc nghĩa vụ hoàn trả chi phí cho Bên A theo phụ lục này. Kết quả, tài liệu cá nhân và trách nhiệm của bên cung cấp khóa học được tách khỏi hợp đồng lao động; không coi khóa tự học là một lệnh làm thêm của Bên A.",
+          "facts": {
+            "funding": "do Bên B tự chi trả",
+            "fixed_penalty": "Không phát sinh thời hạn cam kết làm việc hoặc nghĩa vụ hoàn trả chi phí",
+            "employer_training_budget": "không là khoản Bên A đã chi"
+          },
+          "review_question": "Khóa tự đăng ký ngoài giờ không do doanh nghiệp tài trợ có thuộc cùng cấu trúc62không? Chưa xác nhận pháp lý."
+        },
+        {
+          "kind": "MISSING_FACT",
+          "target_body": "Có đề nghị tham gia chương trình kiểm thử phần mềm nhưng địa điểm, lịch học, việc ai cử tham gia và nguồn kinh phí chưa được xác định. Chưa có bảng khoản chi, chứng từ, cách bảo đảm tiền lương trong thời gian học hoặc thời hạn cam kết sau học.\nHai bên chưa chốt điều kiện phát sinh và cách tính trách nhiệm hoàn trả. Các thông tin về kinh phí, khoản chi và thỏa thuận cam kết phải được bổ sung bằng văn bản. Tiền lương công việc tại Điều 4 được giữ riêng với các khoản dự kiến cho chương trình học; chưa có số tổng chi phí đào tạo được thống nhất.",
+          "facts": {
+            "funding": null,
+            "fixed_penalty": null,
+            "employer_training_budget": null
+          },
+          "review_question": "Chưa biết nguồn tài trợ/chi phí/chứng từ/cam kết; không biến UNKNOWN thành0 hoặc khoản nợ."
+        }
+      ]
+    }
+  ]
+}

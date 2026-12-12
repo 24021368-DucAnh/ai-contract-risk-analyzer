@@ -1,0 +1,1922 @@
+[
+  {
+    "document_id": "SYN12-0001",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0001.txt",
+    "sha256": "42e803fb6f7d76763e6261e112b60d412a2e0496cbacdebc4328b9b3481f41b2",
+    "parent": null,
+    "focus": [
+      4611,
+      5570
+    ],
+    "focus_sha256": "1ee66d9ccae954b8ae4075af561047faf3f6cbca902bf0d2b9393af23fafc2f0",
+    "matrix_id": "N2COV-010",
+    "review_target": "UNILATERAL_CHANGE",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A04"
+  },
+  {
+    "document_id": "SYN12-0002",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0002.txt",
+    "sha256": "a938194d19b300a57e25639ad3122851962a2f0f2f8a71b3e3bdcca91d3b69f1",
+    "parent": "SYN12-0001",
+    "focus": [
+      4611,
+      5575
+    ],
+    "focus_sha256": "a28bc5c1be18f06971eaeed10bb9fb7a9068607f4d7ccbd0c4130dfab4851679",
+    "matrix_id": "N2COV-010",
+    "review_target": "UNILATERAL_CHANGE",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A04"
+  },
+  {
+    "document_id": "SYN12-0003",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0003.txt",
+    "sha256": "fc8e09b76841da49fddb81a3cc79537ef31fef9c58503c6a40fd3c73c2967b7d",
+    "parent": "SYN12-0001",
+    "focus": [
+      4611,
+      5590
+    ],
+    "focus_sha256": "22a9d46792474fe9f294d197bdfe613b79c9d2272bd4659dd41d83e1811a552d",
+    "matrix_id": "N2COV-010",
+    "review_target": "UNILATERAL_CHANGE",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A04"
+  },
+  {
+    "document_id": "SYN12-0004",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0004.txt",
+    "sha256": "a898d159862c8ed5b10303c2fc9c7c9d474e9313d1ceb8d881d6d4fcb2e7156c",
+    "parent": "SYN12-0001",
+    "focus": [
+      4611,
+      5540
+    ],
+    "focus_sha256": "ba23f15612a74cb34b5f265200ff972e6c2a672b27ae643c6b9f4ea35f42f26f",
+    "matrix_id": "N2COV-010",
+    "review_target": "UNILATERAL_CHANGE",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A04"
+  },
+  {
+    "document_id": "SYN12-0005",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0005.txt",
+    "sha256": "5df939c3315eb3afb154bab2572a2282d777d726825f92f33cb0e1a948170138",
+    "parent": null,
+    "focus": [
+      3305,
+      3940
+    ],
+    "focus_sha256": "ec1abc705f428d654644f31c3c96a9992607e84494a632980a81e0c82c8dfeef",
+    "matrix_id": "N2COV-007",
+    "review_target": "REST_AND_LEAVE",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C03"
+  },
+  {
+    "document_id": "SYN12-0006",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0006.txt",
+    "sha256": "683502d4d39e6e996414bb4d9c0741c78a46f62e5009689652517cf49fab1513",
+    "parent": "SYN12-0005",
+    "focus": [
+      3305,
+      3979
+    ],
+    "focus_sha256": "94a4001ec11779ed0ee2ffc0b3742bdcabdaa8136e69b239edcb13eb594ae43f",
+    "matrix_id": "N2COV-007",
+    "review_target": "REST_AND_LEAVE",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C03"
+  },
+  {
+    "document_id": "SYN12-0007",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0007.txt",
+    "sha256": "bdaa7062094e17e18131c2bb2a6f5a2d6b67e57e210515bd03e02a4c22441760",
+    "parent": "SYN12-0005",
+    "focus": [
+      3305,
+      3873
+    ],
+    "focus_sha256": "deba8ef32a5b78d4e8ea6dd3be5cd8a6c08239794217a7c380a193d828b1ff88",
+    "matrix_id": "N2COV-007",
+    "review_target": "REST_AND_LEAVE",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C03"
+  },
+  {
+    "document_id": "SYN12-0008",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0008.txt",
+    "sha256": "7a6e891d0c9faeabfc7aa8195b1c3a419456505f3415fe2df601bc9f24a2977a",
+    "parent": "SYN12-0005",
+    "focus": [
+      3305,
+      3835
+    ],
+    "focus_sha256": "8e882696ad08ba6abb623888528744261058dce6119beac586fea049c5770e37",
+    "matrix_id": "N2COV-007",
+    "review_target": "REST_AND_LEAVE",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C03"
+  },
+  {
+    "document_id": "SYN12-0009",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0009.txt",
+    "sha256": "24d4a5b1582c9700bcbb6d03ba69d1db7914d59a521e91f5f14e3e6141171f30",
+    "parent": null,
+    "focus": [
+      9636,
+      10735
+    ],
+    "focus_sha256": "8175244b2a23866b4664fdd4da78bfaf7df176c0e721a147d03f352dbcda935a",
+    "matrix_id": "N2COV-016",
+    "review_target": "TRAINING_COMMITMENT",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E02"
+  },
+  {
+    "document_id": "SYN12-0010",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0010.txt",
+    "sha256": "4ca4f7c879e8fc2df8cedc13351ccff63c3bfaea92d9879352a48ccc75df7ee2",
+    "parent": "SYN12-0009",
+    "focus": [
+      9636,
+      10711
+    ],
+    "focus_sha256": "50cf7cef70c4cddf4ba176534b5c08ebf1cb8ef7351dc076befb96974625dd07",
+    "matrix_id": "N2COV-016",
+    "review_target": "TRAINING_COMMITMENT",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E02"
+  },
+  {
+    "document_id": "SYN12-0011",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0011.txt",
+    "sha256": "d0a68d9bbb1f378559181dcb2d3f232db5344f2111e297283600f066abb50343",
+    "parent": "SYN12-0009",
+    "focus": [
+      9636,
+      10351
+    ],
+    "focus_sha256": "c715be451bbff384317d89d1acf7d7e1c509268ad9d7d6d4479dd659a1f16602",
+    "matrix_id": "N2COV-016",
+    "review_target": "TRAINING_COMMITMENT",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E02"
+  },
+  {
+    "document_id": "SYN12-0012",
+    "source": "n2_synthetic_fulltext_20261211/generated/documents/SYN12-0012.txt",
+    "sha256": "73afecef51bbc2fd5b7968af1313154008264376c6d1280eddc3129fbb4dd857",
+    "parent": "SYN12-0009",
+    "focus": [
+      9636,
+      10183
+    ],
+    "focus_sha256": "a891d03552bd26c60efe3c3484ccffa940067dcfee885bcc992b1b823c6fd585",
+    "matrix_id": "N2COV-016",
+    "review_target": "TRAINING_COMMITMENT",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E02"
+  },
+  {
+    "document_id": "SYN54-0001",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0001.txt",
+    "sha256": "668566443641bf0ee86817cd556268f870811f37ce5595297571be16f84b3ad3",
+    "parent": null,
+    "focus": [
+      553,
+      678
+    ],
+    "focus_sha256": "cad4c9b9dd34eb068c0ef139d492a1ffcae00e9d7bd4be2a62114f0c6939bf4c",
+    "matrix_id": "N2COV-002",
+    "review_target": "PROBATION",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-002"
+  },
+  {
+    "document_id": "SYN54-0002",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0002.txt",
+    "sha256": "142ffc3c7847746f1c8dc0a1818dc5bf720f97fa46f4ea8ec0250c43ced8782e",
+    "parent": "SYN54-0001",
+    "focus": [
+      553,
+      721
+    ],
+    "focus_sha256": "d5e0fc4a9e14e3f4af9f4efe645b87f4a9b0f32604ec90b17b2f9e083aa451e2",
+    "matrix_id": "N2COV-002",
+    "review_target": "PROBATION",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-002"
+  },
+  {
+    "document_id": "SYN54-0003",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0003.txt",
+    "sha256": "929b9ea38f0cbc031bff9ffa17da0879d8d4918bd04fccad2b857d8734c5e0a1",
+    "parent": "SYN54-0001",
+    "focus": [
+      553,
+      681
+    ],
+    "focus_sha256": "a4211983a991fb5e3b79591f253ddfde5efbcbff73a596cda19da0a22b1a3d99",
+    "matrix_id": "N2COV-002",
+    "review_target": "PROBATION",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-002"
+  },
+  {
+    "document_id": "SYN54-0004",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0004.txt",
+    "sha256": "b5fe04efc8ba2cc3139af205ea77eb4915826d28901e36d3bd6ffbb04a8b941a",
+    "parent": "SYN54-0001",
+    "focus": [
+      553,
+      690
+    ],
+    "focus_sha256": "762066c1169e2909377dfdeae937bc8a0bd66cc722ca15db34e6c9285a6c48b2",
+    "matrix_id": "N2COV-002",
+    "review_target": "PROBATION",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-002"
+  },
+  {
+    "document_id": "SYN54-0005",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0005.txt",
+    "sha256": "5fae53862762a6a7c7ee94722a143f519483664feb83486152fcfd69479ce230",
+    "parent": "SYN54-0001",
+    "focus": [
+      553,
+      697
+    ],
+    "focus_sha256": "147fcb001d596267f012b0538b7ad737de141031ccb728774b071214d98bacd1",
+    "matrix_id": "N2COV-002",
+    "review_target": "PROBATION",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-002"
+  },
+  {
+    "document_id": "SYN54-0006",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0006.txt",
+    "sha256": "3c60d3c9ba4fb6bea3c16d3ebb7839c5b7117b316cf73fdc4b51e49725ae8244",
+    "parent": "SYN54-0001",
+    "focus": [
+      553,
+      742
+    ],
+    "focus_sha256": "a6961cb12620a922a3ea7596795b92b1e22f185f1c1794da0f332d0e75f7bd83",
+    "matrix_id": "N2COV-002",
+    "review_target": "PROBATION",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-002"
+  },
+  {
+    "document_id": "SYN54-0007",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0007.txt",
+    "sha256": "9427838e61fd5bb06f2a47739ca648dcb91c879ccf3e4e46bc84dc691ccd1047",
+    "parent": null,
+    "focus": [
+      1723,
+      1837
+    ],
+    "focus_sha256": "1acb915e3decd90c77aaa75dbf52d73c23c37443e585323772119edf7b935d42",
+    "matrix_id": "N2COV-005",
+    "review_target": "PAYMENT_TIMING_METHOD",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-005"
+  },
+  {
+    "document_id": "SYN54-0008",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0008.txt",
+    "sha256": "3eae2ffbd16b62856088a569b7d58ba277d021ee0a08a1435cb6fca893f1e116",
+    "parent": "SYN54-0007",
+    "focus": [
+      1723,
+      1855
+    ],
+    "focus_sha256": "f659338a9cae188a6bb1c6c93471512966b940c333069e7c4ae582a0040d209b",
+    "matrix_id": "N2COV-005",
+    "review_target": "PAYMENT_TIMING_METHOD",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-005"
+  },
+  {
+    "document_id": "SYN54-0009",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0009.txt",
+    "sha256": "a12c7d809d9dd3f5155a3ba16a54df03f8d6197b019debb85e5ee0d87c03804b",
+    "parent": "SYN54-0007",
+    "focus": [
+      1723,
+      1837
+    ],
+    "focus_sha256": "c4dac7f000a7cc882c78f16dfeff458eb14431911bbdb2f12181806bca74c442",
+    "matrix_id": "N2COV-005",
+    "review_target": "PAYMENT_TIMING_METHOD",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-005"
+  },
+  {
+    "document_id": "SYN54-0010",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0010.txt",
+    "sha256": "8c20920cb312012cad78aad3b6ecb5b83a5dbfc40960a9ff0974ef77f899144d",
+    "parent": "SYN54-0007",
+    "focus": [
+      1723,
+      1838
+    ],
+    "focus_sha256": "52bd454c24584708525f654a563ed168277e21b00edc396f1fb6296fefc8d96b",
+    "matrix_id": "N2COV-005",
+    "review_target": "PAYMENT_TIMING_METHOD",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-005"
+  },
+  {
+    "document_id": "SYN54-0011",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0011.txt",
+    "sha256": "f566989ca92bbe5408237cce6faab61d26a35d0691ea6961daaeb7b9f39f0277",
+    "parent": "SYN54-0007",
+    "focus": [
+      1723,
+      1883
+    ],
+    "focus_sha256": "71c36afd6c7de35b98d23631e3969e9b7dc2d1b343104993b19d032963836027",
+    "matrix_id": "N2COV-005",
+    "review_target": "PAYMENT_TIMING_METHOD",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-005"
+  },
+  {
+    "document_id": "SYN54-0012",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0012.txt",
+    "sha256": "9d716b2b2bed017bb82c683f9d79d496a1b0db2ca13c4fcc7d1f22cb4815ffd3",
+    "parent": "SYN54-0007",
+    "focus": [
+      1723,
+      1891
+    ],
+    "focus_sha256": "5f910ffdec705058ef120d5fdd3a3d6a1435df4a81ba9ea7b1aceac7bfb6e09b",
+    "matrix_id": "N2COV-005",
+    "review_target": "PAYMENT_TIMING_METHOD",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-005"
+  },
+  {
+    "document_id": "SYN54-0013",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0013.txt",
+    "sha256": "c70a13ad4b476463e6945c69126e075be2b377ff75ca977c313a4721c3801cdd",
+    "parent": null,
+    "focus": [
+      2745,
+      2905
+    ],
+    "focus_sha256": "36b82273d9beb45b15730fb9e87009d01fb4c126eb4f0d99e862e5daa2627cc1",
+    "matrix_id": "N2COV-008",
+    "review_target": "SOCIAL_INSURANCE",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-008"
+  },
+  {
+    "document_id": "SYN54-0014",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0014.txt",
+    "sha256": "91d58caf8e95cef0dfcc5346b7900cc20c102b26e8b421471073987e8e0c560b",
+    "parent": "SYN54-0013",
+    "focus": [
+      2745,
+      2922
+    ],
+    "focus_sha256": "028b4fe49c9b81d5a0b49d12427cda5bc59dc87f062d76f583a49da444d0d8b9",
+    "matrix_id": "N2COV-008",
+    "review_target": "SOCIAL_INSURANCE",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-008"
+  },
+  {
+    "document_id": "SYN54-0015",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0015.txt",
+    "sha256": "cd45c1c857651ce21e06b6273ad1c920b089a59dfaef59009b8f7b8122966fa0",
+    "parent": "SYN54-0013",
+    "focus": [
+      2745,
+      2904
+    ],
+    "focus_sha256": "e03d6c6b8c39e16161cb9a3c5935283b27bc664a903f3b12f57f37dfacbd29fb",
+    "matrix_id": "N2COV-008",
+    "review_target": "SOCIAL_INSURANCE",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-008"
+  },
+  {
+    "document_id": "SYN54-0016",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0016.txt",
+    "sha256": "a7581c1e62f36151654a8f82f68960f3a996e8de7ea232fb9230df9dbbe8a22b",
+    "parent": "SYN54-0013",
+    "focus": [
+      2745,
+      2881
+    ],
+    "focus_sha256": "3c2dd373ea431c08e3a5bf4aa2993a64727bb92400f792a57a71fc052cf412fb",
+    "matrix_id": "N2COV-008",
+    "review_target": "SOCIAL_INSURANCE",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-008"
+  },
+  {
+    "document_id": "SYN54-0017",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0017.txt",
+    "sha256": "2ed35e562e5cd859298e3ce4ba2f29c3d47b32be05d0a339a2372906e943b9eb",
+    "parent": "SYN54-0013",
+    "focus": [
+      2745,
+      2929
+    ],
+    "focus_sha256": "44ad89e5d0ca7ae286092f928884af79f58d320a92ff5f16a4cf39b90a6ffdf6",
+    "matrix_id": "N2COV-008",
+    "review_target": "SOCIAL_INSURANCE",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-008"
+  },
+  {
+    "document_id": "SYN54-0018",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0018.txt",
+    "sha256": "7aa393b29b88ddd1cbff13de3366de8cd5ce631b3bb06126eeb66c15e69f4b0b",
+    "parent": "SYN54-0013",
+    "focus": [
+      2745,
+      2937
+    ],
+    "focus_sha256": "fcd8d9e4c7a3f8ae4c411ba27facc8f0182c1de61c0b41a246cf3a1d28404c2c",
+    "matrix_id": "N2COV-008",
+    "review_target": "SOCIAL_INSURANCE",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-008"
+  },
+  {
+    "document_id": "SYN54-0019",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0019.txt",
+    "sha256": "f72306a184502b06793d411c48ba75dfece655a243505909fcb8cbbc140848b1",
+    "parent": null,
+    "focus": [
+      2429,
+      2563
+    ],
+    "focus_sha256": "db60c8264760852f70616e941f427a4dd17756969e531ed7fe8676dcca059cc4",
+    "matrix_id": "N2COV-009",
+    "review_target": "OSH_OBLIGATION",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "STOP_HOLD_REPRODUCIBILITY",
+    "question_id": "Q-N2COV-009"
+  },
+  {
+    "document_id": "SYN54-0020",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0020.txt",
+    "sha256": "4e51f078ab7c6160f69c934b852a05817224c5c6753564a02e3ceedd59d71df3",
+    "parent": "SYN54-0019",
+    "focus": [
+      2429,
+      2575
+    ],
+    "focus_sha256": "324191379c3af0aac16e4a96f54908e058799ba481d2425e0a11123a5d7ccf47",
+    "matrix_id": "N2COV-009",
+    "review_target": "OSH_OBLIGATION",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "STOP_HOLD_REPRODUCIBILITY",
+    "question_id": "Q-N2COV-009"
+  },
+  {
+    "document_id": "SYN54-0021",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0021.txt",
+    "sha256": "3bede64864f2d1e5c97482edd6fe9362cf5b57bfc6077d3b4155c5ac7e76e47f",
+    "parent": "SYN54-0019",
+    "focus": [
+      2429,
+      2588
+    ],
+    "focus_sha256": "6fceedc7feaf4171c2e3d53244ccbec3af26d227d78924407034c11ca39a320f",
+    "matrix_id": "N2COV-009",
+    "review_target": "OSH_OBLIGATION",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "STOP_HOLD_REPRODUCIBILITY",
+    "question_id": "Q-N2COV-009"
+  },
+  {
+    "document_id": "SYN54-0022",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0022.txt",
+    "sha256": "5a258b5ac5edccb26f78f8d3599b9089cd705802eaa1caab35616cbca95f60d9",
+    "parent": "SYN54-0019",
+    "focus": [
+      2429,
+      2572
+    ],
+    "focus_sha256": "5fbddfebf56081c06185195557b0c6f56bbbfdff8129e0ccaa973aa23614b71e",
+    "matrix_id": "N2COV-009",
+    "review_target": "OSH_OBLIGATION",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "STOP_HOLD_REPRODUCIBILITY",
+    "question_id": "Q-N2COV-009"
+  },
+  {
+    "document_id": "SYN54-0023",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0023.txt",
+    "sha256": "145adb3b28be2c4b53091066388c90b913df8a0f0d0d8a6bd0aee28ca5a7300e",
+    "parent": "SYN54-0019",
+    "focus": [
+      2429,
+      2574
+    ],
+    "focus_sha256": "3fd3771129c25c6d914817f80d61a2a381572e56654ea68b280f1a8c8166fb3a",
+    "matrix_id": "N2COV-009",
+    "review_target": "OSH_OBLIGATION",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "STOP_HOLD_REPRODUCIBILITY",
+    "question_id": "Q-N2COV-009"
+  },
+  {
+    "document_id": "SYN54-0024",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0024.txt",
+    "sha256": "c43ac7ac5de70d33068b1a6481eae3d0804518bc879ba50201b4308d6aa9a41c",
+    "parent": "SYN54-0019",
+    "focus": [
+      2429,
+      2592
+    ],
+    "focus_sha256": "9ae4a0bfdc5786016f4cb041f207638aeedd048a37b3624eb6f25551482a9291",
+    "matrix_id": "N2COV-009",
+    "review_target": "OSH_OBLIGATION",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "STOP_HOLD_REPRODUCIBILITY",
+    "question_id": "Q-N2COV-009"
+  },
+  {
+    "document_id": "SYN54-0025",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0025.txt",
+    "sha256": "e75e7d7fc052026668fa9b02b71f536248bdd17f934fa32fb098a2b20cfcd656",
+    "parent": null,
+    "focus": [
+      3716,
+      3857
+    ],
+    "focus_sha256": "aab039d43f2368ef98829a7581dfc394450ed184b0c0f4f94d81a6d6f5187b08",
+    "matrix_id": "N2COV-013",
+    "review_target": "POST_EMPLOYMENT_RESTRICTION",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-013"
+  },
+  {
+    "document_id": "SYN54-0026",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0026.txt",
+    "sha256": "47e92b94cf139ffb3bdbafcaf22762d12dd7c0cd709e6919bf5d5bcaa9a5f1cd",
+    "parent": "SYN54-0025",
+    "focus": [
+      3716,
+      3885
+    ],
+    "focus_sha256": "bb6bcec4b9f780b2b028d848e2900cd7473344c1aab55e58bdd8e95dac5c2168",
+    "matrix_id": "N2COV-013",
+    "review_target": "POST_EMPLOYMENT_RESTRICTION",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-013"
+  },
+  {
+    "document_id": "SYN54-0027",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0027.txt",
+    "sha256": "2d4513be2352711a5532488a8c2dbcc2331037d7b8a25dda6479322f80694593",
+    "parent": "SYN54-0025",
+    "focus": [
+      3716,
+      3884
+    ],
+    "focus_sha256": "03e2822b3676d7a3fcd954a204b2152ffbccd543df7027c6453988ad616e88e4",
+    "matrix_id": "N2COV-013",
+    "review_target": "POST_EMPLOYMENT_RESTRICTION",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-013"
+  },
+  {
+    "document_id": "SYN54-0028",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0028.txt",
+    "sha256": "6c4a173ea11d2934291ddcdc304083ecbb0ccdf2858ea961001d497d1032a23b",
+    "parent": "SYN54-0025",
+    "focus": [
+      3716,
+      3871
+    ],
+    "focus_sha256": "3da7fb6f0e1e6d73a48fce1e35a61e3be6add2d3fd3fd219f4436d9a28e2ad92",
+    "matrix_id": "N2COV-013",
+    "review_target": "POST_EMPLOYMENT_RESTRICTION",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-013"
+  },
+  {
+    "document_id": "SYN54-0029",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0029.txt",
+    "sha256": "df82d4e5e2c8ba0107f7148702f8023fa33a6d36663956747cf0385d58b1fa81",
+    "parent": "SYN54-0025",
+    "focus": [
+      3716,
+      3884
+    ],
+    "focus_sha256": "6403356b136e73021f3b11f4a932bcb4ee11888196ba17124d5042d472a0df14",
+    "matrix_id": "N2COV-013",
+    "review_target": "POST_EMPLOYMENT_RESTRICTION",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-013"
+  },
+  {
+    "document_id": "SYN54-0030",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0030.txt",
+    "sha256": "764c7ddf5330d21597ea9d65f621845af48e9ecfe2781e4cfa1eccf6c3d5b389",
+    "parent": "SYN54-0025",
+    "focus": [
+      3716,
+      3916
+    ],
+    "focus_sha256": "8a34518775419c1b4e508c007233e6252b37c5b2367e88d87ce0315374b5f75d",
+    "matrix_id": "N2COV-013",
+    "review_target": "POST_EMPLOYMENT_RESTRICTION",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-013"
+  },
+  {
+    "document_id": "SYN54-0031",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0031.txt",
+    "sha256": "7437b2a66a433194f6f77823afde75aa02350b08d6a2ec916f699e7b5e1cf780",
+    "parent": null,
+    "focus": [
+      889,
+      995
+    ],
+    "focus_sha256": "e70461ee299af227a4e58b3d6cffde13bfc8579dbefa161e56465430671928c1",
+    "matrix_id": "N2COV-014",
+    "review_target": "DEPOSIT_DOCUMENT_HELD",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-014"
+  },
+  {
+    "document_id": "SYN54-0032",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0032.txt",
+    "sha256": "6cdfc7732da85c96f927620c7dbc3693908194dfc64ccb21332a8e473cca707f",
+    "parent": "SYN54-0031",
+    "focus": [
+      889,
+      1035
+    ],
+    "focus_sha256": "ed20d87e4259eccf7bbd5261b78a0c1fbac93e3979cc2bb9b4dce15ac8523866",
+    "matrix_id": "N2COV-014",
+    "review_target": "DEPOSIT_DOCUMENT_HELD",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-014"
+  },
+  {
+    "document_id": "SYN54-0033",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0033.txt",
+    "sha256": "fb19050c66aa8101ea3125e94e69c72ef7fc8217555845755741d3b00caa9198",
+    "parent": "SYN54-0031",
+    "focus": [
+      889,
+      1042
+    ],
+    "focus_sha256": "2d0f8a0eb6b9c8da061459be7c7719bdba148c35815cc80c2647dd9395734b49",
+    "matrix_id": "N2COV-014",
+    "review_target": "DEPOSIT_DOCUMENT_HELD",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-014"
+  },
+  {
+    "document_id": "SYN54-0034",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0034.txt",
+    "sha256": "8bde60dea2dd3a0ff4c21de2c9b9a4ba7c052f8a7efed509112cae0f9090bf2b",
+    "parent": "SYN54-0031",
+    "focus": [
+      889,
+      1031
+    ],
+    "focus_sha256": "7bf3cd225f39a4bb021e4b1a605806d1cacd65382fbef642d6c5c7093f287f49",
+    "matrix_id": "N2COV-014",
+    "review_target": "DEPOSIT_DOCUMENT_HELD",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-014"
+  },
+  {
+    "document_id": "SYN54-0035",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0035.txt",
+    "sha256": "a33a465b0ee7983d75f877cab4abdb5a682a06b1bb422879832a23c6c16a4428",
+    "parent": "SYN54-0031",
+    "focus": [
+      889,
+      1029
+    ],
+    "focus_sha256": "7dc1efe9f074a0619084e37d5635813ba064d1bf40c744ac765924caf8f21305",
+    "matrix_id": "N2COV-014",
+    "review_target": "DEPOSIT_DOCUMENT_HELD",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-014"
+  },
+  {
+    "document_id": "SYN54-0036",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0036.txt",
+    "sha256": "26b9d2717ca55aeb9f89641efd20da5c6798162cfe904115dd0b6363760f9d27",
+    "parent": "SYN54-0031",
+    "focus": [
+      889,
+      1036
+    ],
+    "focus_sha256": "34776914454447dd5a79a3a95ced4360a5d8ca38a5f24e9f07e9d6e6425d69ae",
+    "matrix_id": "N2COV-014",
+    "review_target": "DEPOSIT_DOCUMENT_HELD",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-014"
+  },
+  {
+    "document_id": "SYN54-0037",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0037.txt",
+    "sha256": "fb7c11d20bafce6b34fb2e84207f0b5864669a55d36a242464315e49aedbf173",
+    "parent": null,
+    "focus": [
+      3113,
+      3240
+    ],
+    "focus_sha256": "fae99ff56807744d93ba6b8a644957413a6bc43299eb95ebe843abb433c773f4",
+    "matrix_id": "N2COV-015",
+    "review_target": "DISCRIMINATION_PROTECTED_GROUPS",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-015"
+  },
+  {
+    "document_id": "SYN54-0038",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0038.txt",
+    "sha256": "703eba8058847a03e06a46688ba1e4b63dc2821d3a3bedeabb361b67c8311fc2",
+    "parent": "SYN54-0037",
+    "focus": [
+      3113,
+      3247
+    ],
+    "focus_sha256": "ae5853244cf437d3127cd07cd3dd6cdc6782cbdf8bbea4d3928b24b5e664015e",
+    "matrix_id": "N2COV-015",
+    "review_target": "DISCRIMINATION_PROTECTED_GROUPS",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-015"
+  },
+  {
+    "document_id": "SYN54-0039",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0039.txt",
+    "sha256": "8fac90e4aaf0f247c7a67295d4275d1e4d2cffe5ee7b77d1fc94a7c5f52a71d6",
+    "parent": "SYN54-0037",
+    "focus": [
+      3113,
+      3283
+    ],
+    "focus_sha256": "aeb6314f7e2e4a5d77c17fe20504923d080a037d9163b1d54878fab5e113120b",
+    "matrix_id": "N2COV-015",
+    "review_target": "DISCRIMINATION_PROTECTED_GROUPS",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-015"
+  },
+  {
+    "document_id": "SYN54-0040",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0040.txt",
+    "sha256": "317dc82b3b3b7040cfed0f49ed6c74e08e603d4bea51d654774d47f848327cd4",
+    "parent": "SYN54-0037",
+    "focus": [
+      3113,
+      3242
+    ],
+    "focus_sha256": "816928421737ca8ed8b04a76b91cd4d8f176e33bb7ffa50933c897edab3bbc03",
+    "matrix_id": "N2COV-015",
+    "review_target": "DISCRIMINATION_PROTECTED_GROUPS",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-015"
+  },
+  {
+    "document_id": "SYN54-0041",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0041.txt",
+    "sha256": "868e2b9f5d7f3074343d55742912430185ca5996782b669e07d43c8e8fa3425d",
+    "parent": "SYN54-0037",
+    "focus": [
+      3113,
+      3249
+    ],
+    "focus_sha256": "27133615013b69858f202fcf8b3b659e2626b9c486f951a2b03b3ec37836a78f",
+    "matrix_id": "N2COV-015",
+    "review_target": "DISCRIMINATION_PROTECTED_GROUPS",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-015"
+  },
+  {
+    "document_id": "SYN54-0042",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0042.txt",
+    "sha256": "0b2eccf55bb4a02faefa48513ceaf06edc43fc191af76ec2eb220fd99f257f77",
+    "parent": "SYN54-0037",
+    "focus": [
+      3113,
+      3257
+    ],
+    "focus_sha256": "44b24403ffab6c6bfe47b8dd0e1734409fca8274b34d30ca7fa69a9a3a7cc426",
+    "matrix_id": "N2COV-015",
+    "review_target": "DISCRIMINATION_PROTECTED_GROUPS",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-015"
+  },
+  {
+    "document_id": "SYN54-0043",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0043.txt",
+    "sha256": "41e300d7bed0f3cd20074f428aaaa3980d9cc187e1586594244fb169582ce19b",
+    "parent": null,
+    "focus": [
+      3976,
+      4126
+    ],
+    "focus_sha256": "e314e7061d54024ec9ed358b2bb119aec21e17612fb39d337b268cfa3734b90e",
+    "matrix_id": "N2COV-019",
+    "review_target": "WAIVER_RIGHTS_DISPUTE",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-019"
+  },
+  {
+    "document_id": "SYN54-0044",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0044.txt",
+    "sha256": "df58b4ac739460b80c8acd49c38bbc1cfed59a3653f821f74c32762a60f56ca9",
+    "parent": "SYN54-0043",
+    "focus": [
+      3976,
+      4118
+    ],
+    "focus_sha256": "6155e234944e0d860128fad29584a45291e6b4fc5f71a264c8d998d585961885",
+    "matrix_id": "N2COV-019",
+    "review_target": "WAIVER_RIGHTS_DISPUTE",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-019"
+  },
+  {
+    "document_id": "SYN54-0045",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0045.txt",
+    "sha256": "2f0bab5ac066fd7b7aba12b27352e97c5f25a72d88564a579ee5df7378ffcc43",
+    "parent": "SYN54-0043",
+    "focus": [
+      3976,
+      4147
+    ],
+    "focus_sha256": "a7634696f0d2701675f386a6aa175ce03ad7197696aaea574403c6f6b6664f38",
+    "matrix_id": "N2COV-019",
+    "review_target": "WAIVER_RIGHTS_DISPUTE",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-019"
+  },
+  {
+    "document_id": "SYN54-0046",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0046.txt",
+    "sha256": "d48591ecb9163733e8a48dc50d210097f44e03386208b0494ef4d1ad210e76a3",
+    "parent": "SYN54-0043",
+    "focus": [
+      3976,
+      4099
+    ],
+    "focus_sha256": "feb81fc5a7595292879c3d587516d2840b90370c2946146f0447cd140f123883",
+    "matrix_id": "N2COV-019",
+    "review_target": "WAIVER_RIGHTS_DISPUTE",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-019"
+  },
+  {
+    "document_id": "SYN54-0047",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0047.txt",
+    "sha256": "a30671cfc749d86d9552373157fd25d40cd0bc38487c4c8a3f0b2fb1fb2ea0c4",
+    "parent": "SYN54-0043",
+    "focus": [
+      3976,
+      4137
+    ],
+    "focus_sha256": "3431407cc4c0daec29ec7b22070f5e842a31468dac3ca6c40a8c294b4df396d9",
+    "matrix_id": "N2COV-019",
+    "review_target": "WAIVER_RIGHTS_DISPUTE",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-019"
+  },
+  {
+    "document_id": "SYN54-0048",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0048.txt",
+    "sha256": "f69c0d8a0a4ce203a51d9bab6e588fb82404cfc3f84088c46e5b78e92713028f",
+    "parent": "SYN54-0043",
+    "focus": [
+      3976,
+      4130
+    ],
+    "focus_sha256": "6b8af4a70a9b254255b2b9ad2b840d9da3e3941d79eae9ebf7da86448c7b331a",
+    "matrix_id": "N2COV-019",
+    "review_target": "WAIVER_RIGHTS_DISPUTE",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-019"
+  },
+  {
+    "document_id": "SYN54-0049",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0049.txt",
+    "sha256": "ccc9bb71be56ffb7b5887e2816fb67ed3d85262f8266c5fc2e2f8f332b52bbfc",
+    "parent": null,
+    "focus": [
+      1177,
+      1344
+    ],
+    "focus_sha256": "0551738f4c46e1ec8f7ae0c7dc46854173d7e0e9117139e4b3d9c21b55dbd065",
+    "matrix_id": "N2COV-020",
+    "review_target": "PERSONAL_DATA_PRIVACY",
+    "variant": "BASE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-020"
+  },
+  {
+    "document_id": "SYN54-0050",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0050.txt",
+    "sha256": "37889d7e3cb75fb3dacd27c838303bebb59ad7980609b90bc26211ab9f44c87d",
+    "parent": "SYN54-0049",
+    "focus": [
+      1177,
+      1332
+    ],
+    "focus_sha256": "d72a0daf729390af6b5a63ecbc608b03931359a6e960a3429f328006eb229162",
+    "matrix_id": "N2COV-020",
+    "review_target": "PERSONAL_DATA_PRIVACY",
+    "variant": "POTENTIAL_RISK",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-020"
+  },
+  {
+    "document_id": "SYN54-0051",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0051.txt",
+    "sha256": "41b08353ade5a65ab897226632527f50d9d3e04050c5f4cb8d6a6440caf47bdb",
+    "parent": "SYN54-0049",
+    "focus": [
+      1177,
+      1356
+    ],
+    "focus_sha256": "408e06870c12ea41f2e58537283a9a1f83629c7691d64792a2027448184644a9",
+    "matrix_id": "N2COV-020",
+    "review_target": "PERSONAL_DATA_PRIVACY",
+    "variant": "EXCEPTION",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-020"
+  },
+  {
+    "document_id": "SYN54-0052",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0052.txt",
+    "sha256": "21b9804e4f5140d8953a7e0f72885ca20b06b5ccc3bd0453e0130e4ac9b97df4",
+    "parent": "SYN54-0049",
+    "focus": [
+      1177,
+      1334
+    ],
+    "focus_sha256": "4e1517dfa15a5be61ee2d4c61ea0b158094b7056af77c1ac6a1df4c74ce35077",
+    "matrix_id": "N2COV-020",
+    "review_target": "PERSONAL_DATA_PRIVACY",
+    "variant": "MISSING_FACT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-020"
+  },
+  {
+    "document_id": "SYN54-0053",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0053.txt",
+    "sha256": "608b37435e8133266c60dbfd9143327cc4b92bdb27d417635f5425c61053b642",
+    "parent": "SYN54-0049",
+    "focus": [
+      1177,
+      1336
+    ],
+    "focus_sha256": "6ed11ef5bc9d431932dc4bd4671438deca50d669ba1c7163093f52ab77836055",
+    "matrix_id": "N2COV-020",
+    "review_target": "PERSONAL_DATA_PRIVACY",
+    "variant": "EDGE",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-020"
+  },
+  {
+    "document_id": "SYN54-0054",
+    "source": "n2_syn_expansion_20261213/generated/documents/SYN54-0054.txt",
+    "sha256": "c3572006c681fd69303862442a69f07f3b50af1578c1a3ee22121d708f95775b",
+    "parent": "SYN54-0049",
+    "focus": [
+      1177,
+      1367
+    ],
+    "focus_sha256": "52ae5c184dc5246fb5583a9cc642c96130fe1d32f0707bbfcd6c71fca6342edc",
+    "matrix_id": "N2COV-020",
+    "review_target": "PERSONAL_DATA_PRIVACY",
+    "variant": "CONFLICT",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "Q-N2COV-020"
+  },
+  {
+    "document_id": "SYN18-0001",
+    "source": "n2_review21_20261213/pairs/SYN18-0001.txt",
+    "sha256": "9c83bfbdb7be8f9700f7e50e405414599340b4ec0e92e1d2e76c849af46c0f62",
+    "parent": "SYN12-0001",
+    "focus": [
+      957,
+      1080
+    ],
+    "focus_sha256": "4b5a755fed2905d5c3733dd3c36c49096471e77846b6797575e7e1abb862104c",
+    "matrix_id": "N2COV-001",
+    "review_target": "CONTRACT_TERM_TYPE",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A01"
+  },
+  {
+    "document_id": "SYN18-0002",
+    "source": "n2_review21_20261213/pairs/SYN18-0002.txt",
+    "sha256": "8f133aa2e638b2715893a1163d2ad20b128523b8a356646c9aea87f48250b954",
+    "parent": "SYN12-0001",
+    "focus": [
+      957,
+      1097
+    ],
+    "focus_sha256": "eb8c72c34bb6be69339d370be46accc2ae2b1f7775cdfe72ff50b3b4e204fd40",
+    "matrix_id": "N2COV-001",
+    "review_target": "CONTRACT_TERM_TYPE",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A01"
+  },
+  {
+    "document_id": "SYN18-0003",
+    "source": "n2_review21_20261213/pairs/SYN18-0003.txt",
+    "sha256": "7b162d3a3c348d18d610edb31cb5b613a3626172ab9964a29bb74718409f6ba0",
+    "parent": "SYN12-0001",
+    "focus": [
+      2397,
+      2546
+    ],
+    "focus_sha256": "bf623eb5955e8e795b69032dc1b0bba1a2d5dbae297150f97347fbfd44e49ddb",
+    "matrix_id": "N2COV-003",
+    "review_target": "WAGE_AMOUNT_COMPONENTS",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-D01"
+  },
+  {
+    "document_id": "SYN18-0004",
+    "source": "n2_review21_20261213/pairs/SYN18-0004.txt",
+    "sha256": "1213fc1d23bfa0f1332219a08be72d46b94cdf312a3afee799b24c48ec5dbb07",
+    "parent": "SYN12-0001",
+    "focus": [
+      2397,
+      2522
+    ],
+    "focus_sha256": "27433542869e459666c6c8d9b7104d60037778dadcccd26436c97431e95debc3",
+    "matrix_id": "N2COV-003",
+    "review_target": "WAGE_AMOUNT_COMPONENTS",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-D01"
+  },
+  {
+    "document_id": "SYN18-0005",
+    "source": "n2_review21_20261213/pairs/SYN18-0005.txt",
+    "sha256": "7f0f831597a0773766b0a9b61f5d061e3ef7ff6dedf3541c01e9a0787abc0152",
+    "parent": "SYN12-0001",
+    "focus": [
+      2397,
+      2519
+    ],
+    "focus_sha256": "cfb7577849323f4151090802a16fa7adaa5378f20e1da1185b8ba63ad1a5567d",
+    "matrix_id": "N2COV-004",
+    "review_target": "BONUS_BENEFITS",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-D03"
+  },
+  {
+    "document_id": "SYN18-0006",
+    "source": "n2_review21_20261213/pairs/SYN18-0006.txt",
+    "sha256": "579473c68bea794e86f1f098ef36188ffbfb74db36d16199fb155f3ad1e561d4",
+    "parent": "SYN12-0001",
+    "focus": [
+      2397,
+      2510
+    ],
+    "focus_sha256": "2e054b9442158234a4eef26678d1837dcbe9614206828f4e71a54ccfe635305d",
+    "matrix_id": "N2COV-004",
+    "review_target": "BONUS_BENEFITS",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-D03"
+  },
+  {
+    "document_id": "SYN18-0007",
+    "source": "n2_review21_20261213/pairs/SYN18-0007.txt",
+    "sha256": "ed697c0aa5afd3cc1b2ca9397fdb67e7b17b8394837cdc242c914693a6628119",
+    "parent": "SYN12-0001",
+    "focus": [
+      3195,
+      3334
+    ],
+    "focus_sha256": "4be782275923844c306d45a25d25642026398588fe54680a6a561abe52981466",
+    "matrix_id": "N2COV-006",
+    "review_target": "WORKING_HOURS_OVERTIME",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C01"
+  },
+  {
+    "document_id": "SYN18-0008",
+    "source": "n2_review21_20261213/pairs/SYN18-0008.txt",
+    "sha256": "db191194ef0dd4e791fbce1ccdfa1b8e9a4784c682a3046ff5d1b4009d973830",
+    "parent": "SYN12-0001",
+    "focus": [
+      3195,
+      3341
+    ],
+    "focus_sha256": "475f756a5d4f9c95d5af05dda639f20dcf555ea98088957a515e03f9ef724c4c",
+    "matrix_id": "N2COV-006",
+    "review_target": "WORKING_HOURS_OVERTIME",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C01"
+  },
+  {
+    "document_id": "SYN18-0009",
+    "source": "n2_review21_20261213/pairs/SYN18-0009.txt",
+    "sha256": "94eb85b8ee11a14facfb7aff2f26ec7e518e13853f480d4e2cb2e4a0903939bc",
+    "parent": "SYN12-0001",
+    "focus": [
+      7191,
+      7289
+    ],
+    "focus_sha256": "f4fefdb0eb086fde710a67332faa8799a47958762cbd11bf77be5f6bfb36f33e",
+    "matrix_id": "N2COV-011",
+    "review_target": "PENALTY_DEDUCTION_DAMAGES",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2SUP-F01"
+  },
+  {
+    "document_id": "SYN18-0010",
+    "source": "n2_review21_20261213/pairs/SYN18-0010.txt",
+    "sha256": "caa5d551fe2f79bd18fa9826e3452c17c9655ea3457801ce855dd46e0baa1ad4",
+    "parent": "SYN12-0001",
+    "focus": [
+      7191,
+      7327
+    ],
+    "focus_sha256": "86411e14dd3d18bfbc7acfc5118a95059335f3bf83c2fc65caa091c7383c18d6",
+    "matrix_id": "N2COV-011",
+    "review_target": "PENALTY_DEDUCTION_DAMAGES",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2SUP-F01"
+  },
+  {
+    "document_id": "SYN18-0011",
+    "source": "n2_review21_20261213/pairs/SYN18-0011.txt",
+    "sha256": "6e818fa3feeb7f6cd8d783ad2f15dfbd141b4cb43264f0d642044098fb31bdbe",
+    "parent": "SYN12-0001",
+    "focus": [
+      7191,
+      7295
+    ],
+    "focus_sha256": "594375d18a218f07fce74c1104df6d819b7cdbe1fcbb0f13e342ed0303264915",
+    "matrix_id": "N2COV-012",
+    "review_target": "DISCIPLINE_OBLIGATION",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E04"
+  },
+  {
+    "document_id": "SYN18-0012",
+    "source": "n2_review21_20261213/pairs/SYN18-0012.txt",
+    "sha256": "00576fe91fac8d21965d469d17d00060dad1dd28a1bdf2beb5c18b43719314ea",
+    "parent": "SYN12-0001",
+    "focus": [
+      7191,
+      7313
+    ],
+    "focus_sha256": "01e6937cf34dda731085568856a07f69fbd3fb4fa688bec96d047a4645eefc92",
+    "matrix_id": "N2COV-012",
+    "review_target": "DISCIPLINE_OBLIGATION",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E04"
+  },
+  {
+    "document_id": "SYN18-0013",
+    "source": "n2_review21_20261213/pairs/SYN18-0013.txt",
+    "sha256": "9a26226c04a56386e70872ef6301fb721c093dad39d9c0755653c02bb1935f1a",
+    "parent": "SYN12-0001",
+    "focus": [
+      7956,
+      8056
+    ],
+    "focus_sha256": "9bd5fab0d7f5151ccc8f62714c840ad4033d38e2d5d52cd40eb63a02001dddee",
+    "matrix_id": "N2COV-017",
+    "review_target": "TERMINATION_GROUNDS_NOTICE",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-B01"
+  },
+  {
+    "document_id": "SYN18-0014",
+    "source": "n2_review21_20261213/pairs/SYN18-0014.txt",
+    "sha256": "d71f1d38cfde00133262732f2f7fad82e3efe5fbe7061e8b022e195bb5a7d50e",
+    "parent": "SYN12-0001",
+    "focus": [
+      7956,
+      8072
+    ],
+    "focus_sha256": "e1cb46e124f68acc069f4d361a74b1620f61927aef43a9f4b21266073af7219a",
+    "matrix_id": "N2COV-017",
+    "review_target": "TERMINATION_GROUNDS_NOTICE",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-B01"
+  },
+  {
+    "document_id": "SYN18-0015",
+    "source": "n2_review21_20261213/pairs/SYN18-0015.txt",
+    "sha256": "6f8b9bc29a7e4fea139df2a4af57b59a6ee249b4a01c1726a4f4832f6ffe7e36",
+    "parent": "SYN12-0001",
+    "focus": [
+      8768,
+      8896
+    ],
+    "focus_sha256": "858d96518fa4861a3c8c1c37343a38b9f08069278914ae06be5a9f7b7d0661e2",
+    "matrix_id": "N2COV-018",
+    "review_target": "TERMINATION_SETTLEMENT",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-B04"
+  },
+  {
+    "document_id": "SYN18-0016",
+    "source": "n2_review21_20261213/pairs/SYN18-0016.txt",
+    "sha256": "c95d9802dac227d7dafc9e1b79eae27df89eb9f0c04d3a2b6211641c57675728",
+    "parent": "SYN12-0001",
+    "focus": [
+      8768,
+      8905
+    ],
+    "focus_sha256": "8ae6cbb71e2f2a1d7f9dfc3c420e053aea3dca287236ce21ff8ac72f95e4257d",
+    "matrix_id": "N2COV-018",
+    "review_target": "TERMINATION_SETTLEMENT",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-B04"
+  },
+  {
+    "document_id": "SYN18-0017",
+    "source": "n2_review21_20261213/pairs/SYN18-0017.txt",
+    "sha256": "49be9b0dd63b6b494b6ae886ebf663100e297414dd4712d1348c39d8bb934474",
+    "parent": "SYN12-0001",
+    "focus": [
+      9551,
+      9661
+    ],
+    "focus_sha256": "acb9ecccbbab12e21916caa64647a978269407100671e3bdb9bbc65420a510d0",
+    "matrix_id": "N2COV-021",
+    "review_target": "CONTRACT_FORM_RULES",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2SUP-F02"
+  },
+  {
+    "document_id": "SYN18-0018",
+    "source": "n2_review21_20261213/pairs/SYN18-0018.txt",
+    "sha256": "463bf862799c47c29f24dea2f47e9eca972e17422d91276bcb3a21f77df7c205",
+    "parent": "SYN12-0001",
+    "focus": [
+      9551,
+      9662
+    ],
+    "focus_sha256": "8525c7d88405f7dd6d8fd70a8b0e078156f69ead9f242b80f2598909167c5cc9",
+    "matrix_id": "N2COV-021",
+    "review_target": "CONTRACT_FORM_RULES",
+    "variant": "contrast",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2SUP-F02"
+  },
+  {
+    "document_id": "CTX12-0001",
+    "source": "n2_review21_20261213/pairs/CTX12-0001.txt",
+    "sha256": "1f60f1d049865220bcef1dc48032d69ec3d30f8569ce9a8c5cf1a3272e37dcb3",
+    "parent": "SYN12-0001",
+    "focus": [
+      2397,
+      2556
+    ],
+    "focus_sha256": "68e7fe62f47c3f745c81c241f40bbe25f1bf0e54578b95d0ae23de1c249d7016",
+    "matrix_id": "N2COV-003",
+    "review_target": "WAGE_AMOUNT_COMPONENTS",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-D02"
+  },
+  {
+    "document_id": "CTX12-0002",
+    "source": "n2_review21_20261213/pairs/CTX12-0002.txt",
+    "sha256": "50c1b017daa7293f135f205fbfe519a63313e7affe1f5d1ed1060b93131c71d8",
+    "parent": "SYN12-0001",
+    "focus": [
+      246,
+      399
+    ],
+    "focus_sha256": "35af8142795ce04055b48b5107d9ad10f7c5c65187dbacbe2b746c9108205c53",
+    "matrix_id": "N2COV-021",
+    "review_target": "CONTRACT_FORM_RULES",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A02"
+  },
+  {
+    "document_id": "CTX12-0003",
+    "source": "n2_review21_20261213/pairs/CTX12-0003.txt",
+    "sha256": "ddbf9a7c45551e0a6b6df6e64c3471edf05efdf42f47cd4ba9d4d8caa43dc20a",
+    "parent": "SYN12-0001",
+    "focus": [
+      957,
+      1083
+    ],
+    "focus_sha256": "fc42d0fe3bfde241b913e35e0a0c267647604ffbdff02243d0f845b52d336ba9",
+    "matrix_id": "N2COV-001",
+    "review_target": "CONTRACT_TERM_TYPE",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A03"
+  },
+  {
+    "document_id": "CTX12-0004",
+    "source": "n2_review21_20261213/pairs/CTX12-0004.txt",
+    "sha256": "c8a0f3489d50436068a7d88eadf20863a9fa7e3dcba5cb23021de8fa0b616d57",
+    "parent": "SYN12-0001",
+    "focus": [
+      7956,
+      8114
+    ],
+    "focus_sha256": "d8f68856c427896f2b29f243acffd45ffc2d28c98b920c85cd19fdb884ef524c",
+    "matrix_id": "N2COV-010",
+    "review_target": "UNILATERAL_CHANGE",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-A05"
+  },
+  {
+    "document_id": "CTX12-0005",
+    "source": "n2_review21_20261213/pairs/CTX12-0005.txt",
+    "sha256": "ef6e4f849ce72d170152f606ddbcf7458bda5d8c6205bb7001113f302a31be73",
+    "parent": "SYN12-0001",
+    "focus": [
+      7956,
+      8110
+    ],
+    "focus_sha256": "c3e6d6901a79c811bd95b0a4e14f308adf35c8babf1dffb0f804f5ceb0e8fa0c",
+    "matrix_id": "N2COV-017",
+    "review_target": "TERMINATION_GROUNDS_NOTICE",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-B02"
+  },
+  {
+    "document_id": "CTX12-0006",
+    "source": "n2_review21_20261213/pairs/CTX12-0006.txt",
+    "sha256": "b85b7646bc89285179f0993135b22386172f741534fe87d91730f6771609814c",
+    "parent": "SYN12-0001",
+    "focus": [
+      7956,
+      8101
+    ],
+    "focus_sha256": "89bfb4cdc95ab619da96b55d0f1a12a044cf57cc10a67b9d5aaa5cdc4fc4e6a1",
+    "matrix_id": "N2COV-017",
+    "review_target": "TERMINATION_GROUNDS_NOTICE",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-B03"
+  },
+  {
+    "document_id": "CTX12-0007",
+    "source": "n2_review21_20261213/pairs/CTX12-0007.txt",
+    "sha256": "39c43b55f16b6dbd2fd8541b74b7e88b8da28a092cd5f8fb6356d23895467a3d",
+    "parent": "SYN12-0001",
+    "focus": [
+      6450,
+      6574
+    ],
+    "focus_sha256": "144ddc38348b4f33f6420b25550b0b4c25119c67e4602f07731babd5ac5d54bc",
+    "matrix_id": "N2COV-016",
+    "review_target": "TRAINING_COMMITMENT",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E01"
+  },
+  {
+    "document_id": "CTX12-0008",
+    "source": "n2_review21_20261213/pairs/CTX12-0008.txt",
+    "sha256": "8022a7e272beefcf69845a9b502f4fb0a0c8adce81ca2469ab8fe6cfa64eb433",
+    "parent": "SYN12-0001",
+    "focus": [
+      7191,
+      7322
+    ],
+    "focus_sha256": "bc1b996091be24bbdd1a691b8738dfe460897c9ce360e1c7b82641b9c90bdaed",
+    "matrix_id": "N2COV-012",
+    "review_target": "DISCIPLINE_OBLIGATION",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E03"
+  },
+  {
+    "document_id": "CTX12-0009",
+    "source": "n2_review21_20261213/pairs/CTX12-0009.txt",
+    "sha256": "372b4578e8b77a555d836bd4c1c92368a15bf5342f84d48bd787597f4bbcedb9",
+    "parent": "SYN12-0001",
+    "focus": [
+      7191,
+      7307
+    ],
+    "focus_sha256": "0fa550b7fa5f4663229fb88e870bc9c7358a849791fd929ee73ef67fcf86c71c",
+    "matrix_id": "N2COV-012",
+    "review_target": "DISCIPLINE_OBLIGATION",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-E05"
+  },
+  {
+    "document_id": "CTX12-0010",
+    "source": "n2_review21_20261213/pairs/CTX12-0010.txt",
+    "sha256": "ccd714fbf17c6c7046f4a5af7663d38b61efc250eb0a4df9a80f924a8886503b",
+    "parent": "SYN12-0001",
+    "focus": [
+      3195,
+      3311
+    ],
+    "focus_sha256": "f66cd1aed49966c97ee3658d550250eff983110fb03c7166e0e242ba3b09f264",
+    "matrix_id": "N2COV-006",
+    "review_target": "WORKING_HOURS_OVERTIME",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C02"
+  },
+  {
+    "document_id": "CTX12-0011",
+    "source": "n2_review21_20261213/pairs/CTX12-0011.txt",
+    "sha256": "c1668302d7baee1c42a279bff8197d7fba3bace8b9ab467532651a224024473b",
+    "parent": "SYN12-0001",
+    "focus": [
+      3195,
+      3342
+    ],
+    "focus_sha256": "f022ab1643c299f5ab88cb1810e4a3da6636cd7d87fccfc80821cf4f243600d1",
+    "matrix_id": "N2COV-007",
+    "review_target": "REST_AND_LEAVE",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C04"
+  },
+  {
+    "document_id": "CTX12-0012",
+    "source": "n2_review21_20261213/pairs/CTX12-0012.txt",
+    "sha256": "a11cf9b744b77ef386edfdefb39f9a3b09b9c5397d30468dae0380e507e643df",
+    "parent": "SYN12-0001",
+    "focus": [
+      3195,
+      3320
+    ],
+    "focus_sha256": "30ec154b5e3c948fa99276153db96111ad1b1fccf08d486a9a7ce7a1444cc8d7",
+    "matrix_id": "N2COV-007",
+    "review_target": "REST_AND_LEAVE",
+    "variant": "probe",
+    "family_id": "N2_SYN12_CONSERVATIVE_AUTHORING_ROOT",
+    "split": "UNASSIGNED_REVIEW_ONLY",
+    "gold_label": null,
+    "runtime_admission": false,
+    "review": "PROVISIONAL/AI-assisted",
+    "question_id": "N2P0-C05"
+  }
+]

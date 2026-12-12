@@ -1,0 +1,15 @@
+gate_id,current_state,required_owner_role,evidence_or_request_ref,reason,technical_check_can_close
+TECHNICAL_PACKET,TECHNICALLY_CHECKED_ONLY_NOT_LEGAL_ACCEPTANCE,N2,TECHNICAL_CHECK_RECEIPT.json,Checksum/tests do not grant legal acceptance,False
+N1_NEW_DATA_REVIEW,PENDING,N1,RQ-N1,No newhuman review of unpublished Data packet,False
+N3_RULE_CITATION,PENDING,N3,RQ-N3,BR011/015 HOLD,False
+SOURCE_LEGAL_COMPLETENESS,BLOCKED_KNOWN_GAPS,LEGAL_REVIEWER,RQ-X25,"M-onlysources,ND145,29cl3/4,otherbranches still pending",False
+SOURCE_RIGHTS_GOLD,BLOCKED_NO_NEW_REAL_OR_ACCEPTED_GOLD,N2_DATA_OWNER,RQ-SOURCE,88vignettes/1family/0acceptedGold; human slots unassigned,False
+COMMON_INTEGRATION_PIN,OPEN,N1_N2_N4,INTEGRATION_PIN_MATRIX.csv,99f7e29 versus34dea22 andlocalresearchbranch not reconciled,False
+C6,OPEN,N1_N2_N3,RQ-C6,Independent ofC5; same revision evidence required,False
+C5,INCOMPLETE_FIRST_ATTEMPT,SAVED_EVIDENCE_OWNER,RQ-C5,No model rerun underthisauthorization,False
+X25,PENDING_INDEPENDENT_SIGNOFF,INDEPENDENT_LEGAL_REVIEWER,RQ-X25,AIreview nothuman/legal signoff,False
+WP2_RUNTIME,HOLD_RUNTIME_16_PAIRS,TEAM,STATUS.json:holds,No promotion,False
+ATVSLD,HOLD_REPRODUCIBILITY_2_ROLES_STOP,TEAM,STATUS.json:holds,Do notretry,False
+ND293,EXCLUDED_FROM_RUNTIME,TEAM,STATUS.json:holds,Registry presence notpermission,False
+MODEL_BUDGET,ZERO_REQUESTS,USER,RUN_AUTHORIZATION.json,Stop before firstrequest,False
+PUBLISH_MERGE,NOT_AUTHORIZED,USER,REVIEW_PACKET.md,No push/comment/email/merge/runtime change,False

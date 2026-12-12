@@ -1,0 +1,40 @@
+{
+  "receipt_id": "N2-LOCAL-PREPARATION-AUTH-20261211",
+  "observed_client_date": "2026-12-11",
+  "evidence_type": "USER_REQUEST_FOR_LOCAL_PREPARATION_NOT_THIRD_PARTY_LICENSE_OR_HUMAN_SIGNOFF",
+  "user_request_verbatim": "Oke làm tiếp bước 5–6 trên nhánh Data riêng, chỉ dùng nguồn có quyền rõ ràng, không mở T1/T2 hay sửa Gold gốc/RC02, không chạy lại việc đã xong, giữ các HOLD, chưa bật runtime, chưa push hay merge.",
+  "scope_id": "N2_STEP56_LOCAL_METADATA_AND_PROTOCOL",
+  "source_creation_basis": "Project-authored synthetic review vignettes from previously user-authorized task4, no third-party contract copied; original generation and technical review are recorded in commits c229842 and1d6c710.",
+  "allowed_use": [
+    "LOCAL_PROTOCOL_REVIEW",
+    "LOCAL_CANDIDATE_INDEX_METADATA"
+  ],
+  "not_granted": [
+    "THIRD_PARTY_CONTRACT_RIGHTS",
+    "OWNERSHIP_OR_LICENSE_ASSERTION",
+    "REAL_CONTRACT_INGESTION",
+    "MODEL_OR_SCORER_RUN",
+    "GOLD_PROMOTION",
+    "PUBLICATION",
+    "PUSH",
+    "MERGE",
+    "HUMAN_LEGAL_SIGNOFF"
+  ],
+  "source_binding": {
+    "document_id": "N2SRC-P0-VIGNETTES-20261210",
+    "source_path": "rules/SYNTHETIC_REVIEW_CASES.jsonl",
+    "data_commit": "1d6c710ed6deda047fde4297103dee44318c83e1",
+    "sha256": "e2a7d1576496fb02638e07eb1536bed1d152c7039b90104c81404ed49c000e76",
+    "artifact_unit": "SYNTHETIC_VIGNETTE_COLLECTION_NOT_EMPLOYMENT_CONTRACT",
+    "record_count": 88
+  },
+  "source_screen": {
+    "review": "Author read all88synthetic scenarios this session; no real identity/actual signed contract claimed",
+    "human_independent_privacy_approval": false,
+    "real_contract_content_read": false
+  },
+  "external_source_rights_status": "NO_NEW_PERMISSION_RECEIPT_PRESENT_IN_READ_DOCUMENTATION; no private archive inspected; not a claim that no permission exists elsewhere",
+  "signer": null,
+  "signature": null,
+  "human_legal_acceptance": false
+}

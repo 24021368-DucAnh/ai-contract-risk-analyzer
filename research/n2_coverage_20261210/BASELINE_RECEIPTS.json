@@ -1,0 +1,237 @@
+{
+  "scope_id": "N2_COVERAGE_PREPARATION_20261210_TASKS_1_2",
+  "baseline_data_commit": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
+  "baseline_pipeline_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+  "pipeline_data_gitlink": "99f7e29141294ae3391754aa122518dfec81e0b9",
+  "Data_main_is_not_pipeline_gitlink": true,
+  "plan_sha256": "e6dd8e7d7a9adcef935a9a7eb6f4a3a447ade4b2f831fe9ea46bbf163b7fb87b",
+  "report_sha256": "923bf8917985a8b0aea38c5c99c0f7676b45f623d5e9f0c45a3d3e526de925d7",
+  "evidence": {
+    "P_RISK_TAXONOMY": {
+      "path": "docs/RISK_TAXONOMY_v0.1.md",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/docs/RISK_TAXONOMY_v0.1.md",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "7bb29b0e60ada72538047128679d9f729ef9b6b8a0bd744f69a36885ff7d5d5b",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "a243ee80e31edf5f3ec577cb4f0cca682c67537f7b970dbc3476d18951ab9769",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_BRD": {
+      "path": "docs/BRD_AI_Labor_Contract_Risk_Analyzer_v0.6.md",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/docs/BRD_AI_Labor_Contract_Risk_Analyzer_v0.6.md",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "9b91bf7c6a467278896ea432512a2ec4b68a25d89b3077b16cc6037085d880c9",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "7b6b3bde2297fcb324c913a62105ceac93ae0c972538c3763a96f0908fbcb9b6",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_SRS": {
+      "path": "docs/SRS_AI_Labor_Contract_Risk_Analyzer_v1.5.md",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/docs/SRS_AI_Labor_Contract_Risk_Analyzer_v1.5.md",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "60159577cab0da3e3571dfc159ba4d57107d48367457a43f950c2103e3e2e6a6",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "3fef6ea06dd28b78000992122bbaadf53ba4abdc4e299407568fbfd52e403159",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_DEV191": {
+      "path": "data/legal_corpus_n2_review_20261208/provisions.jsonl",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/data/legal_corpus_n2_review_20261208/provisions.jsonl",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "6c0e8b850b33fd4b12a7786008d0b235d65f6c1abb2cb86683e9a6ad71abd5f7",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "6c0e8b850b33fd4b12a7786008d0b235d65f6c1abb2cb86683e9a6ad71abd5f7",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_DEFAULT16": {
+      "path": "data/legal_corpus/provisions.jsonl",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/data/legal_corpus/provisions.jsonl",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "f8a3b6b5bd34d0352da1dad05e156b246cd78e470386c5634732073151dfb44b",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "f8a3b6b5bd34d0352da1dad05e156b246cd78e470386c5634732073151dfb44b",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_REFERENCE192": {
+      "path": "data/legal_corpus_v2_draft/provisions.jsonl",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/data/legal_corpus_v2_draft/provisions.jsonl",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "69bcdf7e0584c99ff58379101032715de544e294f085daa7ace1b2271fffc4ef",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "69bcdf7e0584c99ff58379101032715de544e294f085daa7ace1b2271fffc4ef",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_SOURCE_CONTEXT": {
+      "path": "review/n2_20261210/SOURCE_CONTEXT_REVIEW_20261209.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/review/n2_20261210/SOURCE_CONTEXT_REVIEW_20261209.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "8f52980958bd4d4a7334605eae4acada32b180e515beec9da8abe7afe91df3c5",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "8f52980958bd4d4a7334605eae4acada32b180e515beec9da8abe7afe91df3c5",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_BR011_CONTEXT": {
+      "path": "review/n2_20261210/SOURCE_CONTEXT_REVIEW_20261209.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/review/n2_20261210/SOURCE_CONTEXT_REVIEW_20261209.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "8f52980958bd4d4a7334605eae4acada32b180e515beec9da8abe7afe91df3c5",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "8f52980958bd4d4a7334605eae4acada32b180e515beec9da8abe7afe91df3c5",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_BR015_CONTEXT": {
+      "path": "review/n2_20261210/BR015_ENUMERATION_REVIEW_ONLY.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/review/n2_20261210/BR015_ENUMERATION_REVIEW_ONLY.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "2b25cdacd9acec4e33f6db8b60b81b9cb3830efda2cce05c81c421d3785da415",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "2b25cdacd9acec4e33f6db8b60b81b9cb3830efda2cce05c81c421d3785da415",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_ATVSLD_REPRO_HOLD": {
+      "path": "review/n2_20261208/PATCH_REVIEW.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/review/n2_20261208/PATCH_REVIEW.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "e7e9cfa5d21dec902761ba38fcf2538491912ed4440534fcf0f7ca5070b0715c",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "e7e9cfa5d21dec902761ba38fcf2538491912ed4440534fcf0f7ca5070b0715c",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_ND293_HOLD": {
+      "path": "data/legal_corpus_n2_review_20261208/BUILD_RECEIPT.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/data/legal_corpus_n2_review_20261208/BUILD_RECEIPT.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "b671c966545cb2a3b846188188c1dd23ccf4cf8012b24c7dc97de8ac86af90d0",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "b671c966545cb2a3b846188188c1dd23ccf4cf8012b24c7dc97de8ac86af90d0",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_HISTORY_M2_NOT_CURRENT_SUPPORT": {
+      "path": "docs/reports-N2/M2_GOLD_V03_IMPORT_AND_DEV_READOUT_2026-11-13.md",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/docs/reports-N2/M2_GOLD_V03_IMPORT_AND_DEV_READOUT_2026-11-13.md",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "534ad1de14f5460fe09ae57b7b152ebb0c4a5a798b5948148672489da744cd7d",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "317a613be04e6c268b9eb192c64aa3bb4a95b2a2cec8fee4d326254125fbb7d9",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_D1_SCORER_RECEIVED": {
+      "path": "review/n2_20261208/scorer_return/D1_M7_X26_NHAT_SAVED.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/review/n2_20261208/scorer_return/D1_M7_X26_NHAT_SAVED.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "76509064b39f2357dcfdb4bf5cfd0325e21351c6b4209c5e77629d8e12f7ffd0",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "76509064b39f2357dcfdb4bf5cfd0325e21351c6b4209c5e77629d8e12f7ffd0",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_C5_SUBSET": {
+      "path": "review/n2_20261210/C5_SUBSET_SUMMARY_20261209.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/review/n2_20261210/C5_SUBSET_SUMMARY_20261209.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "cfcbd0745a2701ade55af601d1767d53a31021b95620be3abd24de3f8b427ba3",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "cfcbd0745a2701ade55af601d1767d53a31021b95620be3abd24de3f8b427ba3",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_N1_FIX": {
+      "path": "review/n2_20261210/N1_REVIEW_FIX_RECEIPT.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/review/n2_20261210/N1_REVIEW_FIX_RECEIPT.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "c12bc08728936ed482433102267f9c238524714f8953d10f40f9bb57fa307c46",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "c12bc08728936ed482433102267f9c238524714f8953d10f40f9bb57fa307c46",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_GUIDES_SYNTHETIC": {
+      "path": "review/n2_20261210/guides_gate/N2_GUIDES_GATE_RECEIPT_20261210.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/review/n2_20261210/guides_gate/N2_GUIDES_GATE_RECEIPT_20261210.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "2951fc44daef1d7dd1c26422398334c5ec804075c452d1d300f0323b2f4bb9a1",
+      "scope": "PINNED_PUBLIC_EVIDENCE_NOT_NEW_ACCEPTANCE",
+      "checkout_sha256": "2951fc44daef1d7dd1c26422398334c5ec804075c452d1d300f0323b2f4bb9a1",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "D_GUIDELINE": {
+      "path": "docs/annotation_guideline_oi10_draft.md",
+      "git_commit": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
+      "url": "https://github.com/24021368-DucAnh/ai-contract-risk-analyzer/blob/34dea228500229f6f2b1c1d536cfd140e0da2a69/docs/annotation_guideline_oi10_draft.md",
+      "sha256": "6531a23eaabe42a858a09883cc32362c7afed95efdd0591cca8126bd454236fa",
+      "scope": "HISTORICAL_POLICY_STATEMENTS_NOT_NEW_COMMON_PIN_SIGNATURE",
+      "checkout_sha256": "6531a23eaabe42a858a09883cc32362c7afed95efdd0591cca8126bd454236fa",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "A_COVERAGE_INVENTORY": {
+      "sha256": "cd6b5566f7eb597a066ee697017ee804e302922e69f3b319ae3e1db88b493a2f",
+      "report_url": "https://chatgpt.com/space/page_0409f7bd5c1c8191a000428ecc24d046",
+      "scope": "RESEARCH_SNAPSHOT;public citation metadata reproduced in evidence/CITATION_METADATA.json;no private raw data"
+    },
+    "P_HISTORY_M2_V04_CATEGORY_ONLY": {
+      "path": "reports/evaluation/d1_m7_offline_pr26_2026-11-09/m2_m2b_dev_label_scoped_v04_2026-11-13.json",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/reports/evaluation/d1_m7_offline_pr26_2026-11-09/m2_m2b_dev_label_scoped_v04_2026-11-13.json",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "df6bf93f4a120ecaaad2f74a1e73199d58573c49f16a4880965ce8658a2c76b8",
+      "scope": "HISTORICAL_V04_CATEGORY_SUPPORT_ONLY_NOT_CURRENT_GOLD;D1_D2_SHARE_FAMILIES",
+      "checkout_sha256": "8e46f3ab641e8374d4d875f85ee0fbf99b5bbda10e912e6a5762ad759ad065d1",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    },
+    "P_HISTORY_ACCEPTANCE_V04": {
+      "path": "docs/reports-N2/PROJECT_ACCEPTANCE_READOUT_2026-11-13.md",
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/blob/5ab952750a86c769e1df390e9d4847399fdc3c40/docs/reports-N2/PROJECT_ACCEPTANCE_READOUT_2026-11-13.md",
+      "git_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "sha256": "cc7fbf02aed5a4efb38b52decad2f3dbfcf798ff91a64e460f84682d03991428",
+      "scope": "HISTORICAL_V04_CATEGORY_SUPPORT_ONLY_NOT_CURRENT_GOLD;D1_D2_SHARE_FAMILIES",
+      "checkout_sha256": "284e6653be046b405179bfbb47f2318e70a4ce239f7780e728642e5f47673204",
+      "byte_policy": "sha256=exact Git blob at linked commit; checkout_sha256=local bytes; only EOL differences allowed"
+    }
+  },
+  "holds": {
+    "HOLD_RUNTIME": 16,
+    "ATVSLD_HOLD_REPRODUCIBILITY": 2,
+    "BR011_BR015_runtime_citation": "HOLD",
+    "C5": "INCOMPLETE_FIRST_ATTEMPT",
+    "C6": "OPEN",
+    "X25": "PENDING_INDEPENDENT_SIGNOFF",
+    "ND293_runtime": "EXCLUDED"
+  },
+  "completed_work_reused_not_rerun": [
+    {
+      "item": "Sang-assigned D1/corpus tasks received via Nhat",
+      "evidence": "P_D1_SCORER_RECEIVED;PR34Data/PR46Pipeline history",
+      "state": "HISTORICAL_RECEIVED_NOT_RERUN"
+    },
+    {
+      "item": "Source/context and selected10delta review",
+      "evidence": "P_SOURCE_CONTEXT",
+      "state": "REUSED_SCOPE_NOT_FULL_LEGAL_AUDIT"
+    },
+    {
+      "item": "C5 subset:0 mixed_OTHER items among20raw first-attempt items on selected subset",
+      "evidence": "P_C5_SUBSET",
+      "state": "HISTORICAL_SUBSET_NOT_FULL_D1_C5"
+    },
+    {
+      "item": "N1 fixes7b3af3c",
+      "evidence": "P_N1_FIX",
+      "state": "REUSED_NO_PRODUCT_CHANGES"
+    },
+    {
+      "item": "6GUIDES tests on7b3af3c, published5ab9527",
+      "evidence": "P_GUIDES_SYNTHETIC",
+      "state": "SYNTHETIC_ONLY_NOT_RERUN"
+    }
+  ],
+  "not_opened": [
+    "contract raw/PII",
+    "restricted intake",
+    "T1",
+    "T2",
+    "Gold row contents"
+  ],
+  "new_calls": {
+    "model": 0,
+    "D1_scorer": 0,
+    "D3": 0,
+    "old_test_suites": 0,
+    "source_audit_reruns": 0
+  }
+}
