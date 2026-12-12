@@ -1,0 +1,1554 @@
+[
+  {
+    "matrix_id": "N2COV-001",
+    "label": "CONTRACT_TERM_TYPE",
+    "required_facts": "ngày giao kết/bắt đầu/kết thúc; loại hợp đồng; lịch sử gia hạn/ký lại; nhóm đối tượng",
+    "exceptions": "Xác minh ngoại lệ và điều kiện ký tiếp theo đúng đối tượng/thời điểm; không suy từ thời hạn đơn lẻ.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-A01",
+        "question": "Đối chiếu loại/thời hạn và ký tiếp hợp đồng",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-A03",
+        "question": "Phụ lục và sửa đổi hợp đồng có vượt phạm vi/thỏa thuận?",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art20",
+        "locator": "Điều 20 — whole article body, not individually addressable clauses",
+        "pages": [
+          9
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art22",
+        "locator": "Điều 22 — whole article body, not individually addressable clauses",
+        "pages": [
+          10,
+          11
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art33",
+        "locator": "Điều 33 — whole article body, not individually addressable clauses",
+        "pages": [
+          14
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [],
+    "prior_vignette_ids": [
+      "N2P0-A01-POS",
+      "N2P0-A01-HN",
+      "N2P0-A01-MF",
+      "N2P0-A01-EX",
+      "N2P0-A03-POS",
+      "N2P0-A03-HN",
+      "N2P0-A03-MF",
+      "N2P0-A03-EX"
+    ],
+    "documents": [
+      "SYN18-0001",
+      "SYN18-0002",
+      "CTX12-0003"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-002",
+    "label": "PROBATION",
+    "required_facts": "công việc/trình độ; thời gian thử việc; lương công việc/lương thử việc; lịch sử thử việc; loại thỏa thuận",
+    "exceptions": "Xác minh mức thời gian theo công việc, trường hợp không áp dụng và quyền chấm dứt; các khoản đã có không chứng minh đủ mọi ngoại lệ.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-002",
+        "matrix": "002",
+        "anchors": "L02.24 L02.25 L02.26 L02.27",
+        "question": "Thử việc có lặp lại cho cùng công việc hoặc sai nhóm thời hạn, mức lương không?",
+        "check": "Đổi tên chức danh rồi thử lại cùng nhiệm vụ với 80% lương công việc.",
+        "contrast": "Chuyển sang nhiệm vụ khác có mô tả và mức lương riêng.",
+        "unknown": "Thiếu mô tả thực tế hoặc mức lương đối chiếu thì chưa phân loại."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L02.24",
+      "L02.25",
+      "L02.26",
+      "L02.27"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0001",
+      "SYN54-0002",
+      "SYN54-0003",
+      "SYN54-0004",
+      "SYN54-0005",
+      "SYN54-0006"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-003",
+    "label": "WAGE_AMOUNT_COMPONENTS",
+    "required_facts": "thành phần lương; gross/net; kỳ tính; giờ và ngày làm thực tế; căn cứ đóng/thuế; vai trò; thỏa ước lao động tập thể và nội quy/quy chế áp dụng (nếu có; chưa có thì UNKNOWN)",
+    "exceptions": "Tách khoản trả và căn cứ đóng/thuế; ngày áp dụng riêng cần nguồn; không suy tất cả khoản phụ cấp cùng cách tính. Cần đối chiếu thỏa ước/quy chế áp dụng khi có; thiếu tài liệu/facts không được suy NO_RISK.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-D01",
+        "question": "Thành phần lương, thang bảng và lương tối thiểu là các tầng khác nhau",
+        "gaps": [
+          "ND293 HOLD_RUNTIME; không tính lương vùng",
+          "BHXH/thuế cần mapping riêng",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-D02",
+        "question": "Ngừng việc và qua trung gian phải phân biệt nguyên nhân/trách nhiệm",
+        "gaps": [
+          "ngưỡng tối thiểu liên quan ND293 chỉ tham chiếu/HOLD",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art100",
+        "locator": "Điều 100 — whole article body, not individually addressable clauses",
+        "pages": [
+          40,
+          41
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art90",
+        "locator": "Điều 90 — whole article body, not individually addressable clauses",
+        "pages": [
+          37
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art91",
+        "locator": "Điều 91 — whole article body, not individually addressable clauses",
+        "pages": [
+          37,
+          38
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art92",
+        "locator": "Điều 92 — whole article body, not individually addressable clauses",
+        "pages": [
+          38
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art93",
+        "locator": "Điều 93 — whole article body, not individually addressable clauses",
+        "pages": [
+          38
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art99",
+        "locator": "Điều 99 — whole article body, not individually addressable clauses",
+        "pages": [
+          40
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [],
+    "prior_vignette_ids": [
+      "N2P0-D01-POS",
+      "N2P0-D01-HN",
+      "N2P0-D01-MF",
+      "N2P0-D01-EX",
+      "N2P0-D02-POS",
+      "N2P0-D02-HN",
+      "N2P0-D02-MF",
+      "N2P0-D02-EX"
+    ],
+    "documents": [
+      "SYN18-0003",
+      "SYN18-0004",
+      "CTX12-0001"
+    ],
+    "special_holds": [
+      "HOLD_RUNTIME_ND293_EXCLUDED"
+    ],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-004",
+    "label": "BONUS_BENEFITS",
+    "required_facts": "cam kết hợp đồng; quy chế thưởng/công khai; điều kiện hưởng; khoản cố định hay tùy nghi; thỏa ước lao động tập thể và nội quy/quy chế áp dụng (nếu có; chưa có thì UNKNOWN)",
+    "exceptions": "Nhờ reviewer phân biệt quyền lợi đã cam kết với thưởng tùy điều kiện; không dùng một từ “thưởng” làm kết luận. Cần đối chiếu thỏa ước/quy chế áp dụng khi có; thiếu tài liệu/facts không được suy NO_RISK.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-D03",
+        "question": "Nâng lương, thưởng và phúc lợi xét nguồn cam kết/quy chế",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art103",
+        "locator": "Điều 103 — whole article body, not individually addressable clauses",
+        "pages": [
+          41
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art104",
+        "locator": "Điều 104 — whole article body, not individually addressable clauses",
+        "pages": [
+          41,
+          42
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [],
+    "prior_vignette_ids": [
+      "N2P0-D03-POS",
+      "N2P0-D03-HN",
+      "N2P0-D03-MF",
+      "N2P0-D03-EX"
+    ],
+    "documents": [
+      "SYN18-0005",
+      "SYN18-0006"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-005",
+    "label": "PAYMENT_TIMING_METHOD",
+    "required_facts": "kỳ trả lương; hình thức trả; thời điểm trả; điều kiện trì hoãn; phí/người nhận; thỏa ước lao động tập thể và nội quy/quy chế áp dụng (nếu có; chưa có thì UNKNOWN)",
+    "exceptions": "Xác minh trường hợp/chuyển tiếp/điều kiện trả chậm thay vì kết luận từ lịch trả đơn lẻ. Cần đối chiếu thỏa ước/quy chế áp dụng khi có; thiếu tài liệu/facts không được suy NO_RISK.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-005",
+        "matrix": "005",
+        "anchors": "L02.94 L02.95 L02.96 L02.97",
+        "question": "Người nhận, kỳ hạn, phí tài khoản và lý do trả chậm được xác định thế nào?",
+        "check": "Công ty giữ quyền dời kỳ lương vô thời hạn do thiếu dòng tiền.",
+        "contrast": "Trì hoãn có hồ sơ sự kiện, biện pháp khắc phục và lịch bù cụ thể.",
+        "unknown": "Thiếu ngày đến hạn, ngày thực trả hoặc chứng cứ sự kiện thì để mở."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L02.94",
+      "L02.95",
+      "L02.96",
+      "L02.97"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0007",
+      "SYN54-0008",
+      "SYN54-0009",
+      "SYN54-0010",
+      "SYN54-0011",
+      "SYN54-0012"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-006",
+    "label": "WORKING_HOURS_OVERTIME",
+    "required_facts": "giờ/ngày/tuần; giờ thực tế; làm đêm; sự đồng ý; ngành/nhóm đối tượng; thời điểm; thỏa ước lao động tập thể và nội quy/quy chế áp dụng (nếu có; chưa có thì UNKNOWN)",
+    "exceptions": "Xác minh giới hạn/ngoại lệ theo đối tượng và hoàn cảnh; phân biệt giờ bình thường với làm thêm. Cần đối chiếu thỏa ước/quy chế áp dụng khi có; thiếu tài liệu/facts không được suy NO_RISK.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-C01",
+        "question": "Giờ bình thường, ban đêm và làm thêm cần tính riêng",
+        "gaps": [
+          "hướng dẫn NĐ145 và sửa đổi chưa đối chiếu đầy đủ",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-C02",
+        "question": "Làm thêm trong trường hợp đặc biệt có giới hạn bảo vệ",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art105",
+        "locator": "Điều 105 — whole article body, not individually addressable clauses",
+        "pages": [
+          42
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art106",
+        "locator": "Điều 106 — whole article body, not individually addressable clauses",
+        "pages": [
+          42
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art107",
+        "locator": "Điều 107 — whole article body, not individually addressable clauses",
+        "pages": [
+          42,
+          43
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art108",
+        "locator": "Điều 108 — whole article body, not individually addressable clauses",
+        "pages": [
+          43
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [
+      "L02.98"
+    ],
+    "prior_vignette_ids": [
+      "N2P0-C01-POS",
+      "N2P0-C01-HN",
+      "N2P0-C01-MF",
+      "N2P0-C01-EX",
+      "N2P0-C02-POS",
+      "N2P0-C02-HN",
+      "N2P0-C02-MF",
+      "N2P0-C02-EX"
+    ],
+    "documents": [
+      "SYN18-0007",
+      "SYN18-0008",
+      "CTX12-0010"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-007",
+    "label": "REST_AND_LEAVE",
+    "required_facts": "lịch làm; nghỉ giữa ca/tuần/lễ/phép; thâm niên; nhóm công việc; thỏa thuận và thời điểm; thỏa ước lao động tập thể và nội quy/quy chế áp dụng (nếu có; chưa có thì UNKNOWN)",
+    "exceptions": "Xác minh điều kiện từng loại nghỉ và thanh toán; không coi citation Điều21 hay mappingLEAVE là đủ căn cứ. Cần đối chiếu thỏa ước/quy chế áp dụng khi có; thiếu tài liệu/facts không được suy NO_RISK.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-C03",
+        "question": "Nghỉ trong giờ, chuyển ca và hằng tuần là ba nghĩa vụ",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-C04",
+        "question": "Ngày lễ và phép năm phụ thuộc đối tượng/thâm niên/cách tính",
+        "gaps": [
+          "sửa đổi sau VBHN12/02/26 chưa được chứng minh đầy đủ; ngày lễ mới chưa xác minh không nhập",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-C05",
+        "question": "Nghỉ việc riêng, không lương và công việc đặc biệt cần phân loại",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art109",
+        "locator": "Điều 109 — whole article body, not individually addressable clauses",
+        "pages": [
+          43,
+          44
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art110",
+        "locator": "Điều 110 — whole article body, not individually addressable clauses",
+        "pages": [
+          44
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art111",
+        "locator": "Điều 111 — whole article body, not individually addressable clauses",
+        "pages": [
+          44
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art112",
+        "locator": "Điều 112 — whole article body, not individually addressable clauses",
+        "pages": [
+          44
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art113",
+        "locator": "Điều 113 — whole article body, not individually addressable clauses",
+        "pages": [
+          44,
+          45
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art114",
+        "locator": "Điều 114 — whole article body, not individually addressable clauses",
+        "pages": [
+          45
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art115",
+        "locator": "Điều 115 — whole article body, not individually addressable clauses",
+        "pages": [
+          45,
+          46
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art116",
+        "locator": "Điều 116 — whole article body, not individually addressable clauses",
+        "pages": [
+          46
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [],
+    "prior_vignette_ids": [
+      "N2P0-C03-POS",
+      "N2P0-C03-HN",
+      "N2P0-C03-MF",
+      "N2P0-C03-EX",
+      "N2P0-C04-POS",
+      "N2P0-C04-HN",
+      "N2P0-C04-MF",
+      "N2P0-C04-EX",
+      "N2P0-C05-POS",
+      "N2P0-C05-HN",
+      "N2P0-C05-MF",
+      "N2P0-C05-EX"
+    ],
+    "documents": [
+      "SYN12-0005",
+      "SYN12-0006",
+      "SYN12-0007",
+      "SYN12-0008",
+      "CTX12-0011",
+      "CTX12-0012"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-008",
+    "label": "SOCIAL_INSURANCE",
+    "required_facts": "đối tượng tham gia; thời hạn/loại hợp đồng; nhiều hợp đồng; quốc tịch/hưu; tiền lương đóng; thời điểm",
+    "exceptions": "BHXH/BHYT/BHTN là các nhánh riêng; không suy có BHXH là đủ hai nhánh còn lại; các số văn bản gợi ý chưa được coi đã xác minh.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-008",
+        "matrix": "008",
+        "anchors": "L14.2 L14.31 L14.33 L14.34 L17.6 L17.7 L19.31 L19.32 L35.43 L35.44",
+        "question": "Đối tượng, căn cứ và trách nhiệm đóng từng loại bảo hiểm có bị gom thành khoản trả bằng tiền không?",
+        "check": "Hợp đồng quy định trả gộp để thay mọi khoản đóng dù chưa phân loại người lao động.",
+        "contrast": "Có nhiều hợp đồng cùng thời gian và chứng từ đóng riêng theo chế độ.",
+        "unknown": "Tách BHXH, BHYT và BHTN. Thiếu quốc tịch, lịch hợp đồng hoặc hồ sơ đóng thì không suy trốn đóng từ câu chữ."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L14.2",
+      "L14.31",
+      "L14.33",
+      "L14.34",
+      "L17.6",
+      "L17.7",
+      "L19.31",
+      "L19.32",
+      "L35.43",
+      "L35.44"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0013",
+      "SYN54-0014",
+      "SYN54-0015",
+      "SYN54-0016",
+      "SYN54-0017",
+      "SYN54-0018"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-009",
+    "label": "OSH_OBLIGATION",
+    "required_facts": "nghề/công việc; PPE/khám sức khỏe; phí ban đầu/phí thay thế; nhiều nghĩa vụ cùng câu; sự kiện tai nạn",
+    "exceptions": "Không suy cấp ban đầu miễn phí giải quyết mọi nghĩa vụ PPE khác; hai ca model ATVSLĐ đang STOP/HOLD.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-009",
+        "matrix": "009",
+        "anchors": "L21.7 L21.21 L21.23",
+        "question": "Chi phí khám sức khỏe và trang cấp bảo hộ được phân bổ cho ai theo công việc?",
+        "check": "Điều khoản buộc người lao động tự mua toàn bộ phương tiện bảo vệ bắt buộc.",
+        "contrast": "Trang cấp lần đầu và xử lý mất thiết bị được quy định ở hai điều khác nhau.",
+        "unknown": "Thiếu điều kiện lao động và danh mục trang cấp thì chưa phân loại. Hai ca ATVSLĐ đã giữ dừng tuyệt đối."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L21.7",
+      "L21.21",
+      "L21.23"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0019",
+      "SYN54-0020",
+      "SYN54-0021",
+      "SYN54-0022",
+      "SYN54-0023",
+      "SYN54-0024"
+    ],
+    "special_holds": [
+      "HOLD_REPRODUCIBILITY_ATVSLD",
+      "HOLD_REPRODUCIBILITY_ATVSLD"
+    ],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-010",
+    "label": "UNILATERAL_CHANGE",
+    "required_facts": "loại thay đổi; hợp đồng/ngữ cảnh toàn văn; lý do; thời gian; thỏa thuận; thông báo; giới hạn công việc; thỏa ước lao động tập thể và nội quy/quy chế áp dụng (nếu có; chưa có thì UNKNOWN)",
+    "exceptions": "Đổi tạm thời và sửa hợp đồng cần phân biệt; BR011 có ngữ cảnh giới hạn nên chưa chốt từ đoạn riêng. Cần đối chiếu thỏa ước/quy chế áp dụng khi có; thiếu tài liệu/facts không được suy NO_RISK.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-A03",
+        "question": "Phụ lục và sửa đổi hợp đồng có vượt phạm vi/thỏa thuận?",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-A04",
+        "question": "Điều chuyển tạm thời khác sửa đổi lâu dài; không tự phân xử BR011",
+        "gaps": [
+          "art29 cl3/cl4 chưa bổ sung; không suy đủ toàn điều từ hai khoản đã có",
+          "BR011 citation runtime HOLD",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-A05",
+        "question": "Thực hiện/tạm hoãn và nhận lại khác chấm dứt",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art22",
+        "locator": "Điều 22 — whole article body, not individually addressable clauses",
+        "pages": [
+          10,
+          11
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art28",
+        "locator": "Điều 28 — whole article body, not individually addressable clauses",
+        "pages": [
+          12
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art29:cl1",
+        "locator": "Điều29 khoản1",
+        "pages": [
+          12
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art29:cl2",
+        "locator": "Điều29 khoản2",
+        "pages": [
+          12
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art30",
+        "locator": "Điều 30 — whole article body, not individually addressable clauses",
+        "pages": [
+          13
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art31",
+        "locator": "Điều 31 — whole article body, not individually addressable clauses",
+        "pages": [
+          13
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art32",
+        "locator": "Điều 32 — whole article body, not individually addressable clauses",
+        "pages": [
+          13,
+          14
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art33",
+        "locator": "Điều 33 — whole article body, not individually addressable clauses",
+        "pages": [
+          14
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art34",
+        "locator": "Điều 34 — whole article body, not individually addressable clauses",
+        "pages": [
+          14,
+          15
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [
+      "L02.29",
+      "L02.33"
+    ],
+    "prior_vignette_ids": [
+      "N2P0-A03-POS",
+      "N2P0-A03-HN",
+      "N2P0-A03-MF",
+      "N2P0-A03-EX",
+      "N2P0-A04-POS",
+      "N2P0-A04-HN",
+      "N2P0-A04-MF",
+      "N2P0-A04-EX",
+      "N2P0-A05-POS",
+      "N2P0-A05-HN",
+      "N2P0-A05-MF",
+      "N2P0-A05-EX"
+    ],
+    "documents": [
+      "SYN12-0001",
+      "SYN12-0002",
+      "SYN12-0003",
+      "SYN12-0004",
+      "CTX12-0004"
+    ],
+    "special_holds": [
+      "HOLD_RUNTIME_CITATION_BR011"
+    ],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-011",
+    "label": "PENALTY_DEDUCTION_DAMAGES",
+    "required_facts": "loại khoản thu; hành vi; thiệt hại/lỗi; tài sản; mức/giới hạn khấu trừ; hoàn cảnh; chấm dứt hay kỷ luật",
+    "exceptions": "Tách phạt kỷ luật, khấu trừ, bồi thường và nghĩa vụ khi chấm dứt; giữ các bất đồng tỷ lệ và16WP2 ở HOLD.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-E02",
+        "question": "Cam kết đào tạo/hoàn trả cần chi phí và thỏa thuận thật, khác phạt tiền",
+        "gaps": [
+          "8/40/127/129/130 chỉ liên kết kế thừa hoặc còn thiếu; không quyết nghĩa vụ dân sự",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2SUP-F01",
+        "question": "Việc trừ lương khi mất thẻ có phân biệt phạt tiền với bồi thường thiệt hại thực tế không?"
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art62",
+        "locator": "Điều 62 — whole article body, not individually addressable clauses",
+        "pages": [
+          26,
+          27
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [
+      "L02.102",
+      "L02.127",
+      "L02.129",
+      "L02.130"
+    ],
+    "prior_vignette_ids": [
+      "N2P0-E02-POS",
+      "N2P0-E02-HN",
+      "N2P0-E02-MF",
+      "N2P0-E02-EX"
+    ],
+    "documents": [
+      "SYN18-0009",
+      "SYN18-0010"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-012",
+    "label": "DISCIPLINE_OBLIGATION",
+    "required_facts": "nội quy; tiêu chí đánh giá; hành vi; trình tự; thời hiệu; hình thức xử lý; nhóm được bảo vệ; thỏa ước lao động tập thể và nội quy/quy chế áp dụng (nếu có; chưa có thì UNKNOWN)",
+    "exceptions": "Căn cứ và thủ tục tách biệt; có Điều125cl3 không bao hết sa thải; nguồn chỉ là heading124 không được dùng riêng. Cần đối chiếu thỏa ước/quy chế áp dụng khi có; thiếu tài liệu/facts không được suy NO_RISK.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-E03",
+        "question": "Nội quy, đăng ký, hồ sơ và hiệu lực phải tách khỏi câu hợp đồng",
+        "gaps": [
+          "NĐ129/128 thẩm quyền và sửa NĐ145 chưa đối chiếu điều-khoản; không cố định cơ quan cũ",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-E04",
+        "question": "Kỷ luật cần lỗi, thủ tục, thời hiệu và thời gian không được xử lý",
+        "gaps": [
+          "124/130 heading-only trong baseline không là đủ nội dung;125/126/127 kế thừa chưa tái audit",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-E05",
+        "question": "Tạm đình chỉ công việc khác hình thức kỷ luật",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art118",
+        "locator": "Điều 118 — whole article body, not individually addressable clauses",
+        "pages": [
+          46,
+          47
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art119",
+        "locator": "Điều 119 — whole article body, not individually addressable clauses",
+        "pages": [
+          47
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art120",
+        "locator": "Điều 120 — whole article body, not individually addressable clauses",
+        "pages": [
+          47,
+          48
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art121",
+        "locator": "Điều 121 — whole article body, not individually addressable clauses",
+        "pages": [
+          48
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art122",
+        "locator": "Điều 122 — whole article body, not individually addressable clauses",
+        "pages": [
+          48,
+          49
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art123",
+        "locator": "Điều 123 — whole article body, not individually addressable clauses",
+        "pages": [
+          49
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art128",
+        "locator": "Điều 128 — whole article body, not individually addressable clauses",
+        "pages": [
+          50
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [
+      "L02.124",
+      "L02.125",
+      "L02.127"
+    ],
+    "prior_vignette_ids": [
+      "N2P0-E03-POS",
+      "N2P0-E03-HN",
+      "N2P0-E03-MF",
+      "N2P0-E03-EX",
+      "N2P0-E04-POS",
+      "N2P0-E04-HN",
+      "N2P0-E04-MF",
+      "N2P0-E04-EX",
+      "N2P0-E05-POS",
+      "N2P0-E05-HN",
+      "N2P0-E05-MF",
+      "N2P0-E05-EX"
+    ],
+    "documents": [
+      "SYN18-0011",
+      "SYN18-0012",
+      "CTX12-0008",
+      "CTX12-0009"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-013",
+    "label": "POST_EMPLOYMENT_RESTRICTION",
+    "required_facts": "loại hạn chế; công việc/quyền truy cập; phạm vi/thời gian/địa bàn; bù đắp; IP/NDA; hoàn cảnh",
+    "exceptions": "Không coi mọi NDA/non-compete tự động vô hiệu hoặc hợp lệ; nhận định theo vụ việc không thành quy tắc chung.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-013",
+        "matrix": "013",
+        "anchors": "L02.5 L02.21 L13.4 L36.117 L36.123",
+        "question": "Phạm vi bảo mật có bị mở rộng thành cấm làm việc sau khi nghỉ không?",
+        "check": "Cấm làm mọi công việc trong ngành trong ba năm dù không chỉ ra bí mật cần bảo vệ.",
+        "contrast": "Chỉ ràng buộc bí mật xác định, có thời hạn và thỏa thuận quyền lợi riêng.",
+        "unknown": "Cần quyền truy cập, đối tượng bí mật, phạm vi và thỏa thuận. Không tự kết luận hiệu lực cấm cạnh tranh."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L02.5",
+      "L02.21",
+      "L13.4",
+      "L36.117",
+      "L36.123"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0025",
+      "SYN54-0026",
+      "SYN54-0027",
+      "SYN54-0028",
+      "SYN54-0029",
+      "SYN54-0030"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-014",
+    "label": "DEPOSIT_DOCUMENT_HELD",
+    "required_facts": "bản chính/bản sao; bên giữ; quyền nhận lại; tiền/giấy tờ; lý do và điều kiện",
+    "exceptions": "Phân biệt hành vi giữ bản chính/đặt bảo đảm với tình huống giấy tờ khác; nguồn gợi ý không tự quyết định basis.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-014",
+        "matrix": "014",
+        "anchors": "L02.17",
+        "question": "Việc đối chiếu có chuyển thành giữ bản chính hoặc yêu cầu bảo đảm bằng tài sản không?",
+        "check": "Bên tuyển dụng giữ bằng gốc đến hết thời hạn cam kết.",
+        "contrast": "Đối chiếu bản gốc rồi trả ngay, lưu bản sao có mục đích xác định.",
+        "unknown": "Thiếu biên nhận, loại bản và điều kiện hoàn trả thì chưa kết luận."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L02.17"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0031",
+      "SYN54-0032",
+      "SYN54-0033",
+      "SYN54-0034",
+      "SYN54-0035",
+      "SYN54-0036"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-015",
+    "label": "DISCRIMINATION_PROTECTED_GROUPS",
+    "required_facts": "điều kiện tuyển dụng/làm việc; nhóm bảo vệ; nghề/yêu cầu hợp pháp; thời điểm; căn cứ xử lý dữ liệu nhạy cảm",
+    "exceptions": "Chỉ thu facts cần thiết có căn cứ; không suy tình trạng cá nhân; cần xét điều kiện nghề và bảo vệ cụ thể.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-015",
+        "matrix": "015",
+        "anchors": "L02.3 L02.5 L02.8 L02.137 L02.138",
+        "question": "Điều kiện khác biệt xuất phát từ yêu cầu cụ thể của nghề hay đặc điểm được bảo vệ?",
+        "check": "Điều khoản cho phép chấm dứt tự động khi người lao động thông báo mang thai.",
+        "contrast": "Có đề nghị đổi việc kèm xác nhận y tế, không ghi chấm dứt tự động.",
+        "unknown": "Cần thời điểm, lý do, chủ thể đề nghị và yêu cầu thật của công việc."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L02.3",
+      "L02.5",
+      "L02.8",
+      "L02.137",
+      "L02.138"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0037",
+      "SYN54-0038",
+      "SYN54-0039",
+      "SYN54-0040",
+      "SYN54-0041",
+      "SYN54-0042"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-016",
+    "label": "TRAINING_COMMITMENT",
+    "required_facts": "loại đào tạo/học nghề; thỏa thuận; chi phí thực tế/chứng từ; nguồn tiền; thời gian cam kết; lý do chấm dứt",
+    "exceptions": "Tách khoản hoàn trả chi phí với khoản phạt; không giả định có chi phí/chứng từ hoặc đủ điều kiện thực tế.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-E01",
+        "question": "Học nghề/tập nghề do NSDLĐ tuyển khác đào tạo nghề bằng kinh phí",
+        "gaps": [
+          "61(3) đã sửa từ01/01/26; chưa có phiên bản trước đó trong candidate",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-E02",
+        "question": "Cam kết đào tạo/hoàn trả cần chi phí và thỏa thuận thật, khác phạt tiền",
+        "gaps": [
+          "8/40/127/129/130 chỉ liên kết kế thừa hoặc còn thiếu; không quyết nghĩa vụ dân sự",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art61",
+        "locator": "Điều 61 — whole article body, not individually addressable clauses",
+        "pages": [
+          26
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art62",
+        "locator": "Điều 62 — whole article body, not individually addressable clauses",
+        "pages": [
+          26,
+          27
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [],
+    "prior_vignette_ids": [
+      "N2P0-E01-POS",
+      "N2P0-E01-HN",
+      "N2P0-E01-MF",
+      "N2P0-E01-EX",
+      "N2P0-E02-POS",
+      "N2P0-E02-HN",
+      "N2P0-E02-MF",
+      "N2P0-E02-EX"
+    ],
+    "documents": [
+      "SYN12-0009",
+      "SYN12-0010",
+      "SYN12-0011",
+      "SYN12-0012",
+      "CTX12-0007"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-017",
+    "label": "TERMINATION_GROUNDS_NOTICE",
+    "required_facts": "bên chấm dứt; căn cứ thực tế; loại hợp đồng; thông báo; tình trạng bảo vệ; toàn bộ danh mục và thời điểm",
+    "exceptions": "Tách35/36, trường hợp cấm/không báo trước và sửa/hủy thông báo; BR015 không đủ để chọn một điểm36.1.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-A05",
+        "question": "Thực hiện/tạm hoãn và nhận lại khác chấm dứt",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-B01",
+        "question": "Tách căn cứ, nhóm được bảo vệ, báo trước và rút thông báo",
+        "gaps": [
+          "35/36/41 kế thừa corpus chưa tái audit",
+          "BR015 runtime citation HOLD",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026",
+          "40 consequences versus41;125(3) dismissal grounds/context only inherited metadata; no new adjudication or source audit, HOLD preserved"
+        ]
+      },
+      {
+        "id": "N2P0-B02",
+        "question": "Thay đổi cơ cấu/công nghệ hoặc kinh tế không đồng nhất kỷ luật",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-B03",
+        "question": "Chuyển quyền sở hữu/sáp nhập cần trách nhiệm tiếp nối",
+        "gaps": [
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-B04",
+        "question": "Thông báo chấm dứt và quyết toán là các nghĩa vụ riêng",
+        "gaps": [
+          "46–48 ngoài lần bổ sung; không chốt trợ cấp hay thời hạn quyết toán",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art28",
+        "locator": "Điều 28 — whole article body, not individually addressable clauses",
+        "pages": [
+          12
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art30",
+        "locator": "Điều 30 — whole article body, not individually addressable clauses",
+        "pages": [
+          13
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art31",
+        "locator": "Điều 31 — whole article body, not individually addressable clauses",
+        "pages": [
+          13
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art32",
+        "locator": "Điều 32 — whole article body, not individually addressable clauses",
+        "pages": [
+          13,
+          14
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art34",
+        "locator": "Điều 34 — whole article body, not individually addressable clauses",
+        "pages": [
+          14,
+          15
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art37",
+        "locator": "Điều 37 — whole article body, not individually addressable clauses",
+        "pages": [
+          17
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art38",
+        "locator": "Điều 38 — whole article body, not individually addressable clauses",
+        "pages": [
+          17
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art39",
+        "locator": "Điều 39 — whole article body, not individually addressable clauses",
+        "pages": [
+          17
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art42",
+        "locator": "Điều 42 — whole article body, not individually addressable clauses",
+        "pages": [
+          18,
+          19
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art43",
+        "locator": "Điều 43 — whole article body, not individually addressable clauses",
+        "pages": [
+          19
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art44",
+        "locator": "Điều 44 — whole article body, not individually addressable clauses",
+        "pages": [
+          19,
+          20
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art45",
+        "locator": "Điều 45 — whole article body, not individually addressable clauses",
+        "pages": [
+          20
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [
+      "L02.36",
+      "L02.37",
+      "L02.39"
+    ],
+    "prior_vignette_ids": [
+      "N2P0-A05-POS",
+      "N2P0-A05-HN",
+      "N2P0-A05-MF",
+      "N2P0-A05-EX",
+      "N2P0-B01-POS",
+      "N2P0-B01-HN",
+      "N2P0-B01-MF",
+      "N2P0-B01-EX",
+      "N2P0-B02-POS",
+      "N2P0-B02-HN",
+      "N2P0-B02-MF",
+      "N2P0-B02-EX",
+      "N2P0-B03-POS",
+      "N2P0-B03-HN",
+      "N2P0-B03-MF",
+      "N2P0-B03-EX",
+      "N2P0-B04-POS",
+      "N2P0-B04-HN",
+      "N2P0-B04-MF",
+      "N2P0-B04-EX"
+    ],
+    "documents": [
+      "SYN18-0013",
+      "SYN18-0014",
+      "CTX12-0005",
+      "CTX12-0006"
+    ],
+    "special_holds": [
+      "HOLD_RUNTIME_CITATION_BR015"
+    ],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-018",
+    "label": "TERMINATION_SETTLEMENT",
+    "required_facts": "thời gian làm/đóngBHTN; lý do chấm dứt; lương tính; hạn thanh toán; phép/giấy tờ; chứng từ; thỏa ước lao động tập thể và nội quy/quy chế áp dụng (nếu có; chưa có thì UNKNOWN)",
+    "exceptions": "Phân biệt loại trợ cấp/khoảng thời gian và nghĩa vụ bàn giao; không suy thời gian tham gia bảo hiểm từ hợp đồng. Cần đối chiếu thỏa ước/quy chế áp dụng khi có; thiếu tài liệu/facts không được suy NO_RISK.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:UNFAVORABLE;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-B04",
+        "question": "Thông báo chấm dứt và quyết toán là các nghĩa vụ riêng",
+        "gaps": [
+          "46–48 ngoài lần bổ sung; không chốt trợ cấp hay thời hạn quyết toán",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art45",
+        "locator": "Điều 45 — whole article body, not individually addressable clauses",
+        "pages": [
+          20
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [
+      "L02.46",
+      "L02.47",
+      "L02.48"
+    ],
+    "prior_vignette_ids": [
+      "N2P0-B04-POS",
+      "N2P0-B04-HN",
+      "N2P0-B04-MF",
+      "N2P0-B04-EX"
+    ],
+    "documents": [
+      "SYN18-0015",
+      "SYN18-0016"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-019",
+    "label": "WAIVER_RIGHTS_DISPUTE",
+    "required_facts": "quyền bị hạn chế; chủ thể; diễn đàn giải quyết; phạm vi; toàn văn; thời điểm",
+    "exceptions": "Tách thỏa thuận giải quyết với từ bỏ quyền; thẩm quyền/thủ tục phải có nguồn theo thời điểm, không áp tòa cũ máy móc.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-019",
+        "matrix": "019",
+        "anchors": "L02.5 L02.49 L02.50 L02.51 L02.187 L02.188 L36.117 L36.123",
+        "question": "Quy trình phản ánh nội bộ có loại bỏ quyền yêu cầu giải quyết tranh chấp không?",
+        "check": "Quyết định của phòng nhân sự được ghi là chung thẩm và cấm yêu cầu cơ quan khác.",
+        "contrast": "Có bước phản ánh nội bộ nhưng bảo lưu quyền yêu cầu giải quyết theo luật.",
+        "unknown": "Chưa biết loại tranh chấp, thẩm quyền và ngoại lệ hòa giải thì không suy vô hiệu toàn bộ."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L02.5",
+      "L02.49",
+      "L02.50",
+      "L02.51",
+      "L02.187",
+      "L02.188",
+      "L36.117",
+      "L36.123"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0043",
+      "SYN54-0044",
+      "SYN54-0045",
+      "SYN54-0046",
+      "SYN54-0047",
+      "SYN54-0048"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-020",
+    "label": "PERSONAL_DATA_PRIVACY",
+    "required_facts": "dữ liệu/mục đích; căn cứ xử lý; bên nhận; thời hạn; dữ liệu nhạy cảm; chuyển ngoài nước; quyền NLĐ",
+    "exceptions": "Tách điều khoản hợp đồng với quyền dùng hợp đồng làm dữ liệu dự án; không suy có quyền/đồng ý.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "Q-N2COV-020",
+        "matrix": "020",
+        "anchors": "L30.9 L30.19 L30.20 L30.25 L31.4 L36.38",
+        "question": "Việc thu thập, giám sát, chuyển và lưu dữ liệu có căn cứ cho từng mục đích không?",
+        "check": "Cho phép tái sử dụng vô hạn mọi dữ liệu ứng viên cho đối tác không xác định.",
+        "contrast": "Tách dữ liệu ứng viên và nhân viên, nêu mục đích, thời hạn và cơ chế xóa.",
+        "unknown": "Cần căn cứ từng hoạt động, người nhận, vị trí xử lý, thời hạn và nghĩa vụ lưu. Không mặc định chỉ có đồng ý."
+      }
+    ],
+    "previous_provenance": [],
+    "additional_anchors": [
+      "L30.9",
+      "L30.19",
+      "L30.20",
+      "L30.25",
+      "L31.4",
+      "L36.38"
+    ],
+    "prior_vignette_ids": [],
+    "documents": [
+      "SYN54-0049",
+      "SYN54-0050",
+      "SYN54-0051",
+      "SYN54-0052",
+      "SYN54-0053",
+      "SYN54-0054"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  },
+  {
+    "matrix_id": "N2COV-021",
+    "label": "CONTRACT_FORM_RULES",
+    "required_facts": "hình thức/ký; chủ thể; bản giữ; nội quy/quy chế viện dẫn; ngày giao kết/kết nối; giá trị/chuyển đổi",
+    "exceptions": "Giữ giới hạn không phát hiện mọi điều khoản bị thiếu; không suy thiếuID điện tử tự động vô hiệu khi chưa xét chuyển tiếp.",
+    "role_basis": "EMPLOYEE:LEGAL_VIOLATION;EMPLOYEE:UNFAVORABLE;EMPLOYEE:AMBIGUOUS;EMPLOYER:LEGAL_VIOLATION;EMPLOYER:AMBIGUOUS",
+    "questions": [
+      {
+        "id": "N2P0-A02",
+        "question": "Thẩm quyền giao kết, nhiều hợp đồng và thời điểm hiệu lực",
+        "gaps": [
+          "BLLĐ14 chỉ kế thừa metadata; hình thức điện tử337/TT08/NQ44 còn pending",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2P0-E03",
+        "question": "Nội quy, đăng ký, hồ sơ và hiệu lực phải tách khỏi câu hợp đồng",
+        "gaps": [
+          "NĐ129/128 thẩm quyền và sửa NĐ145 chưa đối chiếu điều-khoản; không cố định cơ quan cũ",
+          "Chưa có xác nhận pháp lý; chưa chứng minh đầy đủ sửa đổi sau12/02/2026 đến cutoff10/12/2026"
+        ]
+      },
+      {
+        "id": "N2SUP-F02",
+        "question": "Hai bên có được giao và giữ bản hợp đồng theo hình thức đã chọn không?"
+      }
+    ],
+    "previous_provenance": [
+      {
+        "citation": "BLLD2019:art118",
+        "locator": "Điều 118 — whole article body, not individually addressable clauses",
+        "pages": [
+          46,
+          47
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art119",
+        "locator": "Điều 119 — whole article body, not individually addressable clauses",
+        "pages": [
+          47
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art120",
+        "locator": "Điều 120 — whole article body, not individually addressable clauses",
+        "pages": [
+          47,
+          48
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art121",
+        "locator": "Điều 121 — whole article body, not individually addressable clauses",
+        "pages": [
+          48
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art18",
+        "locator": "Điều 18 — whole article body, not individually addressable clauses",
+        "pages": [
+          8,
+          9
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art19",
+        "locator": "Điều 19 — whole article body, not individually addressable clauses",
+        "pages": [
+          9
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      },
+      {
+        "citation": "BLLD2019:art23",
+        "locator": "Điều 23 — whole article body, not individually addressable clauses",
+        "pages": [
+          11
+        ],
+        "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27"
+      }
+    ],
+    "additional_anchors": [
+      "L02.14"
+    ],
+    "prior_vignette_ids": [
+      "N2P0-A02-POS",
+      "N2P0-A02-HN",
+      "N2P0-A02-MF",
+      "N2P0-A02-EX",
+      "N2P0-E03-POS",
+      "N2P0-E03-HN",
+      "N2P0-E03-MF",
+      "N2P0-E03-EX"
+    ],
+    "documents": [
+      "SYN18-0017",
+      "SYN18-0018",
+      "CTX12-0002"
+    ],
+    "special_holds": [],
+    "status": "PROVISIONAL/AI-assisted",
+    "missing_facts_outcome": "INSUFFICIENT_BASIS",
+    "runtime_admission": false,
+    "legal_acceptance": false,
+    "gold_label": null
+  }
+]
