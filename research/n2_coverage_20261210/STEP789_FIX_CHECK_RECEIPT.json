@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-11",
+  "reviewed_commit": "32ddfde",
+  "reviewed_manifest_sha256": "580429b627499ee7e65b72f9da7eee99bd0ed78aa718fa9e705cdd26fafa87cb",
+  "current_manifest_sha256": "9312dc2fe8cf1b2e5842aa4047c8aaace066b9b874d7e1718e32170534664acb",
+  "fresh_reviewer_findings": {
+    "Critical": 0,
+    "Important": 4,
+    "Minor": 1
+  },
+  "author_regraded_alignment_to_important": true,
+  "single_fix_pass": true,
+  "new_tests": {
+    "total_passed": 54,
+    "observed_summary": "54 passed in2.27s",
+    "new_cases_after_review": 20,
+    "new_negative_failures_observed_before_fix": 18,
+    "additional_controls_already_blocked": 2
+  },
+  "metric_document_checks": {
+    "M3a_analysis_date_inherited": true,
+    "event_applicability_separate": true,
+    "M2_M2b_M7_alignment_explicit": true,
+    "unmatched_FN_FP_explicit": true
+  },
+  "packet_check": {
+    "scope": "STRUCTURE_AND_PROVENANCE_ONLY",
+    "errors": 0,
+    "pending": 48,
+    "legal_acceptance": false,
+    "runtime_ready": false,
+    "findings": [
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L01",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L03",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L04",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L05",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L06",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L07",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L08",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L09",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L10",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L11",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L12",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L13",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L14",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L15",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L16",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L17",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L18",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L19",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L20",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L21",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L22",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L23",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L24",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L25",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L26",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L27",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L28",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L29",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L30",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L31",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L32",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L33",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L34",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L35",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L36",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L37",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L38",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L39",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L40",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L41",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L42",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L43",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L45",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L46",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L47",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "METADATA_SOURCE_ONLY",
+        "file": "LEGAL_SOURCES.csv",
+        "row_id": "L48",
+        "severity": "PENDING",
+        "message": "Full-text/locator/applicability review pending."
+      },
+      {
+        "code": "HUMAN_REVIEW_PENDING",
+        "file": "STATUS.json",
+        "row_id": "",
+        "severity": "PENDING",
+        "message": "Legal review, actual rights/annotation, common pin and acceptance remain pending."
+      },
+      {
+        "code": "QUALITY_NOT_EVALUATED",
+        "file": "ANNOTATION_SUPPORT.csv",
+        "row_id": "",
+        "severity": "PENDING",
+        "message": "Counts are review intentions; no new Gold/model/independence estimate."
+      }
+    ]
+  },
+  "fresh_reviewer_rereviewed_fixes": false,
+  "legal_acceptance": false,
+  "new_model_requests": 0,
+  "old_test_suites_rerun": false,
+  "regression_rerun_reason": "New checker implementation and complete synthetic final-packet fixtures changed after review; no old product/data evaluation rerun"
+}

@@ -1,0 +1,51 @@
+{
+  "checked_date": "2026-12-11",
+  "sources": [
+    {
+      "source_id": "BLLD18",
+      "official_url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf",
+      "original_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+      "original_page_count": 88,
+      "original_pages_1based": [
+        12,
+        13
+      ],
+      "selected_pdf": "legal_delta/BLLD18_SELECTED_CONTEXT_PAGES.pdf",
+      "selected_pdf_sha256": "00c89632ca84fb6b7fcfc03d58127cf0952bd375c57b1a1518f94a7bcb9c72c1",
+      "selected_pdf_kind": "DERIVED_PAGE_EXCERPT_NOT_ORIGINAL_SIGNED_DOCUMENT",
+      "evidence_scope": "NEW_SELECTED_PROVISIONS_ONLY",
+      "legal_review_status": "PENDING",
+      "amendment_completeness": "NOT_ESTABLISHED"
+    },
+    {
+      "source_id": "ND145",
+      "official_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/145.signed.pdf",
+      "original_sha256": "a72a1ff295cc06fbddd335d57257688f5118826968cd8b62d58f50fc1554b230",
+      "original_page_count": 122,
+      "original_pages_1based": [
+        46,
+        47
+      ],
+      "selected_pdf": "legal_delta/ND145_SELECTED_CONTEXT_PAGES.pdf",
+      "selected_pdf_sha256": "adfb45a63197dd7eb12832638ca405a3489d470fc647a4d1b354247402ec4c9b",
+      "selected_pdf_kind": "DERIVED_PAGE_EXCERPT_NOT_ORIGINAL_SIGNED_DOCUMENT",
+      "evidence_scope": "NEW_SELECTED_PROVISIONS_ONLY",
+      "legal_review_status": "PENDING",
+      "amendment_completeness": "NOT_ESTABLISHED"
+    }
+  ],
+  "reuse_old_authorized_pin": "8b224be582a05e45b658cf6e1ac141a0ff044acf",
+  "newly_filled_for_this_batch": [
+    "BLLD29cl3",
+    "BLLD29cl4",
+    "ND14563",
+    "ND14564"
+  ],
+  "old_review_packet_modified": false,
+  "runtime_installed": false,
+  "unresolved": [
+    "ND145 amendment history/applicability not exhaustively certified",
+    "Wage minima/regional ND293 stays out of runtime",
+    "Article29cl4 added as source but not a dedicated positive case in this12document slice"
+  ]
+}

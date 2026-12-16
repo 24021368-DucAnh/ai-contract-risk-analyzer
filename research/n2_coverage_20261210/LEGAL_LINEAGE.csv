@@ -1,0 +1,10 @@
+lineage_id,source_id,relation,target_source_id,article_scope,evidence_level,evidence_locator,review_status,legal_effect_asserted
+LIN-001,L02,consolidates,L01,"BLLĐ2019 with L03,L04,L05; not independent commencement",T,BLLD PDF p1; opening amendment list,RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False
+LIN-002,L03,amends,L01,154(8a); digital industry,M,"L03 metadata / inherited research, exact signed amendment not audited",RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False
+LIN-003,L04,amends,L01,"139; commencement 2026-07-01, transition requires review",T,"L02 footnote at139; inherited source review, not re-audited",RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False
+LIN-004,L05,amends,L01,59 and61(3); 43(1)(b) amends61(3),T,L02 PDF p26 footnote33; effective2026-01-01,RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False
+LIN-005,L07,amends,L06,Selected administrative/procedure scope only; exact overlap/sunset unresolved,M,L07 research note; not a blanket repeal,RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False
+LIN-010,L29,amends,L28,Union law; exact affected clauses pending,M,L29 metadata research,RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False
+LIN-011,L33,amends,L32,Civil procedure jurisdiction; exact clauses pending,M,L33 metadata research,RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False
+LIN-012,L35,replaces,L34,Labor/social-insurance sanctions; conditional commencement and transitional conduct dates,M,L35 Government explanation; exact signed clauses pending,RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False
+LIN-013,L45,replaces,L27,"Foreign workers; general commencement2026-12-05, art35 transitional permits pending",M,Official Government confirmation linked in L45 research,RESEARCH_RELATION_PENDING_FULLTEXT_REVIEW,False

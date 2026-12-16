@@ -1,0 +1,26 @@
+{
+  "state": "NO_EXECUTABLE_MODEL_RUN_PROPOSED",
+  "authorized_model_requests": 0,
+  "model_run_allowed": false,
+  "new_real_contracts_accepted": 0,
+  "new_gold_accepted": 0,
+  "model_id": null,
+  "new_input_snapshot_sha256": null,
+  "pipeline_reference_only": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+  "Data_research_reference_only": "6aef6d8e67f514b2bcf758440519670bae005c8f",
+  "current_stop": "STOP_BEFORE_FIRST_MODEL_REQUEST",
+  "reasons": [
+    "Only local checker/review/readiness preparation authorized",
+    "No accepted newGold or independentfamily/split",
+    "Common integrationpin and humansignoffs not chosen",
+    "ATVSLD STOP and C5missing firstattempt raw stay unresolved"
+  ],
+  "requirements_for_separately_authorized_future_proposal": [
+    "Exact provider/modelID/revision/parameters",
+    "Exact Pipeline/Data/corpus/prompt/config/taxonomy/Graph/normalization pins and hashes",
+    "Input rights-approved source/family/split and evidence hashes",
+    "Integer request budget, peritem/overall retry limits, costs and receipts",
+    "Concrete stop conditions; no fourth attempt after3unresolved tries",
+    "User authorization before first call; never reopen oldT1/T2 or rerunD3 under this packet"
+  ]
+}

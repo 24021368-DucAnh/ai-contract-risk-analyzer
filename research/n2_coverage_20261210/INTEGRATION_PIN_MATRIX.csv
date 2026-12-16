@@ -1,0 +1,6 @@
+component,commit,data_gitlink,source,scope,decision
+Data remote main,34dea228500229f6f2b1c1d536cfd140e0da2a69,N/A,git ls-remote checked2026-12-11,"Published Data baseline, not this research branch",UNCHANGED
+Data research content baseline tasks1-6,6aef6d8e67f514b2bcf758440519670bae005c8f,N/A,local clean HEAD beforetasks7-9,Source/index/protocol payload; newchecker/docs additionally bound byPACKET_MANIFEST,LOCAL_ONLY_NOT_RUNTIME
+Pipeline PR50,5ab952750a86c769e1df390e9d4847399fdc3c40,99f7e29141294ae3391754aa122518dfec81e0b9,GitHub metadata + git ls-tree exacthead,"Current reviewcheckout, oldcodefix7b3af3c and6GUIDES preserved",OPEN_UNMERGED_HUMAN_REVIEW_PENDING
+Pipeline PR48,740f69290495598e43dfc65885f42f909fd1bd11,34dea228500229f6f2b1c1d536cfd140e0da2a69,GitHub metadata + git ls-tree exacthead,Base0ac4652; reference only no simulation,OPEN_UNMERGED_COMMON_PIN_NOT_CHOSEN
+Pipeline PR49,dcb27538bf0cb5da16099e28d09ed89db12e118c,34dea228500229f6f2b1c1d536cfd140e0da2a69,GitHub metadata + git ls-tree exacthead,BasePR48; EV07 reference not copied as approval,OPEN_UNMERGED_COMMON_PIN_NOT_CHOSEN

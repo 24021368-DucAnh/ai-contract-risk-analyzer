@@ -1,0 +1,4052 @@
+{
+  "scope": "PINNED_PUBLIC_ID_METADATA_ONLY_NOT_CONTENT_AUDIT",
+  "baseline_pipeline_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+  "reused_inventory_sha256": "cd6b5566f7eb597a066ee697017ee804e302922e69f3b319ae3e1db88b493a2f",
+  "corpora": {
+    "default16": {
+      "path": "data/legal_corpus",
+      "provisions_sha256": "f8a3b6b5bd34d0352da1dad05e156b246cd78e470386c5634732073151dfb44b",
+      "node_count": 16,
+      "citations": [
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptd",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptđ",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "đ",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptg",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "g",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pti",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "i",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art13:cl1",
+          "document_id": "BLLD2019",
+          "article": "13",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art13:cl2",
+          "document_id": "BLLD2019",
+          "article": "13",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art14:cl1",
+          "document_id": "BLLD2019",
+          "article": "14",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art14:cl2",
+          "document_id": "BLLD2019",
+          "article": "14",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art15:cl1",
+          "document_id": "BLLD2019",
+          "article": "15",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art15:cl2",
+          "document_id": "BLLD2019",
+          "article": "15",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art16:cl1",
+          "document_id": "BLLD2019",
+          "article": "16",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art16:cl2",
+          "document_id": "BLLD2019",
+          "article": "16",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl1",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl2",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl3",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        }
+      ]
+    },
+    "authorized_dev191": {
+      "path": "data/legal_corpus_n2_review_20261208",
+      "provisions_sha256": "6c0e8b850b33fd4b12a7786008d0b235d65f6c1abb2cb86683e9a6ad71abd5f7",
+      "node_count": 191,
+      "citations": [
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptd",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptđ",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "đ",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptg",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "g",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pti",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "i",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art13:cl1",
+          "document_id": "BLLD2019",
+          "article": "13",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art13:cl2",
+          "document_id": "BLLD2019",
+          "article": "13",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art14:cl1",
+          "document_id": "BLLD2019",
+          "article": "14",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art14:cl2",
+          "document_id": "BLLD2019",
+          "article": "14",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art15:cl1",
+          "document_id": "BLLD2019",
+          "article": "15",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art15:cl2",
+          "document_id": "BLLD2019",
+          "article": "15",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art16:cl1",
+          "document_id": "BLLD2019",
+          "article": "16",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art16:cl2",
+          "document_id": "BLLD2019",
+          "article": "16",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl1",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl2",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl3",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art26",
+          "document_id": "BLLD2019",
+          "article": "26",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art127",
+          "document_id": "BLLD2019",
+          "article": "127",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art127:cl1",
+          "document_id": "BLLD2019",
+          "article": "127",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art127:cl2",
+          "document_id": "BLLD2019",
+          "article": "127",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art127:cl3",
+          "document_id": "BLLD2019",
+          "article": "127",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art2:cl1:pta",
+          "document_id": "BHXH2024",
+          "article": "2",
+          "clause": "1",
+          "point": "a",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art13:cl1",
+          "document_id": "BHXH2024",
+          "article": "13",
+          "clause": "1",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art13:cl4",
+          "document_id": "BHXH2024",
+          "article": "13",
+          "clause": "4",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art23:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "23",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art23:cl3:ptb",
+          "document_id": "ATVSLD2015",
+          "article": "23",
+          "clause": "3",
+          "point": "b",
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art38:cl2",
+          "document_id": "BLDS2015",
+          "article": "38",
+          "clause": "2",
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art38:cl4",
+          "document_id": "BLDS2015",
+          "article": "38",
+          "clause": "4",
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art117:cl1:ptc",
+          "document_id": "BLDS2015",
+          "article": "117",
+          "clause": "1",
+          "point": "c",
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art123",
+          "document_id": "BLDS2015",
+          "article": "123",
+          "clause": null,
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art130",
+          "document_id": "BLDS2015",
+          "article": "130",
+          "clause": null,
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art584:cl2",
+          "document_id": "BLDS2015",
+          "article": "584",
+          "clause": "2",
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art49:cl1",
+          "document_id": "BLLD2019",
+          "article": "49",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art49:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "49",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art49:cl2",
+          "document_id": "BLLD2019",
+          "article": "49",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art50",
+          "document_id": "BLLD2019",
+          "article": "50",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art51:cl1",
+          "document_id": "BLLD2019",
+          "article": "51",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art51:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "51",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art51:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "51",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art51:cl2",
+          "document_id": "BLLD2019",
+          "article": "51",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art102:cl3",
+          "document_id": "BLLD2019",
+          "article": "102",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art129:cl1",
+          "document_id": "BLLD2019",
+          "article": "129",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art129:cl2",
+          "document_id": "BLLD2019",
+          "article": "129",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art130:cl1",
+          "document_id": "BLLD2019",
+          "article": "130",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art2:cl1:ptl",
+          "document_id": "BHXH2024",
+          "article": "2",
+          "clause": "1",
+          "point": "l",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art13:cl8",
+          "document_id": "BHXH2024",
+          "article": "13",
+          "clause": "8",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art31:cl1:ptb",
+          "document_id": "BHXH2024",
+          "article": "31",
+          "clause": "1",
+          "point": "b",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art31:cl1:ptđ",
+          "document_id": "BHXH2024",
+          "article": "31",
+          "clause": "1",
+          "point": "đ",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art33:cl1:pta",
+          "document_id": "BHXH2024",
+          "article": "33",
+          "clause": "1",
+          "point": "a",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art34:cl1",
+          "document_id": "BHXH2024",
+          "article": "34",
+          "clause": "1",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art34:cl1:pta",
+          "document_id": "BHXH2024",
+          "article": "34",
+          "clause": "1",
+          "point": "a",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art34:cl1:ptb",
+          "document_id": "BHXH2024",
+          "article": "34",
+          "clause": "1",
+          "point": "b",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art39:cl1:ptc",
+          "document_id": "BHXH2024",
+          "article": "39",
+          "clause": "1",
+          "point": "c",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art39:cl2",
+          "document_id": "BHXH2024",
+          "article": "39",
+          "clause": "2",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art2:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art21:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "21",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art21:cl6",
+          "document_id": "ATVSLD2015",
+          "article": "21",
+          "clause": "6",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art38:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "38",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art38:cl2:pta",
+          "document_id": "ATVSLD2015",
+          "article": "38",
+          "clause": "2",
+          "point": "a",
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art38:cl2:ptc",
+          "document_id": "ATVSLD2015",
+          "article": "38",
+          "clause": "2",
+          "point": "c",
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art38:cl3",
+          "document_id": "ATVSLD2015",
+          "article": "38",
+          "clause": "3",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art43:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "43",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art44:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "44",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art46:cl2",
+          "document_id": "ATVSLD2015",
+          "article": "46",
+          "clause": "2",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BVDLCN2025:art19:cl1",
+          "document_id": "BVDLCN2025",
+          "article": "19",
+          "clause": "1",
+          "point": null,
+          "version": "91/2025/QH15",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BVDLCN2025:art25:cl1",
+          "document_id": "BVDLCN2025",
+          "article": "25",
+          "clause": "1",
+          "point": null,
+          "version": "91/2025/QH15",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BVDLCN2025:art25:cl2",
+          "document_id": "BVDLCN2025",
+          "article": "25",
+          "clause": "2",
+          "point": null,
+          "version": "91/2025/QH15",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BVDLCN2025:art25:cl3",
+          "document_id": "BVDLCN2025",
+          "article": "25",
+          "clause": "3",
+          "point": null,
+          "version": "91/2025/QH15",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art24:cl1",
+          "document_id": "BLLD2019",
+          "article": "24",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art24:cl2",
+          "document_id": "BLLD2019",
+          "article": "24",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art24:cl3",
+          "document_id": "BLLD2019",
+          "article": "24",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25:cl1",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25:cl2",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25:cl3",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25:cl4",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": "4",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art27:cl1",
+          "document_id": "BLLD2019",
+          "article": "27",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art27:cl2",
+          "document_id": "BLLD2019",
+          "article": "27",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art94:cl1",
+          "document_id": "BLLD2019",
+          "article": "94",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art94:cl2",
+          "document_id": "BLLD2019",
+          "article": "94",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art95:cl1",
+          "document_id": "BLLD2019",
+          "article": "95",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art95:cl2",
+          "document_id": "BLLD2019",
+          "article": "95",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art95:cl3",
+          "document_id": "BLLD2019",
+          "article": "95",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art96:cl1",
+          "document_id": "BLLD2019",
+          "article": "96",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art96:cl2",
+          "document_id": "BLLD2019",
+          "article": "96",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art97:cl1",
+          "document_id": "BLLD2019",
+          "article": "97",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art97:cl2",
+          "document_id": "BLLD2019",
+          "article": "97",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art97:cl3",
+          "document_id": "BLLD2019",
+          "article": "97",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art97:cl4",
+          "document_id": "BLLD2019",
+          "article": "97",
+          "clause": "4",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl1",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl2",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl3",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art101:cl1",
+          "document_id": "BLLD2019",
+          "article": "101",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art101:cl2",
+          "document_id": "BLLD2019",
+          "article": "101",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art101:cl3",
+          "document_id": "BLLD2019",
+          "article": "101",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art102:cl1",
+          "document_id": "BLLD2019",
+          "article": "102",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art102:cl2",
+          "document_id": "BLLD2019",
+          "article": "102",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:pta",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptb",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptc",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptd",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptđ",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "đ",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:pte",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "e",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptg",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "g",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptd",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptđ",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "đ",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:pte",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "e",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptg",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "g",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2:pta",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2:ptb",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2:ptc",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl3",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art40:cl1",
+          "document_id": "BLLD2019",
+          "article": "40",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art40:cl2",
+          "document_id": "BLLD2019",
+          "article": "40",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art40:cl3",
+          "document_id": "BLLD2019",
+          "article": "40",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art41:cl1",
+          "document_id": "BLLD2019",
+          "article": "41",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art41:cl2",
+          "document_id": "BLLD2019",
+          "article": "41",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art41:cl3",
+          "document_id": "BLLD2019",
+          "article": "41",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art46:cl1",
+          "document_id": "BLLD2019",
+          "article": "46",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art46:cl2",
+          "document_id": "BLLD2019",
+          "article": "46",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art46:cl3",
+          "document_id": "BLLD2019",
+          "article": "46",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art47:cl1",
+          "document_id": "BLLD2019",
+          "article": "47",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art47:cl2",
+          "document_id": "BLLD2019",
+          "article": "47",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art47:cl3",
+          "document_id": "BLLD2019",
+          "article": "47",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl1",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl2",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl3",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl3:pta",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "3",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl3:ptb",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "3",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pte",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "e",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pth",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "h",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptk",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "k",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl2",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl3",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1:ptd",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2:ptd",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art130:cl2",
+          "document_id": "BLLD2019",
+          "article": "130",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art7:cl1",
+          "document_id": "ND145_2020",
+          "article": "7",
+          "clause": "1",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art7:cl2",
+          "document_id": "ND145_2020",
+          "article": "7",
+          "clause": "2",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art55:cl1",
+          "document_id": "ND145_2020",
+          "article": "55",
+          "clause": "1",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art55:cl2",
+          "document_id": "ND145_2020",
+          "article": "55",
+          "clause": "2",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art55:cl3",
+          "document_id": "ND145_2020",
+          "article": "55",
+          "clause": "3",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art56:cl1",
+          "document_id": "ND145_2020",
+          "article": "56",
+          "clause": "1",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art56:cl2",
+          "document_id": "ND145_2020",
+          "article": "56",
+          "clause": "2",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art57:cl1",
+          "document_id": "ND145_2020",
+          "article": "57",
+          "clause": "1",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art57:cl2",
+          "document_id": "ND145_2020",
+          "article": "57",
+          "clause": "2",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl1",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl2",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "2",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl3",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "3",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl4",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "4",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl5",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "5",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl6",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "6",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl7",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "7",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl8",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "8",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl9",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "9",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl10",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "10",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art4:cl1",
+          "document_id": "TT10_2020",
+          "article": "4",
+          "clause": "1",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art4:cl2",
+          "document_id": "TT10_2020",
+          "article": "4",
+          "clause": "2",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art4:cl3",
+          "document_id": "TT10_2020",
+          "article": "4",
+          "clause": "3",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art4:cl4",
+          "document_id": "TT10_2020",
+          "article": "4",
+          "clause": "4",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art5:cl1",
+          "document_id": "TT10_2020",
+          "article": "5",
+          "clause": "1",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art5:cl2",
+          "document_id": "TT10_2020",
+          "article": "5",
+          "clause": "2",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art23:cl2",
+          "document_id": "ND2832026",
+          "article": "23",
+          "clause": "2",
+          "point": null,
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art23:cl3",
+          "document_id": "ND2832026",
+          "article": "23",
+          "clause": "3",
+          "point": null,
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art23:cl5:pta",
+          "document_id": "ND2832026",
+          "article": "23",
+          "clause": "5",
+          "point": "a",
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art66:cl1",
+          "document_id": "ND2832026",
+          "article": "66",
+          "clause": "1",
+          "point": null,
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art67",
+          "document_id": "ND2832026",
+          "article": "67",
+          "clause": null,
+          "point": null,
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art125:cl3",
+          "document_id": "BLLD2019",
+          "article": "125",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art130",
+          "document_id": "BLLD2019",
+          "article": "130",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124:cl1",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124:cl2",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124:cl3",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124:cl4",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": "4",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art126",
+          "document_id": "BLLD2019",
+          "article": "126",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        }
+      ]
+    },
+    "reference192": {
+      "path": "data/legal_corpus_v2_draft",
+      "provisions_sha256": "69bcdf7e0584c99ff58379101032715de544e294f085daa7ace1b2271fffc4ef",
+      "node_count": 192,
+      "citations": [
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptd",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptđ",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "đ",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptg",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "g",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pti",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "i",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art13:cl1",
+          "document_id": "BLLD2019",
+          "article": "13",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art13:cl2",
+          "document_id": "BLLD2019",
+          "article": "13",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art14:cl1",
+          "document_id": "BLLD2019",
+          "article": "14",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art14:cl2",
+          "document_id": "BLLD2019",
+          "article": "14",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art15:cl1",
+          "document_id": "BLLD2019",
+          "article": "15",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art15:cl2",
+          "document_id": "BLLD2019",
+          "article": "15",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art16:cl1",
+          "document_id": "BLLD2019",
+          "article": "16",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art16:cl2",
+          "document_id": "BLLD2019",
+          "article": "16",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl1",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl2",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art17:cl3",
+          "document_id": "BLLD2019",
+          "article": "17",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art26",
+          "document_id": "BLLD2019",
+          "article": "26",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art127",
+          "document_id": "BLLD2019",
+          "article": "127",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art127:cl1",
+          "document_id": "BLLD2019",
+          "article": "127",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art127:cl2",
+          "document_id": "BLLD2019",
+          "article": "127",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art127:cl3",
+          "document_id": "BLLD2019",
+          "article": "127",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art2:cl1:pta",
+          "document_id": "BHXH2024",
+          "article": "2",
+          "clause": "1",
+          "point": "a",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art13:cl1",
+          "document_id": "BHXH2024",
+          "article": "13",
+          "clause": "1",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art13:cl4",
+          "document_id": "BHXH2024",
+          "article": "13",
+          "clause": "4",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art23:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "23",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art23:cl3:ptb",
+          "document_id": "ATVSLD2015",
+          "article": "23",
+          "clause": "3",
+          "point": "b",
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art38:cl2",
+          "document_id": "BLDS2015",
+          "article": "38",
+          "clause": "2",
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art38:cl4",
+          "document_id": "BLDS2015",
+          "article": "38",
+          "clause": "4",
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art117:cl1:ptc",
+          "document_id": "BLDS2015",
+          "article": "117",
+          "clause": "1",
+          "point": "c",
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art123",
+          "document_id": "BLDS2015",
+          "article": "123",
+          "clause": null,
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art130",
+          "document_id": "BLDS2015",
+          "article": "130",
+          "clause": null,
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLDS2015:art584:cl2",
+          "document_id": "BLDS2015",
+          "article": "584",
+          "clause": "2",
+          "point": null,
+          "version": "91/2015/QH13",
+          "effective_from_declared": "2017-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art49:cl1",
+          "document_id": "BLLD2019",
+          "article": "49",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art49:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "49",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art49:cl2",
+          "document_id": "BLLD2019",
+          "article": "49",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art50",
+          "document_id": "BLLD2019",
+          "article": "50",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art51:cl1",
+          "document_id": "BLLD2019",
+          "article": "51",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art51:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "51",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art51:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "51",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art51:cl2",
+          "document_id": "BLLD2019",
+          "article": "51",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art102:cl3",
+          "document_id": "BLLD2019",
+          "article": "102",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art129:cl1",
+          "document_id": "BLLD2019",
+          "article": "129",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art129:cl2",
+          "document_id": "BLLD2019",
+          "article": "129",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art130:cl1",
+          "document_id": "BLLD2019",
+          "article": "130",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art2:cl1:ptl",
+          "document_id": "BHXH2024",
+          "article": "2",
+          "clause": "1",
+          "point": "l",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art13:cl8",
+          "document_id": "BHXH2024",
+          "article": "13",
+          "clause": "8",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art31:cl1:ptb",
+          "document_id": "BHXH2024",
+          "article": "31",
+          "clause": "1",
+          "point": "b",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art31:cl1:ptđ",
+          "document_id": "BHXH2024",
+          "article": "31",
+          "clause": "1",
+          "point": "đ",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art33:cl1:pta",
+          "document_id": "BHXH2024",
+          "article": "33",
+          "clause": "1",
+          "point": "a",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art34:cl1",
+          "document_id": "BHXH2024",
+          "article": "34",
+          "clause": "1",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art34:cl1:pta",
+          "document_id": "BHXH2024",
+          "article": "34",
+          "clause": "1",
+          "point": "a",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art34:cl1:ptb",
+          "document_id": "BHXH2024",
+          "article": "34",
+          "clause": "1",
+          "point": "b",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art39:cl1:ptc",
+          "document_id": "BHXH2024",
+          "article": "39",
+          "clause": "1",
+          "point": "c",
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BHXH2024:art39:cl2",
+          "document_id": "BHXH2024",
+          "article": "39",
+          "clause": "2",
+          "point": null,
+          "version": "19/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art2:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art21:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "21",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art21:cl6",
+          "document_id": "ATVSLD2015",
+          "article": "21",
+          "clause": "6",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art38:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "38",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art38:cl2:pta",
+          "document_id": "ATVSLD2015",
+          "article": "38",
+          "clause": "2",
+          "point": "a",
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art38:cl2:ptc",
+          "document_id": "ATVSLD2015",
+          "article": "38",
+          "clause": "2",
+          "point": "c",
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art38:cl3",
+          "document_id": "ATVSLD2015",
+          "article": "38",
+          "clause": "3",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art43:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "43",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2025-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art44:cl1",
+          "document_id": "ATVSLD2015",
+          "article": "44",
+          "clause": "1",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ATVSLD2015:art46:cl2",
+          "document_id": "ATVSLD2015",
+          "article": "46",
+          "clause": "2",
+          "point": null,
+          "version": "14/VBHN-VPQH",
+          "effective_from_declared": "2016-07-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BVDLCN2025:art19:cl1",
+          "document_id": "BVDLCN2025",
+          "article": "19",
+          "clause": "1",
+          "point": null,
+          "version": "91/2025/QH15",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BVDLCN2025:art25:cl1",
+          "document_id": "BVDLCN2025",
+          "article": "25",
+          "clause": "1",
+          "point": null,
+          "version": "91/2025/QH15",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BVDLCN2025:art25:cl2",
+          "document_id": "BVDLCN2025",
+          "article": "25",
+          "clause": "2",
+          "point": null,
+          "version": "91/2025/QH15",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BVDLCN2025:art25:cl3",
+          "document_id": "BVDLCN2025",
+          "article": "25",
+          "clause": "3",
+          "point": null,
+          "version": "91/2025/QH15",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art24:cl1",
+          "document_id": "BLLD2019",
+          "article": "24",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art24:cl2",
+          "document_id": "BLLD2019",
+          "article": "24",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art24:cl3",
+          "document_id": "BLLD2019",
+          "article": "24",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25:cl1",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25:cl2",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25:cl3",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25:cl4",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": "4",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art27:cl1",
+          "document_id": "BLLD2019",
+          "article": "27",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art27:cl2",
+          "document_id": "BLLD2019",
+          "article": "27",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art94:cl1",
+          "document_id": "BLLD2019",
+          "article": "94",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art94:cl2",
+          "document_id": "BLLD2019",
+          "article": "94",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art95:cl1",
+          "document_id": "BLLD2019",
+          "article": "95",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art95:cl2",
+          "document_id": "BLLD2019",
+          "article": "95",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art95:cl3",
+          "document_id": "BLLD2019",
+          "article": "95",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art96:cl1",
+          "document_id": "BLLD2019",
+          "article": "96",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art96:cl2",
+          "document_id": "BLLD2019",
+          "article": "96",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art97:cl1",
+          "document_id": "BLLD2019",
+          "article": "97",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art97:cl2",
+          "document_id": "BLLD2019",
+          "article": "97",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art97:cl3",
+          "document_id": "BLLD2019",
+          "article": "97",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art97:cl4",
+          "document_id": "BLLD2019",
+          "article": "97",
+          "clause": "4",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl1",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl2",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art98:cl3",
+          "document_id": "BLLD2019",
+          "article": "98",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art101:cl1",
+          "document_id": "BLLD2019",
+          "article": "101",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art101:cl2",
+          "document_id": "BLLD2019",
+          "article": "101",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art101:cl3",
+          "document_id": "BLLD2019",
+          "article": "101",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art102:cl1",
+          "document_id": "BLLD2019",
+          "article": "102",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art102:cl2",
+          "document_id": "BLLD2019",
+          "article": "102",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:pta",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptb",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptc",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptd",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptđ",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "đ",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:pte",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "e",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl2:ptg",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "2",
+          "point": "g",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptc",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptd",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptđ",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "đ",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:pte",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "e",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl1:ptg",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "1",
+          "point": "g",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2:pta",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2:ptb",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2:ptc",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": "c",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl3",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art40:cl1",
+          "document_id": "BLLD2019",
+          "article": "40",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art40:cl2",
+          "document_id": "BLLD2019",
+          "article": "40",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art40:cl3",
+          "document_id": "BLLD2019",
+          "article": "40",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art41:cl1",
+          "document_id": "BLLD2019",
+          "article": "41",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art41:cl2",
+          "document_id": "BLLD2019",
+          "article": "41",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art41:cl3",
+          "document_id": "BLLD2019",
+          "article": "41",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art46:cl1",
+          "document_id": "BLLD2019",
+          "article": "46",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art46:cl2",
+          "document_id": "BLLD2019",
+          "article": "46",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art46:cl3",
+          "document_id": "BLLD2019",
+          "article": "46",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art47:cl1",
+          "document_id": "BLLD2019",
+          "article": "47",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art47:cl2",
+          "document_id": "BLLD2019",
+          "article": "47",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art47:cl3",
+          "document_id": "BLLD2019",
+          "article": "47",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl1",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl2",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl3",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl3:pta",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "3",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art48:cl3:ptb",
+          "document_id": "BLLD2019",
+          "article": "48",
+          "clause": "3",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art25",
+          "document_id": "BLLD2019",
+          "article": "25",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pta",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "a",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptb",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "b",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pte",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "e",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:pth",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "h",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl1:ptk",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "1",
+          "point": "k",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl2",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art21:cl3",
+          "document_id": "BLLD2019",
+          "article": "21",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art35:cl1:ptd",
+          "document_id": "BLLD2019",
+          "article": "35",
+          "clause": "1",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art36:cl2:ptd",
+          "document_id": "BLLD2019",
+          "article": "36",
+          "clause": "2",
+          "point": "d",
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art130:cl2",
+          "document_id": "BLLD2019",
+          "article": "130",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art7:cl1",
+          "document_id": "ND145_2020",
+          "article": "7",
+          "clause": "1",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art7:cl2",
+          "document_id": "ND145_2020",
+          "article": "7",
+          "clause": "2",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art55:cl1",
+          "document_id": "ND145_2020",
+          "article": "55",
+          "clause": "1",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art55:cl2",
+          "document_id": "ND145_2020",
+          "article": "55",
+          "clause": "2",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art55:cl3",
+          "document_id": "ND145_2020",
+          "article": "55",
+          "clause": "3",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art56:cl1",
+          "document_id": "ND145_2020",
+          "article": "56",
+          "clause": "1",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art56:cl2",
+          "document_id": "ND145_2020",
+          "article": "56",
+          "clause": "2",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art57:cl1",
+          "document_id": "ND145_2020",
+          "article": "57",
+          "clause": "1",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND145_2020:art57:cl2",
+          "document_id": "ND145_2020",
+          "article": "57",
+          "clause": "2",
+          "point": null,
+          "version": "145/2020/NĐ-CP",
+          "effective_from_declared": "2021-02-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl1",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl2",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "2",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl3",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "3",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl4",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "4",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl5",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "5",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl6",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "6",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl7",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "7",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl8",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "8",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl9",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "9",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art3:cl10",
+          "document_id": "TT10_2020",
+          "article": "3",
+          "clause": "10",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art4:cl1",
+          "document_id": "TT10_2020",
+          "article": "4",
+          "clause": "1",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art4:cl2",
+          "document_id": "TT10_2020",
+          "article": "4",
+          "clause": "2",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art4:cl3",
+          "document_id": "TT10_2020",
+          "article": "4",
+          "clause": "3",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art4:cl4",
+          "document_id": "TT10_2020",
+          "article": "4",
+          "clause": "4",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art5:cl1",
+          "document_id": "TT10_2020",
+          "article": "5",
+          "clause": "1",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "TT10_2020:art5:cl2",
+          "document_id": "TT10_2020",
+          "article": "5",
+          "clause": "2",
+          "point": null,
+          "version": "10/2020/TT-BLĐTBXH",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art23:cl2",
+          "document_id": "ND2832026",
+          "article": "23",
+          "clause": "2",
+          "point": null,
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art23:cl3",
+          "document_id": "ND2832026",
+          "article": "23",
+          "clause": "3",
+          "point": null,
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art23:cl5:pta",
+          "document_id": "ND2832026",
+          "article": "23",
+          "clause": "5",
+          "point": "a",
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art66:cl1",
+          "document_id": "ND2832026",
+          "article": "66",
+          "clause": "1",
+          "point": null,
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND2832026:art67",
+          "document_id": "ND2832026",
+          "article": "67",
+          "clause": null,
+          "point": null,
+          "version": "283/2026/NĐ-CP",
+          "effective_from_declared": "2026-09-10",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art125:cl3",
+          "document_id": "BLLD2019",
+          "article": "125",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art130",
+          "document_id": "BLLD2019",
+          "article": "130",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124:cl1",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": "1",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124:cl2",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": "2",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124:cl3",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": "3",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art124:cl4",
+          "document_id": "BLLD2019",
+          "article": "124",
+          "clause": "4",
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "BLLD2019:art126",
+          "document_id": "BLLD2019",
+          "article": "126",
+          "clause": null,
+          "point": null,
+          "version": "45/2019/QH14",
+          "effective_from_declared": "2021-01-01",
+          "effective_to_declared": null
+        },
+        {
+          "citation_id": "ND293_2025:art3:cl1",
+          "document_id": "ND293_2025",
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "version": "293/2025/NĐ-CP",
+          "effective_from_declared": "2026-01-01",
+          "effective_to_declared": null
+        }
+      ]
+    }
+  },
+  "risk_labels": [
+    "CONTRACT_TERM_TYPE",
+    "PROBATION",
+    "WAGE_AMOUNT_COMPONENTS",
+    "BONUS_BENEFITS",
+    "PAYMENT_TIMING_METHOD",
+    "WORKING_HOURS_OVERTIME",
+    "REST_AND_LEAVE",
+    "SOCIAL_INSURANCE",
+    "OSH_OBLIGATION",
+    "UNILATERAL_CHANGE",
+    "PENALTY_DEDUCTION_DAMAGES",
+    "DISCIPLINE_OBLIGATION",
+    "POST_EMPLOYMENT_RESTRICTION",
+    "DEPOSIT_DOCUMENT_HELD",
+    "DISCRIMINATION_PROTECTED_GROUPS",
+    "TRAINING_COMMITMENT",
+    "TERMINATION_GROUNDS_NOTICE",
+    "TERMINATION_SETTLEMENT",
+    "WAIVER_RIGHTS_DISPUTE",
+    "PERSONAL_DATA_PRIVACY",
+    "CONTRACT_FORM_RULES"
+  ],
+  "clause_label_hint_is_not_runtime_risk_filter": true,
+  "current_gold_support": "UNKNOWN_NOT_RECOUNTED",
+  "holds": {
+    "HOLD_RUNTIME": 16,
+    "ATVSLD_HOLD_REPRODUCIBILITY": 2,
+    "BR011_BR015_runtime_citation": "HOLD",
+    "C5": "INCOMPLETE_FIRST_ATTEMPT",
+    "C6": "OPEN",
+    "X25": "PENDING_INDEPENDENT_SIGNOFF",
+    "ND293_runtime": "EXCLUDED"
+  }
+}
