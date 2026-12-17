@@ -3,8 +3,10 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 import subprocess
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -33,10 +35,44 @@ def read_vignettes():
     return [json.loads(line) for line in raw.splitlines()], json.loads((PACKET / "risk21.json").read_bytes())
 
 
+FACTS = {
+    "N2P0-C02-HN": {
+        "event": str, "emergency_article108_invoked": bool, "regular_hours_day": int,
+        "overtime_hours_day": int, "overtime_hours_month": int, "overtime_hours_year": int,
+        "overtime_consent_recorded": bool, "protected_group": str, "sector": str,
+    },
+    "N2P0-D02-HN": {
+        "stoppage_cause": str, "stoppage_days": int, "contract_wage_paid_full_stoppage_days": int,
+        "payroll_and_payment_records": str,
+    },
+}
+
+
 def verify_vignettes(rows, groups):
     kinds = {"POS": "POTENTIAL_POSITIVE", "HN": "HARD_NEGATIVE", "MF": "MISSING_FACT", "EX": "EXCEPTION"}
     ids = set()
+    schema = {"case_id", "rule_id", "scenario", "synthetic", "case_kind", "source_event_date", "proposed_review_behavior", "fact_completeness", "gold_label", "model_executed", "review_status"}
+    scenarios = set()
     for row in rows:
+        if row.get("case_id") in {"N2P0-C02-HN", "N2P0-D02-HN"}:
+            facts = row.get("synthetic_facts")
+            expected = FACTS[row["case_id"]]
+            if not isinstance(facts, dict) or facts.keys() != expected.keys():
+                raise ValueError("unexpected synthetic facts")
+            for field, kind in expected.items():
+                value = facts[field]
+                if type(value) is not kind or (kind is int and value < 0):
+                    raise ValueError("invalid synthetic fact")
+                if kind is str and not re.fullmatch(r"[A-Z][A-Z0-9_]*", value):
+                    raise ValueError("invalid fact code")
+            row = {k: v for k, v in row.items() if k != "synthetic_facts"}
+        if set(row) != schema or not isinstance(row.get("scenario"), str):
+            raise ValueError("unknown vignette schema")
+        text = unicodedata.normalize("NFC", row["scenario"])
+        key = " ".join(text.casefold().split())
+        if not any(c.isalnum() for c in key) or key in scenarios or any(unicodedata.category(ch) in {"Cf", "Cc"} for ch in text):
+            raise ValueError("duplicate or invisible vignette")
+        scenarios.add(key)
         case = row["case_id"]
         rule, suffix = case.rsplit("-", 1)
         if (case in ids or rule != row["rule_id"] or suffix not in kinds
@@ -49,6 +85,8 @@ def verify_vignettes(rows, groups):
         ids.add(case)
     linked = set()
     for group in groups:
+        if len({q["id"] for q in group["questions"]}) != len(group["questions"]):
+            raise ValueError("duplicate question")
         expected = {q["id"] + "-" + k for q in group["questions"]
                     if q["id"].startswith("N2P0-") for k in kinds}
         actual = group["prior_vignette_ids"]
