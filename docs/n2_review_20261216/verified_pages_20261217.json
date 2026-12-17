@@ -1,0 +1,32 @@
+{
+  "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+  "runtime_authorized": false,
+  "scope": "LOCATORS_ONLY",
+  "COND_07": {
+    "citation_id": "BLLD2019:art29:cl4",
+    "source_file": "n2_synthetic_fulltext_20261211/legal_delta/PROVISIONS.jsonl",
+    "text_sha256": "9dda8b67dc23f0936154f6262a9854a67ea46c5a81dd553282430c6904179caa",
+    "recorded_pages": [
+      12
+    ],
+    "verified_pages": [
+      12,
+      13
+    ],
+    "referenced_article": 99,
+    "heading_page": 40
+  },
+  "COND_08": {
+    "citation_id": "BLLD2019:art111:cl3",
+    "source_file": "n2_corpus_granularity_20261211/generated/units.jsonl",
+    "text_sha256": "577baf2b92a9c5b97ed2e924ea180681988a35996c3185b0ea7e7c531946d7bd",
+    "recorded_pages": [
+      44
+    ],
+    "verified_pages": [
+      44
+    ],
+    "referenced_article": 112,
+    "heading_page": 44
+  }
+}
