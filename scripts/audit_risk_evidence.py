@@ -15,6 +15,50 @@ REPORT = ("reports/evaluation/d1_m7_offline_pr26_2026-11-09/"
           "m2_m2b_dev_label_scoped_v04_2026-11-13.json")
 
 
+def verify_source(path, digest):
+    """Validate a named input independently of the current branch."""
+    if not path.is_file():
+        raise FileNotFoundError(f"missing input: {path}")
+    if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+        raise ValueError(f"source hash mismatch: {path.name}")
+
+
+def read_vignettes():
+    base = ROOT / "n2_coverage_20261210"
+    raw = (base / "rules/SYNTHETIC_REVIEW_CASES.jsonl").read_bytes()
+    with (base / "CONTRACT_SOURCE_REGISTER.csv").open(encoding="utf-8-sig", newline="") as f:
+        source, = csv.DictReader(f)
+    if hashlib.sha256(raw).hexdigest() != source["source_sha256"]:
+        raise ValueError("vignette collection hash")
+    return [json.loads(line) for line in raw.splitlines()], json.loads((PACKET / "risk21.json").read_bytes())
+
+
+def verify_vignettes(rows, groups):
+    kinds = {"POS": "POTENTIAL_POSITIVE", "HN": "HARD_NEGATIVE", "MF": "MISSING_FACT", "EX": "EXCEPTION"}
+    ids = set()
+    for row in rows:
+        case = row["case_id"]
+        rule, suffix = case.rsplit("-", 1)
+        if (case in ids or rule != row["rule_id"] or suffix not in kinds
+                or row["case_kind"] != "SYNTHETIC_" + kinds[suffix] or not isinstance(row["scenario"], str)
+                or not row["scenario"].strip()
+                or row["gold_label"] is not None or row["synthetic"] is not True
+                or row["model_executed"] is not False
+                or row["review_status"] != "PENDING_HUMAN_LEGAL_REVIEW"):
+            raise ValueError("invalid vignette or promotion")
+        ids.add(case)
+    linked = set()
+    for group in groups:
+        expected = {q["id"] + "-" + k for q in group["questions"]
+                    if q["id"].startswith("N2P0-") for k in kinds}
+        actual = group["prior_vignette_ids"]
+        if set(actual) != expected or len(actual) != len(expected):
+            raise ValueError("wrong vignette link")
+        linked.update(expected)
+    if len(ids) != 88 or ids != linked:
+        raise ValueError("incomplete vignette set")
+
+
 def count_examples():
     labels = json.loads((PACKET / "risk21.json").read_bytes())
     docs = json.loads((PACKET / "documents.json").read_bytes())
@@ -39,6 +83,8 @@ def count_examples():
             raise ValueError("expected review only")
         if groups[label]["matrix_id"] != d["matrix_id"] or key not in groups[label]["documents"]:
             raise ValueError("wrong target")
+        if label == "OSH_OBLIGATION" and d["review"] != "STOP_HOLD_REPRODUCIBILITY":
+            raise ValueError("OSH stop removed")
         path = (ROOT / d["source"]).resolve()
         if path.parent not in allowed or path.suffix != ".txt" or path.stem != key:
             raise ValueError("unexpected document path")
@@ -57,6 +103,8 @@ def count_examples():
     if set(counts) != set(groups) or len(seen) != 96:
         raise ValueError("incomplete review packet")
     for label, group in groups.items():
+        if group["runtime_admission"] is not False or group["legal_acceptance"] is not False:
+            raise ValueError("matrix promotion")
         if len(group["documents"]) != counts[label] or group["gold_label"] is not None:
             raise ValueError("invalid review links or status")
     return counts
@@ -85,6 +133,7 @@ def main():
     args = parser.parse_args()
     raw = subprocess.check_output(["git", "-C", str(args.pipeline), "cat-file",
                                    "blob", f"{PIPELINE}:{REPORT}"])
+    verify_vignettes(*read_vignettes())
     examples = count_examples()
     totals = support(json.loads(raw), examples)
     writer = csv.writer(sys.stdout, lineterminator="\n")
