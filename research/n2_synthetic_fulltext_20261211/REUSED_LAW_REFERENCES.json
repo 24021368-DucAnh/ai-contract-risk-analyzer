@@ -1,0 +1,19 @@
+{
+  "baseline_data_commit": "8b224be582a05e45b658cf6e1ac141a0ff044acf",
+  "path": "research/n2_coverage_20261210/corpus_candidate/provisions.jsonl",
+  "file_sha256": "8757514bae2d8582b7500115a892cb4451c3acb98dda01ef8425a292e3af5c22",
+  "reused_ids": [
+    "BLLD2019:art20",
+    "BLLD2019:art33",
+    "BLLD2019:art61",
+    "BLLD2019:art62",
+    "BLLD2019:art105",
+    "BLLD2019:art109",
+    "BLLD2019:art29:cl1",
+    "BLLD2019:art29:cl2"
+  ],
+  "scope": "Previously prepared source content reused, not reaudit/Gold/legalapproval",
+  "new_delta_ref": "legal_delta/PROVISIONS.jsonl",
+  "local_snapshot": "legal_delta/REUSED_PROVISIONS.jsonl",
+  "local_snapshot_sha256": "bc580dd4b6d66948ec44ca4692abc8edb4d537b61c26cbdbef9e765bfe57c647"
+}

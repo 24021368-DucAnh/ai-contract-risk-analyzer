@@ -1,0 +1,4 @@
+reference_id,reference_path,reference_commit,observed_scope,decision,reason,permission_receipt,new_contract_count
+HIST-PUBLIC-TEMPLATES,docs/data_sources.md,1d6c710ed6deda047fde4297103dee44318c83e1,Historical source metadata only; docs explicitly leave HDLD007 sharing rights pending,NOT_IMPORTED_NO_NEW_RIGHTS_CLEARANCE,"Public download, prior annotation or presence in Git is not treated as permission for new use; no contract opened",,0
+HIST-SOURCE-HOLDER-LEADS,docs/CONTRACT_SOURCE_HOLDER_REQUEST_AND_REVIEW.md,1d6c710ed6deda047fde4297103dee44318c83e1,"Historical request/queue documentation, not executed permissions",NOT_IMPORTED_NO_NEW_RIGHTS_CLEARANCE,Draft requests/referrals are not signed scope-specific grants; no outreach or private intake opened,,0
+CLOSED-SETS,NOT_OPENED_T1_T2,,Excluded by current user instruction,EXCLUDED_DO_NOT_INSPECT,"Do not read, split, move, hash or deduplicate closed data to claim independence",,0

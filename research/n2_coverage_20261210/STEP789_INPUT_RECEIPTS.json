@@ -1,0 +1,51 @@
+{
+  "checked_date": "2026-12-11",
+  "base_data_commit": "6aef6d8e67f514b2bcf758440519670bae005c8f",
+  "pipeline_reference_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+  "inputs": [
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "docs/splitted_docs/BRD/11_8-3-cac-chi-so.md",
+      "sha256": "ae7aa425fe88380562389e50048f2ae0391bd8e1f477131f2001b11212e12f13",
+      "hash_scope": "EXACT_GIT_BLOB_NOT_NEW_RUNTIME_APPROVAL"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "docs/splitted_docs/BRD/10_8-2-du-lieu-danh-gia.md",
+      "sha256": "c8acd13dc5c0f61def02fefad6168737411289309d1d86d0ccc18ad57753236d",
+      "hash_scope": "EXACT_GIT_BLOB_NOT_NEW_RUNTIME_APPROVAL"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "docs/splitted_docs/TDD/19_18-evaluation-harness-va-gold-format.md",
+      "sha256": "ae75137faf6d4db572c6339ecc2d2f79345612ffcf02a37b8dd9d333de6e5d7c",
+      "hash_scope": "EXACT_GIT_BLOB_NOT_NEW_RUNTIME_APPROVAL"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "docs/decisions/OPEN_ISSUES_HANDLE_v4.md",
+      "sha256": "21ec91307e4338c8c2cc8e66506c4123cc6afeade5f6f20cd6cd40dc36415e75",
+      "hash_scope": "EXACT_GIT_BLOB_NOT_NEW_RUNTIME_APPROVAL"
+    },
+    {
+      "repo": "Pipeline",
+      "commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+      "path": "backend/app/clause/taxonomy.py",
+      "sha256": "68d3a7bceab0a49b68c89c2c5dd227bf6a3b1626bb8b2b1ce3b923add33268e8",
+      "hash_scope": "EXACT_GIT_BLOB_NOT_NEW_RUNTIME_APPROVAL"
+    }
+  ],
+  "not_read": [
+    "T1/T2 data",
+    "original Gold",
+    "RC02",
+    "raw contracts/responses"
+  ],
+  "old_audits_and_tests_rerun": false,
+  "research_cutoff": "2026-12-10 for laws; currentmetadata snapshots dated2026-12-11",
+  "remote_evidence": "REMOTE_REVIEW_SNAPSHOT.json;STACK_PIN_SNAPSHOT.json"
+}

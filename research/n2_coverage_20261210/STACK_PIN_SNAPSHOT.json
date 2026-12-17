@@ -1,0 +1,31 @@
+{
+  "checked_client_date": "2026-12-11",
+  "prs": [
+    {
+      "number": 48,
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/pull/48",
+      "state": "open",
+      "merged": false,
+      "draft": false,
+      "head_sha": "740f69290495598e43dfc65885f42f909fd1bd11",
+      "base_sha": "0ac46520109531a01e1e3d625fb1ed5da2925aba",
+      "updated_at": "2026-12-08T13:26:54Z"
+    },
+    {
+      "number": 49,
+      "url": "https://github.com/sosadsonar/ai-contract-risk-analyzer-pipeline/pull/49",
+      "state": "open",
+      "merged": false,
+      "draft": false,
+      "head_sha": "dcb27538bf0cb5da16099e28d09ed89db12e118c",
+      "base_sha": "740f69290495598e43dfc65885f42f909fd1bd11",
+      "updated_at": "2026-12-08T13:36:04Z"
+    }
+  ],
+  "gitlink_verification": {
+    "method": "git ls-tree at exact GitHub head SHA; read Git metadata only",
+    "pr48": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
+    "pr49": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
+    "pr50": "99f7e29141294ae3391754aa122518dfec81e0b9"
+  }
+}

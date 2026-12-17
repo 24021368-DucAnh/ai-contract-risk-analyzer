@@ -1,0 +1,16 @@
+{
+  "WP2_16": "HOLD_RUNTIME",
+  "ATVSLD_2": "HOLD_REPRODUCIBILITY_STOP",
+  "BR011_BR015": "CITATION_HOLD",
+  "C5": "INCOMPLETE_FIRST_ATTEMPT",
+  "C6": "OPEN",
+  "X25": "PENDING_INDEPENDENT_SIGNOFF",
+  "ND293": "OUT_OF_RUNTIME",
+  "T1_T2": "CLOSED",
+  "runtime_admission": false,
+  "model_calls": 0,
+  "push": false,
+  "merge": false,
+  "provisional": true,
+  "ai_assisted": true
+}

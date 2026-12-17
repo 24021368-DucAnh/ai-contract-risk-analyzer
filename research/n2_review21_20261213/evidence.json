@@ -1,0 +1,582 @@
+{
+  "L02.3": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 2,
+    "page_text_sha256": "3a0a62953ec05d04c760c13670d2f5cef732e09e3a38444ded0b328a99ad7b37",
+    "offset": 326,
+    "verbatim_window": "Điều 3. Giải thích từ ngữ \nTrong Bộ luật này, các từ ngữ dưới đây được hiểu như sau: \n1. Người lao động là người làm việc cho người sử dụng lao động theo thỏa \nthuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng \nlao động.  \nĐộ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi, trừ tr",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.5": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 4,
+    "page_text_sha256": "c85460d1361b3699bf74bb4cd7cc3c9045422337326a80c124e4a4c98a774b20",
+    "offset": 40,
+    "verbatim_window": "Điều 5. Quyền và nghĩa vụ của người lao động \n1. Người lao động có các quyền sau đây: \na) Làm việc; tự do lựa chọn việc làm, nơi làm việc, nghề nghiệp, học nghề, \nnâng cao trình độ nghề nghiệp; không bị phân biệt đối xử, cưỡng bức lao động, \nquấy rối tình dục tại nơi làm việc; \nb) Hưởng lương phù hợp với trình độ, kỹ n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.8": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 5,
+    "page_text_sha256": "0ff85e1f8f026f5a57b5d46d8eac313eecc75251124a46e9fa16bd4ce3ec2c9b",
+    "offset": 2313,
+    "verbatim_window": "Điều 8. Các hành vi bị nghiêm cấm trong lĩnh vực lao động \n1. Phân biệt đối xử trong lao động. \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.14": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 7,
+    "page_text_sha256": "71eba8cfa8cee1f40f75b9c1a775f4d4bac1f2db6e60246ab8020b646cef746f",
+    "offset": 973,
+    "verbatim_window": "Điều 14. Hình thức hợp đồng lao động \n1. Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành \n02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường \nhợp quy định tại khoản 2 Điều này. \nHợp đồng lao động được giao kết thông qua phương tiện điện tử dưới hình \nthức thông điệp dữ ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.17": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 8,
+    "page_text_sha256": "575fec7741ed1da632cd151ccd3324fd67ba763625b0edd2c04f5cfddd04dd26",
+    "offset": 649,
+    "verbatim_window": "Điều 17. Hành vi người sử dụng lao động không được làm khi giao kết, \nthực hiện hợp đồng lao động \n1. Giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động. \n2. Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc \ntài sản khác cho việc thực hiện hợp đồng lao động. \n3. Buộc người lao ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.21": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 10,
+    "page_text_sha256": "636cf2ae388426cd47a8ec59b7bc53aa13cbef8d1c37309b55ba4284e2a3ce87",
+    "offset": 40,
+    "verbatim_window": "Điều 21. Nội dung hợp đồng lao động \n1. Hợp đồng lao động phải có những nội dung chủ yếu sau đây: \na) Tên, địa chỉ của người sử dụng lao động và họ tên, chức danh của người \ngiao kết hợp đồng lao động bên phía người sử dụng lao động; \nb) Họ tên, ngày tháng năm sinh, giới tính, nơi cư trú, số thẻ Căn cước công \ndân, Chứ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.24": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 11,
+    "page_text_sha256": "456683a75907d20c9fe7a63e13a7e53e42a4dd2929fb3bf44a1317f56de69204",
+    "offset": 589,
+    "verbatim_window": "Điều 24. Thử việc \n1. Người sử dụng lao động và người lao động có thể thỏa thuận nội dung thử \nviệc ghi trong hợp đồng lao động hoặc thỏa thuận về thử việc bằng việc giao kết \nhợp đồng thử việc. \n2. Nội dung chủ yếu của hợp đồng thử việc gồm thời gian thử việc và nội \ndung quy định tại các điểm a, b, c, đ, g và h khoản",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.25": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 11,
+    "page_text_sha256": "456683a75907d20c9fe7a63e13a7e53e42a4dd2929fb3bf44a1317f56de69204",
+    "offset": 1044,
+    "verbatim_window": "Điều 25. Thời gian thử việc \nThời gian thử việc do hai bên thỏa thuận căn cứ vào tính chất và mức độ \nphức tạp của công việc nhưng chỉ được thử việc một lần đối với một công việc và \nbảo đảm điều kiện sau đây: \n1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp \ntheo quy định của Luật Doanh nghiệp, ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.26": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 11,
+    "page_text_sha256": "456683a75907d20c9fe7a63e13a7e53e42a4dd2929fb3bf44a1317f56de69204",
+    "offset": 1779,
+    "verbatim_window": "Điều 26. Tiền lương thử việc \nTiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận \nnhưng ít nhất phải bằng 85% mức lương của công việc đó. \nĐiều 27. Kết thúc thời gian thử việc \n1. Khi kết thúc thời gian thử việc, người sử dụng lao động phải thông báo \nkết quả thử việc cho người lao động. \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.27": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 11,
+    "page_text_sha256": "456683a75907d20c9fe7a63e13a7e53e42a4dd2929fb3bf44a1317f56de69204",
+    "offset": 1944,
+    "verbatim_window": "Điều 27. Kết thúc thời gian thử việc \n1. Khi kết thúc thời gian thử việc, người sử dụng lao động phải thông báo \nkết quả thử việc cho người lao động. \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.29": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 12,
+    "page_text_sha256": "c93ba7e7d741bd06ef74e53d38d1b0b7fa1cae5263394eeb75ac1df0e04d4023",
+    "offset": 845,
+    "verbatim_window": "Điều 29. Chuyển người lao động làm công việc khác so với hợp đồng lao động \n1. Khi gặp khó khăn đột xuất do thiên tai, hỏa hoạn, dịch bệnh nguy hiểm, \náp dụng biện pháp ngăn ngừa, khắc phục tai nạn lao động, bệnh nghề nghiệp, sự \ncố điện, nước hoặc do nhu cầu sản xuất, kinh doanh thì người sử dụng lao động \nđược quyền ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.33": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 14,
+    "page_text_sha256": "236b3968dbcdcbc3954d0f8de7e99d91e3bb5ed18c3e29f5ba891994ad086994",
+    "offset": 203,
+    "verbatim_window": "Điều 33. Sửa đổi, bổ sung hợp đồng lao động \n1. Trong quá trình thực hiện hợp đồng lao động, nếu bên nào có yêu cầu sửa \nđổi, bổ sung nội dung hợp đồng lao động thì phải báo cho bên kia biết trước ít \nnhất 03 ngày làm việc về nội dung cần sửa đổi, bổ sung. \n2. Trường hợp hai bên thỏa thuận được thì việc sửa đổi, bổ sun",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.36": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 16,
+    "page_text_sha256": "6bdbdc197de4a7ef0985f2a805b18a95b7199ff689ecd3b12eb0092b69bf7954",
+    "offset": 40,
+    "verbatim_window": "Điều 36. Quyền đơn phương chấm dứt hợp đồng lao động của người sử \ndụng lao động \n1. Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao \nđộng trong trường hợp sau đây: \na) Người lao động thường xuyên không hoàn thành công việc theo hợp đồng \nlao động được xác định theo tiêu chí đánh giá mức độ hoàn thành ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.37": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 17,
+    "page_text_sha256": "23096e85cc196631c757770e349c6f7451c2967ac6ddb8f288246721e90e76c7",
+    "offset": 483,
+    "verbatim_window": "Điều 37. Trường hợp người sử dụng lao động không được thực hiện \nquyền đơn phương chấm dứt hợp đồng lao động \n1. Người lao động ốm đau hoặc bị tai nạn, bệnh nghề nghiệp đang điều trị, \nđiều dưỡng theo chỉ định của cơ sở khám bệnh, chữa bệnh có thẩm quyền, trừ \ntrường hợp quy định tại điểm b khoản 1 Điều 36 của Bộ luật ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.39": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 17,
+    "page_text_sha256": "23096e85cc196631c757770e349c6f7451c2967ac6ddb8f288246721e90e76c7",
+    "offset": 1258,
+    "verbatim_window": "Điều 39. Đơn phương chấm dứt hợp đồng lao động trái pháp luật \nĐơn phương chấm dứt hợp đồng lao động trái pháp luật là trường hợp chấm dứt \nhợp đồng lao động không đúng quy định tại các điều 35, 36 và 37 của Bộ luật này. \nĐiều 40. Nghĩa vụ của người lao động khi đơn phương chấm dứt hợp \nđồng lao động trái pháp luật \n1.",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.46": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 20,
+    "page_text_sha256": "438b353b47245cfd742fed73e81ebf75683222870d8ca5ae449eaf1106346323",
+    "offset": 994,
+    "verbatim_window": "Điều 46. Trợ cấp thôi việc \n1. Khi hợp đồng lao động chấm dứt theo quy định tại các khoản 1, 2, 3, 4, \n6, 7, 9 và 10 Điều 34 của Bộ luật này thì người sử dụng lao động có trách nhiệm \ntrả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên cho mình từ \nđủ 12 tháng trở lên, mỗi năm làm việc được trợ cấp một nử",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.47": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 20,
+    "page_text_sha256": "438b353b47245cfd742fed73e81ebf75683222870d8ca5ae449eaf1106346323",
+    "offset": 2036,
+    "verbatim_window": "Điều 47. Trợ cấp mất việc làm \n1. Người sử dụng lao động trả trợ cấp mất việc làm cho người lao động đã \nlàm việc thường xuyên cho mình từ đủ 12 tháng trở lên mà bị mất việc làm theo \nquy định tại khoản 11 Điều 34 của Bộ luật này, cứ mỗi năm làm việc trả 01 tháng \ntiền lương nhưng ít nhất bằng 02 tháng tiền lương.  \n2.",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.48": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 21,
+    "page_text_sha256": "d939cbf4655c6abbce276e3d51f7ae6781ca6aeb1917b5690539fc3dbd6dc2e6",
+    "offset": 429,
+    "verbatim_window": "Điều 48. Trách nhiệm khi chấm dứt hợp đồng lao động \n1. Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, \nhai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi \ncủa mỗi bên, trừ trường hợp sau đây có thể kéo dài nhưng không được quá 30 ngày: \na) Người sử dụng lao động ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.49": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 21,
+    "page_text_sha256": "d939cbf4655c6abbce276e3d51f7ae6781ca6aeb1917b5690539fc3dbd6dc2e6",
+    "offset": 1839,
+    "verbatim_window": "Điều 49. Hợp đồng lao động vô hiệu \n1. Hợp đồng lao động vô hiệu toàn bộ trong trường hợp sau đây: \na) Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật; \nb) Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm \nnguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này;  \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.50": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 22,
+    "page_text_sha256": "d10bbf440de6c6458a7bc46cc15349d50ce91fe238ed3af57e7dbed3fb76bafb",
+    "offset": 181,
+    "verbatim_window": "Điều 50. Thẩm quyền tuyên bố hợp đồng lao động vô hiệu \nTòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu. \nĐiều 51. Xử lý hợp đồng lao động vô hiệu \n1. Khi hợp đồng lao động bị tuyên bố vô hiệu từng phần thì xử lý như sau: \na) Quyền, nghĩa vụ và lợi ích của hai bên được giải quyết theo thỏa ước lao \nđộng tập",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.51": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 22,
+    "page_text_sha256": "d10bbf440de6c6458a7bc46cc15349d50ce91fe238ed3af57e7dbed3fb76bafb",
+    "offset": 299,
+    "verbatim_window": "Điều 51. Xử lý hợp đồng lao động vô hiệu \n1. Khi hợp đồng lao động bị tuyên bố vô hiệu từng phần thì xử lý như sau: \na) Quyền, nghĩa vụ và lợi ích của hai bên được giải quyết theo thỏa ước lao \nđộng tập thể đang áp dụng; trường hợp không có thỏa ước lao động tập thể thì \nthực hiện theo quy định của pháp luật; \nb) Hai b",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.94": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 38,
+    "page_text_sha256": "1617698c10764254121cbd9245c4cade0773ae8e92334a4a057d1795b2134dca",
+    "offset": 1736,
+    "verbatim_window": "Điều 94. Nguyên tắc trả lương \n1. Người sử dụng lao động phải trả lương trực tiếp, đầy đủ, đúng hạn cho \nngười lao động. Trường hợp người lao động không thể nhận lương trực tiếp thì \nngười sử dụng lao động có thể trả lương cho người được người lao động ủy quyền \nhợp pháp. \n2. Người sử dụng lao động không được hạn chế h",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.95": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 39,
+    "page_text_sha256": "52ec4f89c1edeabce70b95b093e7739fd4ca343b7702e80f9cb3cff03f1aefb8",
+    "offset": 40,
+    "verbatim_window": "Điều 95. Trả lương \n1. Người sử dụng lao động trả lương cho người lao động căn cứ vào tiền \nlương đã thỏa thuận, năng suất lao động và chất lượng thực hiện công việc. \n2. Tiền lương ghi trong hợp đồng lao động và tiền lương trả cho người lao \nđộng bằng tiền Đồng Việt Nam, trường hợp người lao động là người nước ngoài \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.96": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 39,
+    "page_text_sha256": "52ec4f89c1edeabce70b95b093e7739fd4ca343b7702e80f9cb3cff03f1aefb8",
+    "offset": 629,
+    "verbatim_window": "Điều 96. Hình thức trả lương \n1. Người sử dụng lao động và người lao động thỏa thuận về hình thức trả \nlương theo thời gian, sản phẩm hoặc khoán.  \n2. Lương được trả bằng tiền mặt hoặc trả qua tài khoản cá nhân của người \nlao động được mở tại ngân hàng.  \nTrường hợp trả lương qua tài khoản cá nhân của người lao động đư",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.97": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 39,
+    "page_text_sha256": "52ec4f89c1edeabce70b95b093e7739fd4ca343b7702e80f9cb3cff03f1aefb8",
+    "offset": 1117,
+    "verbatim_window": "Điều 97. Kỳ hạn trả lương \n1. Người lao động hưởng lương theo giờ, ngày, tuần thì được trả lương sau \ngiờ, ngày, tuần làm việc hoặc được trả gộp do hai bên thỏa thuận nhưng không \nquá 15 ngày phải được trả gộp một lần. \n2. Người lao động hưởng lương theo tháng được trả một tháng một lần hoặc \nnửa tháng một lần. Thời đi",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.98": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 40,
+    "page_text_sha256": "4b23003d9dde7e827eec21e4b6f5eee12db34bacc3895b5226184f4f77622330",
+    "offset": 40,
+    "verbatim_window": "Điều 98. Tiền lương làm thêm giờ, làm việc vào ban đêm \n1. Người lao động làm thêm giờ được trả lương tính theo đơn giá tiền lương \nhoặc tiền lương thực trả theo công việc đang làm như sau: \na) Vào ngày thường, ít nhất bằng 150%; \nb) Vào ngày nghỉ hằng tuần, ít nhất bằng 200%; \nc) Vào ngày nghỉ lễ, tết, ngày nghỉ có hư",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.102": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 41,
+    "page_text_sha256": "0922f7847925b32dec7d5d2443add97b39480f69cd2b4ea6c502dc486db16a0f",
+    "offset": 1309,
+    "verbatim_window": "Điều 102. Khấu trừ tiền lương \n1. Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động \nđể bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng \nlao động theo quy định tại Điều 129 của Bộ luật này. \n2. Người lao động có quyền được biết lý do khấu trừ tiền lương của mình. \n3",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.124": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 49,
+    "page_text_sha256": "58dbd147c131b72858629301ce859078cef536d05df34d1abbf7cac5b5ee3ada",
+    "offset": 1097,
+    "verbatim_window": "Điều 124. Hình thức xử lý kỷ luật lao động \n1. Khiển trách. \n2. Kéo dài thời hạn nâng lương không quá 06 tháng.  \n3. Cách chức. \n4. Sa thải. \nĐiều 125. Áp dụng hình thức xử lý kỷ luật sa thải \nHình thức xử lý kỷ luật sa thải được người sử dụng lao động áp dụng trong \ntrường hợp sau đây: \n1. Người lao động có hành vi tr",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.125": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 49,
+    "page_text_sha256": "58dbd147c131b72858629301ce859078cef536d05df34d1abbf7cac5b5ee3ada",
+    "offset": 1239,
+    "verbatim_window": "Điều 125. Áp dụng hình thức xử lý kỷ luật sa thải \nHình thức xử lý kỷ luật sa thải được người sử dụng lao động áp dụng trong \ntrường hợp sau đây: \n1. Người lao động có hành vi trộm cắp, tham ô, đánh bạc, cố ý gây thương \ntích, sử dụng ma tuý tại nơi làm việc; \n2. Người lao động có hành vi tiết lộ bí mật kinh doanh, bí ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.127": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 50,
+    "page_text_sha256": "4a87faa30840105120a85edf5bb770552058d56eea6d67e2943e2957cde10e5d",
+    "offset": 946,
+    "verbatim_window": "Điều 127. Các hành vi bị nghiêm cấm khi xử lý kỷ luật lao động \n1. Xâm phạm sức khỏe, danh dự, tính mạng, uy tín, nhân phẩm của người \nlao động. \n2. Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động. \n3. Xử lý kỷ luật lao động đối với người lao động có hành vi vi phạm không \nđược quy định trong nội quy lao động hoặ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.129": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 51,
+    "page_text_sha256": "2c8e947bb0e6809f35464f4ddf785b934de9cddcf1c47a3d191704c8dbfcb0b7",
+    "offset": 69,
+    "verbatim_window": "Điều 129. Bồi thường thiệt hại \n1. Người lao động làm hư hỏng dụng cụ, thiết bị hoặc có hành vi khác gây \nthiệt hại tài sản của người sử dụng lao động thì phải bồi thường theo quy định của \npháp luật hoặc nội quy lao động của người sử dụng lao động. \nTrường hợp người lao động gây thiệt hại không nghiêm trọng do sơ suất",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.130": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 51,
+    "page_text_sha256": "2c8e947bb0e6809f35464f4ddf785b934de9cddcf1c47a3d191704c8dbfcb0b7",
+    "offset": 1279,
+    "verbatim_window": "Điều 130. Xử lý bồi thường thiệt hại \n1. Việc xem xét, quyết định mức bồi thường thiệt hại phải căn cứ vào lỗi, \nmức độ thiệt hại thực tế và hoàn cảnh thực tế gia đình, nhân thân và tài sản của \nngười lao động. \n2. Chính phủ quy định trình tự, thủ tục, thời hiệu xử lý việc bồi thường thiệt hại. \nĐiều 131. Khiếu nại về ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.137": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 53,
+    "page_text_sha256": "0845f69544d6aee6505262110d10b79a1f236e31ad9f5b1fdc8be827bdff18cb",
+    "offset": 484,
+    "verbatim_window": "Điều 137. Bảo vệ thai sản \n1. Người sử dụng lao động không được sử dụng người lao động làm việc ban \nđêm, làm thêm giờ và đi công tác xa trong trường hợp sau đây: \na) Mang thai từ tháng thứ 07 hoặc từ tháng thứ 06 nếu làm việc ở vùng cao, \nvùng sâu, vùng xa, biên giới, hải đảo; \nb) Đang nuôi con dưới 12 tháng tuổi, trừ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.138": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 53,
+    "page_text_sha256": "0845f69544d6aee6505262110d10b79a1f236e31ad9f5b1fdc8be827bdff18cb",
+    "offset": 2319,
+    "verbatim_window": "Điều 138. Quyền đơn phương chấm dứt, tạm hoãn hợp đồng lao động \ncủa lao động nữ mang thai \n1. Lao động nữ mang thai nếu có xác nhận của cơ sở khám bệnh, chữa bệnh \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.187": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 72,
+    "page_text_sha256": "2bd97fe10d3764cb098780b3f2b4f4261a7dc75a832f6a2658c0e0c97d8dcdc0",
+    "offset": 1711,
+    "verbatim_window": "Điều 187. Thẩm quyền giải quyết tranh chấp lao động cá nhân \nCơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động cá \nnhân bao gồm: \n1. Hòa giải viên lao động; \n2. Hội đồng trọng tài lao động; \n3. Tòa án nhân dân. \nĐiều 188. Trình tự, thủ tục hòa giải tranh chấp lao động cá nhân của hòa \ngiải viên lao",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L02.188": {
+    "artifact": "L02",
+    "pdf_sha256": "9f0ead44c45112ca46882b01036179c23772d1494f7af32024c07f2366a62d27",
+    "pdf_page": 72,
+    "page_text_sha256": "2bd97fe10d3764cb098780b3f2b4f4261a7dc75a832f6a2658c0e0c97d8dcdc0",
+    "offset": 1944,
+    "verbatim_window": "Điều 188. Trình tự, thủ tục hòa giải tranh chấp lao động cá nhân của hòa \ngiải viên lao động \n1. Tranh chấp lao động cá nhân phải được giải quyết thông qua thủ tục hòa \ngiải của hòa giải viên lao động trước khi yêu cầu Hội đồng trọng tài lao động hoặc \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L13.4": {
+    "artifact": "L13",
+    "pdf_sha256": "b2b7e891bec31090825b93cd4e3d582cb4c779d34aca5e32e5234d9023efc853",
+    "pdf_page": 5,
+    "page_text_sha256": "62a1e06081100a0552fb2ce9f238db5b4f7dee6536060224383cbce7696ec24b",
+    "offset": 3,
+    "verbatim_window": "Điều 4. Bảo vệ bí mật kinh doanh, bí mật công nghệ  \n1. Khi người lao động làm việc có liên quan trực tiếp đến bí mật kinh \ndoanh, bí mật công nghệ theo quy định của pháp luật thì người sử dụng lao động \ncó quyền thỏa thuận với người lao động về nội dung bảo vệ bí mật kinh doanh, \nbí mật công nghệ trong hợp đồng lao độ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L14.2": {
+    "artifact": "L14",
+    "pdf_sha256": "d46db2fcf0a62e8d788f99612071c881bbba0e00ec1992691f615fd1832ce8e8",
+    "pdf_page": 1,
+    "page_text_sha256": "c56ff479390b03b0027aaf030cd49d3146810a828141192160235f2325305fc0",
+    "offset": 771,
+    "verbatim_window": "Điều 2. Đối tượng tham gia bảo hiểm xã hội bắt buộc và bảo hiểm xã hội \ntự nguyện \n1. Người lao động là công dân Việt Nam thuộc đối tượng tham gia bảo hiểm \nxã hội bắt buộc bao gồm: \na) Người làm việc theo hợp đồng lao động không xác định thời hạn, hợp đồng \nlao động xác định thời hạn có thời hạn từ đủ 01 tháng trở lên",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L14.31": {
+    "artifact": "L14",
+    "pdf_sha256": "d46db2fcf0a62e8d788f99612071c881bbba0e00ec1992691f615fd1832ce8e8",
+    "pdf_page": 23,
+    "page_text_sha256": "16cd6379e53f83733225d210c2bd0595b27dd4d9441e5d5026a4cd6402b0786f",
+    "offset": 518,
+    "verbatim_window": "Điều 31. Căn cứ đóng bảo hiểm xã hội  \n1. Tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc được quy định như sau: \na) Người lao động thuộc đối tượng thực hiện chế độ tiền lương do Nhà nước \nquy định thì tiền lương làm căn cứ đóng bảo hiểm xã hội là tiền lương tháng theo \nchức vụ, chức danh, ngạch, bậc, cấp bậc quân ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L14.33": {
+    "artifact": "L14",
+    "pdf_sha256": "d46db2fcf0a62e8d788f99612071c881bbba0e00ec1992691f615fd1832ce8e8",
+    "pdf_page": 24,
+    "page_text_sha256": "8d73ab9ab820812689a050b721b2755d884ebd4cf32bf1d31c29f0802066108c",
+    "offset": 529,
+    "verbatim_window": "Điều 33. Mức đóng, phương thức và thời hạn đóng bảo hiểm xã hội bắt \nbuộc của người lao động \n1. Mức đóng và phương thức đóng của đối tượng quy định tại các điểm a, b, c, \nd, i, k và l khoản 1 và khoản 2 Điều 2 của Luật này được quy định như sau: \na) Mức đóng hằng tháng bằng 8% tiền lương làm căn cứ đóng bảo hiểm xã hộ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L14.34": {
+    "artifact": "L14",
+    "pdf_sha256": "d46db2fcf0a62e8d788f99612071c881bbba0e00ec1992691f615fd1832ce8e8",
+    "pdf_page": 26,
+    "page_text_sha256": "72241df29558e100f66e4d26b0627ae343f60a0cd11172565af96970049f8e76",
+    "offset": 825,
+    "verbatim_window": "Điều 34. Mức đóng, phương thức và thời hạn đóng bảo hiểm xã hội bắt \nbuộc của người sử dụng lao động \n1. Người sử dụng lao động hằng tháng đóng bảo hiểm xã hội bắt buộc tính trên \ntiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc của đối tượng quy định tại \ncác điểm a, b, c, d, i, k và l khoản 1 và khoản 2 Điều 2 của",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L17.6": {
+    "artifact": "L17_G01",
+    "pdf_sha256": "04ab0a7e57f5bb6574a75298783377b56544cdd0ae47e9d47c7d05c5d2a998fb",
+    "pdf_page": 7,
+    "page_text_sha256": "3591bbf6846b6c51dc9e827d0d1722a0cfb168f4854c6941c699d7f61c8f6634",
+    "offset": 48,
+    "verbatim_window": "Điều 6. Mức đóng, mức hỗ trợ đóng và trách nhiệm đóng bảo hiểm y tế \n1. Mức đóng do người sử dụng lao động đóng hoặc người lao động đóng hoặc \ncùng đóng được quy định như sau: \na) Mức đóng hằng tháng của đối tượng quy định tại các điểm a, c, d và e \nkhoản 1 Điều 12 của Luật Bảo hiểm y tế bằng 4,5% tiền lương tháng làm ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L17.7": {
+    "artifact": "L17_G01",
+    "pdf_sha256": "04ab0a7e57f5bb6574a75298783377b56544cdd0ae47e9d47c7d05c5d2a998fb",
+    "pdf_page": 9,
+    "page_text_sha256": "71f6c856f50251235ae4d1d7909af58ce2eb5e30b07a7f27a1f822c6b19e3793",
+    "offset": 1502,
+    "verbatim_window": "Điều 7. Phương thức, trách nhiệm đóng bảo hiểm y tế của một số đối tượng \n1. Đối với người đang hưởng lương hưu, trợ cấp mất sức lao động, trợ cấp bảo \nhiểm xã hội hằng tháng do ngân sách nhà nước bảo đảm quy định tại khoản 2, \nđiểm q khoản 3 Điều 12 của Luật Bảo hiểm y tế và khoản 1 Điều 5 Nghị định này, \nhằng tháng, ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L19.31": {
+    "artifact": "L19_G01",
+    "pdf_sha256": "63cf9e29dc924956a1dcc6e28dab4ba9b518866241d0eaddca07f7e168761cc7",
+    "pdf_page": 14,
+    "page_text_sha256": "d5efaf5128cab40ff1aef1cdba226e4b6e8a34dd88d98626b576ad0920905868",
+    "offset": 1692,
+    "verbatim_window": "Điều 31. Đối tượng tham gia bảo hiểm thất nghiệp  \n1. Người lao động thuộc đối tượng tham gia bảo hiểm thất nghiệp bao gồm: \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L19.32": {
+    "artifact": "L19_G01",
+    "pdf_sha256": "63cf9e29dc924956a1dcc6e28dab4ba9b518866241d0eaddca07f7e168761cc7",
+    "pdf_page": 16,
+    "page_text_sha256": "15f0fb9615fa3788a08ae309eaee13704b55c00fc60ff25b7c57d02dec2e9c5a",
+    "offset": 95,
+    "verbatim_window": "Điều 32. Tham gia bảo hiểm thất nghiệp \n1. Việc xác định đối tượng tham gia bảo hiểm thất nghiệp, đăng ký tham gia \nbảo hiểm thất nghiệp, điều chỉnh thông tin đăng ký kê khai tham gia bảo hiểm thất \nnghiệp được thực hiện đồng bộ với việc xác định đối tượng tham gia bảo hiểm xã \nhội bắt buộc, đăng ký tham gia bảo hiểm x",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L21.7": {
+    "artifact": "L21",
+    "pdf_sha256": "866cb5dd3089665c6c261996de1c5d6bf09d35d0aa1079dcb9ad36b7c61b5e66",
+    "pdf_page": 5,
+    "page_text_sha256": "2668ca4040bf848e4c684156a198b242d3d595018fd2517b2a8b0ddeed68233f",
+    "offset": 519,
+    "verbatim_window": "Điều 7. Quyền và nghĩa vụ về an toàn, vệ sinh lao động của người sử dụng \nlao động \n1.Người sử dụng lao động có quyền sau đây: \na) Yêu cầu người lao động phải chấp hành các nội quy, quy trình, biện pháp \nbảo đảm an toàn, vệ sinh lao động tại nơi làm việc; \nb) Khen thưởng người lao động chấp hành tốt và kỷ luật người la",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L21.21": {
+    "artifact": "L21",
+    "pdf_sha256": "866cb5dd3089665c6c261996de1c5d6bf09d35d0aa1079dcb9ad36b7c61b5e66",
+    "pdf_page": 15,
+    "page_text_sha256": "0790db70a98486bd6b2238cfc898f5cd76f281ca2d0f581edc2a7cfea272fd5d",
+    "offset": 1164,
+    "verbatim_window": "Điều 21. Khám sức khỏe và điều trị bệnh nghề nghiệp cho người lao động \n1. Hàng năm, người sử dụng lao động phải tổ chức khám sức khỏe ít nhất một \nlần cho người lao động; đối với người lao động làm nghề, công việc nặng nhọc, \nđộc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm, người lao động là \nngười khuy",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L21.23": {
+    "artifact": "L21",
+    "pdf_sha256": "866cb5dd3089665c6c261996de1c5d6bf09d35d0aa1079dcb9ad36b7c61b5e66",
+    "pdf_page": 16,
+    "page_text_sha256": "01bc5f1bdfe5e38ff6a0d870dd2f0552c79c7308d066c527c160b9866a496bf6",
+    "offset": 1489,
+    "verbatim_window": "Điều 23.  Phương tiện bảo vệ cá nhân trong lao động \n1. Người lao động làm công việc có yếu tố nguy hiểm, yếu tố có hại được \nngười sử dụng lao động trang cấp đầy đủ phương tiện bảo vệ cá nhân và phải sử \ndụng trong quá trình làm việc. \n2. Người sử dụng lao động thực hiện các giải pháp về công nghệ, kỹ thuật, \nthiết bị",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L30.9": {
+    "artifact": "L30_G01",
+    "pdf_sha256": "226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e",
+    "pdf_page": 6,
+    "page_text_sha256": "497b492bba6107f6787b8642cb15d639d155856304ef9dbc69d7e716331201d9",
+    "offset": 1441,
+    "verbatim_window": "Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân \n1. Sự đồng ý của chủ thể dữ liệu cá nhân là việc chủ thể dữ liệu cá nhân cho \nphép xử lý dữ liệu cá nhân của mình, trừ trường hợp pháp luật có quy định khác. \n2. Sự đồng ý của chủ thể dữ liệu cá nhân chỉ có hiệu lực khi dựa trên sự tự \nnguyện và biết rõ các thông tin sau đ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L30.19": {
+    "artifact": "L30_G01",
+    "pdf_sha256": "226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e",
+    "pdf_page": 11,
+    "page_text_sha256": "6d2a6a1fae811f76a389b528288fe8516cf4f8b343b7a9827b901b7af468818a",
+    "offset": 1887,
+    "verbatim_window": "Điều 19. Xử lý dữ liệu cá nhân trong trường hợp không cần sự đồng ý của \nchủ thể dữ liệu cá nhân \n1. Các trường hợp xử lý dữ liệu cá nhân không cần sự đồng ý của chủ thể dữ \nliệu cá nhân bao gồm: \na) Để bảo vệ tính mạng, sức khỏe, danh dự, nhân phẩm, quyền, lợi ích hợp \npháp của chủ thể dữ liệu cá nhân hoặc người khác ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L30.20": {
+    "artifact": "L30_G01",
+    "pdf_sha256": "226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e",
+    "pdf_page": 12,
+    "page_text_sha256": "11bff5fe211099ac3435b237f54eaf9ec637b9d01b8769970b61b7a57f3c18eb",
+    "offset": 1533,
+    "verbatim_window": "Điều 20. Chuyển dữ liệu cá nhân xuyên biên giới \n1. Các trường hợp chuyển dữ liệu cá nhân xuyên biên giới bao gồm: \na) Chuyển dữ liệu cá nhân đang lưu trữ tại Việt Nam đến hệ thống lưu trữ dữ \nliệu đặt ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam; \nb) Cơ quan, tổ chức, cá nhân tại Việt Nam chuyển dữ liệu cá n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L30.25": {
+    "artifact": "L30_G01",
+    "pdf_sha256": "226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e",
+    "pdf_page": 16,
+    "page_text_sha256": "991c8f06354c5339e7d4592700337e4c72c04a8e4a5e3f1718baf229ed533aaa",
+    "offset": 1458,
+    "verbatim_window": "Điều 25. Bảo vệ dữ liệu cá nhân trong tuyển dụng, quản lý, sử dụng người \nlao động \n1. Trách nhiệm bảo vệ dữ liệu cá nhân của cơ quan, tổ chức, cá nhân trong \ntuyển dụng lao động được quy định như sau: \na) Chỉ được yêu cầu cung cấp các thông tin phục vụ cho mục đích tuyển dụng \ncủa cơ quan, tổ chức, cá nhân tuyển dụng ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L31.4": {
+    "artifact": "L31_G01",
+    "pdf_sha256": "f24747bf3c374b04901e66704423ea1e1a60460376c4d052d649ecc8a2a2f1eb",
+    "pdf_page": 2,
+    "page_text_sha256": "a735809b6ae040445eeef574499a5af7e6a7518bfbbbeceaeb49f4f6842c19a9",
+    "offset": 1172,
+    "verbatim_window": "Điều 4. Danh mục dữ liệu cá nhân nhạy cảm \n1. Dữ liệu cá nhân nhạy cảm bao gồm:  \na) Dữ liệu tiết lộ nguồn gốc chủng tộc, nguồn gốc dân tộc; \nb) Quan điểm về chính trị, tôn giáo, tín ngưỡng; \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L35.43": {
+    "artifact": "L35",
+    "pdf_sha256": "ab560daeae424731d6c817ec6bf302358694d6c411f72e2c06123dad4bb82e68",
+    "pdf_page": 57,
+    "page_text_sha256": "9b51b4d9a2c4461eae650a0825e8e65616246ce7a93d26a1a574186565b6c691",
+    "offset": 875,
+    "verbatim_window": "Điều 43. Vi phạm về chậm đóng bảo hiểm xã hội bắt buộc \n1. Phạt cảnh cáo đối với các hành vi quy định tại khoản 3 Điều này khi số \ntiền vi phạm tính tại thời điểm lập biên bản vi phạm hành chính dưới 400.000 đồng.  \n2. Phạt tiền đối với người sử dụng lao động khi có một trong các hành vi: \nkhông đăng ký hoặc đăng ký kh",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L35.44": {
+    "artifact": "L35",
+    "pdf_sha256": "ab560daeae424731d6c817ec6bf302358694d6c411f72e2c06123dad4bb82e68",
+    "pdf_page": 58,
+    "page_text_sha256": "2e35795bebd91a7c29cbce30fd8615462a7cacb4f9987c56167e644892a00059",
+    "offset": 1958,
+    "verbatim_window": "Điều 44. Vi phạm về trốn đóng bảo hiểm xã hội bắt buộc \n1. Phạt tiền đối với người sử dụng lao động có hành vi không đăng ký \nhoặc đăng ký không đầy đủ số người phải tham gia bảo hiểm xã hội bắt buộc \nsau thời hạn 60 ngày kể từ ngày hết thời hạn quy định tại khoản 1 Điều 28 của \nLuật Bảo hiểm xã hội theo một trong các ",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L36.38": {
+    "artifact": "L36_G01",
+    "pdf_sha256": "e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e",
+    "pdf_page": 12,
+    "page_text_sha256": "678c66360c6c815f4552fd0b14cc3a2345f01ec31f9e6a65f5c454caae3bcf52",
+    "offset": 642,
+    "verbatim_window": "Điều 38. Quyền về đời sống riêng tư, bí mật cá nhân, bí mật gia đình \n1. Đời sống riêng tư, bí mật cá nhân, bí mật gia đình là bất khả xâm phạm và \nđược pháp luật bảo vệ. \n2. Việc thu thập, lưu giữ, sử dụng, công khai thông tin liên quan đến đời sống \nriêng tư, bí mật cá nhân phải được người đó đồng ý, việc thu thập, l",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L36.117": {
+    "artifact": "L36_G01",
+    "pdf_sha256": "e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e",
+    "pdf_page": 32,
+    "page_text_sha256": "4bb50b43b17cdf591c2add1c316c368ab9cc7990d466f9536d28141e4b100d76",
+    "offset": 1897,
+    "verbatim_window": "Điều 117. Điều kiện có hiệu lực của giao dịch dân sự \n1. Giao dịch dân sự có hiệu lực khi có đủ các điều kiện sau đây: \n",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  },
+  "L36.123": {
+    "artifact": "L36_G01",
+    "pdf_sha256": "e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e",
+    "pdf_page": 34,
+    "page_text_sha256": "5dff979c4ed2f03c8d4f5fba49ffe9af2478ff290a2fd382c3727d8e4bf6fc28",
+    "offset": 240,
+    "verbatim_window": "Điều 123. Giao dịch dân sự vô hiệu do vi phạm điều cấm của luật, trái đạo \nđức xã hội \nGiao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật, trái đạo đức xã \nhội thì vô hiệu. \nĐiều cấm của luật là những quy định của luật không cho phép chủ thể thực \nhiện những hành vi nhất định.  \nĐạo đức xã hội là những ch",
+    "scope": "PAGE_WINDOW_ONLY_READ_WHOLE_PROVISION",
+    "runtime_admission": false
+  }
+}

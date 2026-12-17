@@ -1,0 +1,65 @@
+{
+  "scope": "TASKS_1_2_NEW_ARTIFACT_CHECKS_ONLY_NOT_RUNTIME_OR_LEGAL_ACCEPTANCE",
+  "reviewed_preparation_commit": "a175ead7db2aac9200b421298778c8185c7b0391",
+  "base_data_commit": "34dea228500229f6f2b1c1d536cfd140e0da2a69",
+  "pipeline_commit": "5ab952750a86c769e1df390e9d4847399fdc3c40",
+  "initial_structural_check_sha256": "7d5ed1b1918d7e8d728c44fd6d235e851901d20527babcb77960d31042139221",
+  "review_target_checks_before": {
+    "ND283_43_44_explicit": false,
+    "applicable_collective_agreement": false,
+    "v04_category_support_for_two_D2_labels": false
+  },
+  "review_target_checks_after": {
+    "ND283_43_44_explicit": true,
+    "applicable_collective_agreement": true,
+    "v04_category_support_for_two_D2_labels": true,
+    "discrimination_art5_explicit": true,
+    "C5_units_explicit": true,
+    "sources_linked_Git_blob_hashes": true,
+    "all_facts_uncollected_current_gold_unknown": true
+  },
+  "Git_checkout_EOL_hashes_corrected": [
+    "P_RISK_TAXONOMY",
+    "P_BRD",
+    "P_SRS",
+    "P_HISTORY_M2_NOT_CURRENT_SUPPORT"
+  ],
+  "rows": 26,
+  "risk_labels": 21,
+  "priority_rows": {
+    "P0": 20,
+    "P1": 6
+  },
+  "source_rows": {
+    "MISSING": 8,
+    "PARTIAL": 18
+  },
+  "all_current_gold_support": "UNKNOWN_NOT_RECOUNTED",
+  "all_human_legal_reviews": "PENDING",
+  "new_model_requests": 0,
+  "D1_scorer_runs": 0,
+  "D3_runs": 0,
+  "T1_T2_opened": false,
+  "old_tests_rerun": false,
+  "new_runtime_code": false,
+  "new_law_imports": false,
+  "holds": {
+    "HOLD_RUNTIME": 16,
+    "ATVSLD_HOLD_REPRODUCIBILITY": 2,
+    "BR011_BR015_runtime_citation": "HOLD",
+    "C5": "INCOMPLETE_FIRST_ATTEMPT",
+    "C6": "OPEN",
+    "X25": "PENDING_INDEPENDENT_SIGNOFF",
+    "ND293_runtime": "EXCLUDED"
+  },
+  "pushed": false,
+  "merged": false,
+  "material_file_sha256": {
+    "SCOPE.md": "5b7690be0f79908612e34e95ad8722e60b6585969924e829d34dad842717b198",
+    "RISK_COVERAGE.csv": "232ee2ec917d6e72b4826e301fc1a499c371e2d8fa81a9a6cc095bc29febb3e5",
+    "PRIORITY_BACKLOG.md": "5e476741d4aad1078dd2c160e523a0c8c8fd8ac718b3770779fd994175180e3b",
+    "BASELINE_RECEIPTS.json": "2fb836caa8f75f110c893b176ad4f72e1a4c92320df83895b054bb4ff6f61153",
+    "evidence/CITATION_METADATA.json": "a691b51c0495427d11adcd40ba6b50f8b8fffbb20a4bb94dbeca036c88611411",
+    "evidence/HISTORICAL_SUPPORT_V04.json": "202097d0183c2971aee66a89720c473440f5fb7ba9fedf5fbfd425e65b5cbefd"
+  }
+}

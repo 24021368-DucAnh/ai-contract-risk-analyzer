@@ -1,0 +1,5 @@
+﻿case_id,role,graph,pipeline_sha,data_sha,corpus_sha,risk_prompt,prediction_file_sha,receipt_sha,status
+,EMPLOYEE,OFF,,,,,,,NOT_RUN
+,EMPLOYEE,ON,,,,,,,NOT_RUN
+,EMPLOYER,OFF,,,,,,,NOT_RUN
+,EMPLOYER,ON,,,,,,,NOT_RUN

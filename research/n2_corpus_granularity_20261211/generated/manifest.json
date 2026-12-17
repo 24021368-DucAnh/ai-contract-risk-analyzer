@@ -1,0 +1,44 @@
+{
+  "files_sha256": {
+    "review_queue.jsonl": "90697822e92692daff5f3080351138914b7ac90bdb3bddaf81a5944ed487d93e",
+    "units.jsonl": "b3843f7c180092daa1ba8b22e664c4e21e1fa77f8feed0435ba08f0c150b3658"
+  },
+  "generator_sha256": "ca9637a00ce8829f4a11ba94671f9afe5c0ce2c988f01baf9f29a4dc515853d4",
+  "holds": {
+    "ATVSLD": "2_HOLD_REPRODUCIBILITY_STOP",
+    "BR011_BR015": "CITATION_HOLD",
+    "C5": "INCOMPLETE_FIRST_ATTEMPT",
+    "C6": "OPEN",
+    "HOLD_RUNTIME": 16,
+    "ND293": "EXCLUDED_FROM_RUNTIME",
+    "X25": "PENDING_INDEPENDENT_SIGNOFF"
+  },
+  "inputs_sha256": "ea0945441cd7660aac0250b8e95a355ce1168fcf10f56bbb9e4f401a0098a118",
+  "legal_acceptance": false,
+  "retrieval_eligible": false,
+  "runtime_authorized": false,
+  "schema": "N2_STRUCTURAL_PREVIEW_V1_NOT_RUNTIME_CORPUS",
+  "stats": {
+    "model_calls": 0,
+    "new_gold": 0,
+    "new_law_sources": 0,
+    "pending_by_code": {
+      "DISPLAY_LINE_JOINS_NOT_PARAGRAPH_ADJUDICATION": 48,
+      "LEGAL_AND_EFFECTIVITY_REVIEW_PENDING": 49,
+      "MISSING_ARTICLE_CONTEXT": 2,
+      "UNNUMBERED_ARTICLE": 11,
+      "UNNUMBERED_LIST_REQUIRES_REVIEW": 1
+    },
+    "pending_records": 111,
+    "runtime_authorized_units": 0,
+    "sources": 49,
+    "units": 255,
+    "units_by_kind": {
+      "ARTICLE": 47,
+      "CLAUSE": 132,
+      "INHERITED_CLAUSE": 2,
+      "POINT": 74
+    }
+  },
+  "status": "PROVISIONAL_AI_ASSISTED"
+}

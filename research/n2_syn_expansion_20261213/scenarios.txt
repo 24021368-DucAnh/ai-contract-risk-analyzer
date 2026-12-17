@@ -1,0 +1,71 @@
+002|PROBATION|Thỏa thuận thử việc|Kiểm tra lịch sử cùng công việc, trình độ yêu cầu, thời gian và tỷ lệ lương.|lịch sử thử việc cùng vị trí
+Vị trí yêu cầu bằng đại học. B chưa thử việc này tại A. Hai bên thử việc một lần trong 30 ngày đầu, hưởng đủ lương công việc.
+Vị trí yêu cầu bằng đại học. B đã hoàn tất một đợt thử việc 30 ngày tại A cho đúng vị trí này. Hai bên tiếp tục thử thêm 30 ngày đầu hợp đồng, hưởng đủ lương công việc.
+B từng thử việc thủ kho tại A. Lần này B thử việc ở vị trí mới yêu cầu bằng đại học trong 30 ngày đầu, hưởng đủ lương công việc.
+Hai bên thử việc 30 ngày đầu cho vị trí yêu cầu bằng đại học, hưởng đủ lương công việc. Hồ sơ các đợt thử việc trước sẽ được bổ sung sau.
+Vị trí yêu cầu bằng đại học. B chưa thử việc này tại A. Hai bên thử việc 60 ngày liên tiếp kể từ ngày bắt đầu, lương bằng 85% mức của công việc.
+A và B miễn thử việc vì B đã đạt yêu cầu trong đợt trước tại A cho cùng chức danh yêu cầu bằng đại học. Tuy nhiên, phiếu tiếp nhận kèm điều này quy định B phải thử lại 30 ngày với đủ lương.
+
+005|PAYMENT_TIMING_METHOD|Lệnh chi lương|Phân biệt thời điểm nhận, bên chịu phí, lý do chậm và thỏa thuận riêng.|bên chịu phí chuyển lương
+A trả lương tháng vào ngày 05 tháng sau qua tài khoản của B. A thanh toán cả phí mở tài khoản và phí chuyển lương.
+A trả lương tháng vào ngày 05 tháng sau qua tài khoản của B. A trừ phí mở tài khoản và phí chuyển lương vào số tiền thực nhận của B.
+A trả tiền mặt cho B vào ngày 05 tháng sau, có ký nhận. Sau khi nhận, B tự gửi tiền về nhà và chịu phí dịch vụ đó.
+A trả lương tháng vào ngày 05 tháng sau qua tài khoản của B. Bảng phân bổ phí chuyển lương sẽ được hai bên lập sau.
+A trả lương tháng vào ngày 05 tháng sau qua tài khoản của B và trả phí ngân hàng. Nếu ngày 05 là ngày nghỉ, A phát lệnh hôm trước nhưng tiền có thể đến hôm sau.
+A trả lương tháng vào ngày 05 tháng sau qua tài khoản của B và chịu toàn bộ phí chuyển. Mục quyết toán tại điều này lại yêu cầu thu đủ phí chuyển lương từ B sau mỗi kỳ.
+
+008|SOCIAL_INSURANCE|Kê khai bảo hiểm xã hội|Đối chiếu diện tham gia, thứ tự giao kết, hưu trí và kỳ đóng theo từng chế độ.|tình trạng hưởng lương hưu
+B là công dân Việt Nam, chỉ có hợp đồng này, chưa hưởng lương hưu. A lập hồ sơ bảo hiểm xã hội từ tháng đầu, kê khai lương công việc cùng khoản bổ sung cố định.
+B là công dân Việt Nam, chỉ có hợp đồng này, chưa hưởng lương hưu. Theo đề nghị nhận tiền mặt của B, A thay toàn bộ việc tham gia bảo hiểm xã hội bằng khoản trả thêm hằng tháng.
+B là công dân Việt Nam đang hưởng lương hưu hằng tháng, chỉ có hợp đồng này. A tiếp nhận quyết định hưởng và đối chiếu chế độ chi trả riêng trước kỳ lương đầu.
+B là công dân Việt Nam, chỉ có hợp đồng này. Hồ sơ hưu trí còn chờ đối chiếu. A dự kiến chi tiền thay phần bảo hiểm xã hội từ tháng đầu.
+B là công dân Việt Nam chưa hưởng lương hưu, còn hợp đồng tại nơi khác ký cùng ngày. A đề nghị xác minh giờ ký và thời điểm có hiệu lực của từng hợp đồng trước khi lập hồ sơ tháng đầu.
+B là công dân Việt Nam, chỉ có hợp đồng này và chưa hưởng lương hưu. A lập hồ sơ đóng bảo hiểm xã hội từ tháng đầu. Bảng phân bổ cùng điều lại ghi miễn đóng cho cả hai bên trong suốt hợp đồng.
+
+009|OSH_OBLIGATION|Trang bị tại xưởng|STOP. Chỉ tách mô tả cấp lần đầu, đổi do hao mòn và sự kiện mất. Không phân xử.|lý do đổi trang bị
+A cấp kính và găng bảo hộ trước khi B vào xưởng, đổi khi hao mòn và thanh toán cả hai lần. A bố trí khám định kỳ và chịu chi phí khám.
+A cấp kính và găng bảo hộ trước khi B vào xưởng, thu tiền của B cả lần cấp đầu lẫn khi đổi do hao mòn. A bố trí khám định kỳ và chịu chi phí khám.
+A cấp và đổi miễn phí kính cùng găng bảo hộ hao mòn. Khi B báo mất kính, A cấp lại ngay và mở hồ sơ xác minh riêng, chưa thu tiền. A chịu chi phí khám định kỳ.
+A cấp miễn phí kính và găng bảo hộ trước khi B vào xưởng. B chịu phí đổi kính theo phiếu đổi chưa ghi nguyên nhân. A chịu chi phí khám định kỳ.
+A chịu phí khám định kỳ, cấp và đổi miễn phí kính cùng găng bảo hộ hao mòn. B đề nghị mua thêm một đôi găng để dùng riêng tại nhà và tự trả tiền.
+A chịu phí khám định kỳ và mọi chi phí cấp, đổi kính cùng găng bảo hộ do hao mòn. Biểu phí trong điều này quy định B phải trả tiền đổi kính hao mòn từ lần thứ hai.
+
+013|POST_EMPLOYMENT_RESTRICTION|Sau ngày bàn giao|Tách giữ bí mật khỏi cấm hành nghề, xác minh quyền tiếp cận, phạm vi và đối giá.|phạm vi công việc bị hạn chế
+B được đọc công thức chưa công bố. Trong 12 tháng sau khi nghỉ, B giữ kín công thức đó và được tự chọn nơi làm việc. Không có khoản bù riêng.
+B được đọc công thức chưa công bố. Trong 12 tháng sau khi nghỉ, B không được làm bất cứ công việc nào cho doanh nghiệp thực phẩm trên toàn quốc, không có khoản bù riêng.
+B chỉ nhận mã mẫu, không tiếp cận công thức. Trong 12 tháng sau khi nghỉ, B được làm cho đối thủ nhưng không được mang bản gốc sổ mẫu ra ngoài, không có khoản bù riêng.
+B được đọc công thức chưa công bố. Trong 12 tháng sau khi nghỉ, B không nhận các việc trong danh mục hạn chế toàn quốc sẽ lập sau, không có khoản bù riêng.
+B được đọc công thức chưa công bố. Trong 30 ngày sau khi nghỉ, B không pha chế đúng dòng sản phẩm này cho đối thủ cùng quận. A trả bù một tháng lương ngay khi bàn giao.
+B được đọc công thức chưa công bố. B được nhận mọi việc sau khi nghỉ, kể cả tại đối thủ. Đoạn cam kết dưới đây cấm B làm cho mọi đối thủ trong nước suốt 12 tháng sau khi nghỉ, không có khoản bù riêng.
+
+014|DEPOSIT_DOCUMENT_HELD|Đối chiếu hồ sơ|Làm rõ bản gốc, quyền lấy lại, bên giữ, điều kiện tiếp nhận và mục đích khoản thu.|loại bản giấy được giữ
+B xuất trình bản chính văn bằng để A đối chiếu, nhận lại ngay và để lại bản sao. A không thu tiền bảo đảm.
+B phải giao bản chính văn bằng cho A giữ để bảo đảm bàn giao hàng. A chỉ trả sau khi B nghỉ việc và đối soát xong công nợ, không thu tiền bảo đảm.
+B giao bản sao văn bằng cho A. B tự cất bản chính trong tủ cá nhân tại kho, chỉ B có chìa khóa và có thể lấy về bất cứ lúc nào. A không thu tiền bảo đảm.
+A giữ một bản văn bằng do B nộp cho đến khi đối soát xong công nợ lúc nghỉ việc. Phiếu nhận chưa phân loại bản giấy. A không thu tiền bảo đảm.
+B nhận lại ngay bản chính văn bằng sau đối chiếu. Để được nhận ca đầu, B phải nộp một khoản bảo đảm hoàn lại cuối ca bằng giá một kiện hàng.
+A trả ngay bản chính văn bằng sau đối chiếu và không thu tiền bảo đảm. Phiếu lưu hồ sơ trong điều này lại buộc A giữ bản chính đến khi B nghỉ việc.
+
+015|DISCRIMINATION_PROTECTED_GROUPS|Xét trưởng nhóm|Xác minh tiêu chí phân công, nhóm bị ảnh hưởng, yêu cầu công việc và căn cứ dữ liệu.|nội dung tiêu chí gia đình
+Khi xét trưởng nhóm hằng quý, A dùng kết quả kiểm tra tay nghề và số ca hướng dẫn đã hoàn thành, không xét tình trạng hôn nhân.
+Khi xét trưởng nhóm hằng quý, A loại người đã kết hôn dù đạt yêu cầu tay nghề và đủ số ca hướng dẫn. Vị trí này không yêu cầu lưu trú.
+Khi xét trưởng nhóm hằng quý, A chỉ kiểm tra tay nghề và số ca hướng dẫn. Thông tin về gia đình do B tự cung cấp riêng để đăng ký phúc lợi, không chuyển cho hội đồng xét.
+Khi xét trưởng nhóm hằng quý, A dùng kết quả tay nghề và điểm hoàn cảnh gia đình. Thang điểm gia đình sẽ do hội đồng công bố sau.
+Khi xét trưởng nhóm hằng quý, nếu bằng điểm tay nghề và số ca hướng dẫn, A ưu tiên người chưa kết hôn. Vị trí này không yêu cầu lưu trú.
+A không xét tình trạng hôn nhân khi chọn trưởng nhóm hằng quý. Phiếu chấm cùng điều buộc hội đồng loại người đã kết hôn trước khi chấm tay nghề.
+
+019|WAIVER_RIGHTS_DISPUTE|Giải quyết kiến nghị|Tách biên nhận, đối soát một việc và từ bỏ quyền yêu cầu cơ quan bên ngoài.|phạm vi quyền bị từ bỏ
+B có thể gửi kiến nghị về lương cho tổ đối soát của A. Ký nhận kết quả chỉ xác nhận đã nhận và không hạn chế yêu cầu cơ quan có thẩm quyền giải quyết.
+B chỉ được gửi kiến nghị về lương cho tổ đối soát của A. Từ ngày ký hợp đồng, B từ bỏ quyền yêu cầu tòa án giải quyết mọi tranh chấp về lương.
+Sau khi được trả đủ khoản chênh cụ thể của một kỳ, B có thể rút riêng kiến nghị nội bộ của kỳ đó. Các yêu cầu khác và việc tiếp cận cơ quan có thẩm quyền vẫn được bảo lưu.
+Khi nhận kết quả đối soát lương, B từ bỏ các quyền yêu cầu nêu trong danh sách sẽ lập sau. Tổ đối soát của A lưu biên nhận.
+B được gửi kiến nghị về lương cho A trong ba ngày để kịp điều chỉnh ngay trong kỳ. Hết ba ngày, A xử lý vào kỳ sau, không hạn chế việc yêu cầu tòa án giải quyết.
+B có quyền yêu cầu tòa án giải quyết tranh chấp lương sau đối soát. Dòng xác nhận cuối điều quy định ký nhận kết quả đồng nghĩa từ bỏ vĩnh viễn quyền này.
+
+020|PERSONAL_DATA_PRIVACY|Ảnh thẻ nhân viên|Xác minh loại dữ liệu, mục đích, bên nhận, thời hạn, căn cứ, quyền và nơi xử lý.|danh tính và địa điểm của bên nhận
+A dùng ảnh chân dung của B để in thẻ nội bộ tại Việt Nam theo thỏa thuận này, xóa tệp sau khi in và cho B yêu cầu sửa ảnh qua phòng nhân sự. Không chuyển ảnh ra ngoài.
+A dùng ảnh chân dung của B để in thẻ và mặc nhiên chuyển cho mọi đối tác quảng cáo ở nước ngoài lưu vô thời hạn. B không được phản đối hay yêu cầu sửa ảnh.
+A tự in thẻ tại Việt Nam rồi xóa ảnh chân dung. Việc dùng ảnh cho bản tin nội bộ cần lựa chọn riêng của B theo từng số. B được rút lựa chọn trước khi phát hành và yêu cầu sửa ảnh.
+A chuyển ảnh chân dung của B cho đơn vị in thẻ theo danh sách sẽ thông báo sau. A yêu cầu xóa tệp sau khi in và nhận đề nghị sửa ảnh của B tại phòng nhân sự.
+A in thẻ tại Việt Nam, xóa tệp ảnh sau khi in nhưng giữ mẫu đặc trưng khuôn mặt để điểm danh đến lúc B nghỉ việc. B được yêu cầu sửa dữ liệu qua phòng nhân sự.
+A cam kết chỉ dùng ảnh chân dung để in thẻ nội bộ tại Việt Nam, không chuyển ra ngoài và xóa sau khi in. Mục lưu trữ trong điều này cho phép đối tác quảng cáo nước ngoài giữ ảnh vô thời hạn.

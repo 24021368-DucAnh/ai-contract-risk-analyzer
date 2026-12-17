@@ -1,0 +1,2 @@
+family_id,document_ids,source_root_commit,grouping_basis,rule_group_count,independent_real_contract_count,proposed_split,overlap_with_closed_sets,non_overlap_approval_ref,split_locked,notes
+N2FAM-P0-AUTHORING-ROOT-20261210,N2SRC-P0-VIGNETTES-20261210,1d6c710ed6deda047fde4297103dee44318c83e1,ALL88CASE_VIGNETTES_SHARE_ONE_PROJECT_P0_AUTHORING_PACKET,22,0,UNASSIGNED_REVIEW_ONLY,UNKNOWN,,False,"POS/HN/MF/EX, roles, paraphrases, future translations/injections all inherit this same root family;22rulegroups are not22independentfamilies"

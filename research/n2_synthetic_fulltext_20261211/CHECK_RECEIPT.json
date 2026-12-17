@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-11",
+  "kind": "LOCAL_TECHNICAL_CHECK_NOT_LEGAL_ACCEPTANCE",
+  "test_result": "41 passed in 3.67s",
+  "test_scope": "Only new tests/test_syn12.py; old tests/audits/scorers not rerun",
+  "tests_command": "python -B -m pytest -c research/n2_synthetic_fulltext_20261211/tests/pytest.ini --noconftest -o addopts= -p no:cacheprovider -p no:asyncio -q research/n2_synthetic_fulltext_20261211/tests/test_syn12.py --tb=short",
+  "errors": 0,
+  "pending": [
+    "LEGAL_REVIEW_PENDING",
+    "INDEPENDENCE_NOT_ESTABLISHED"
+  ],
+  "documents": 12,
+  "derived_variants": 9,
+  "conservative_families": 1,
+  "accepted_gold": 0,
+  "human_reviews_completed": 0,
+  "project_model_requests": 0,
+  "source_additions": [
+    "BLLD29cl3",
+    "BLLD29cl4",
+    "ND145Art63",
+    "ND145Art64"
+  ],
+  "local_files_sha256": {
+    "tools/syn12.py": "16ff1cbb4620c3f33278cfe6cd97255ea8f3a76e0a419dc0d98dc7966d99498a",
+    "tests/test_syn12.py": "cac2c19c54419b820af171d3c36bab76171e43717fb6e6066912add68187078d",
+    "spec.json": "4c0c32b00da736a71480899109237274a7f0ad7287c89fe9c4b420955a351c56",
+    "generated/manifest.json": "f06c081f97330a27c74388d67957be795d289465e823a48bc9775ad15e185252"
+  },
+  "review_regressions": "13 review regression cases observed FAIL before fixes, then full41 passed",
+  "initial_revision_local_commit": "94dfb61",
+  "initial_manifest_sha256": "38f9828d8a73213d18d8613f33539ab579229f6f0531f2b255ce6898e6889b8a",
+  "review_fix_revision": "Explicit refresh from changed spec/source controls; generated in separate temporary root, same output inventory, original retained in Git",
+  "technical_review": "Fresh AI review before fixes; author regression verification after fixes; no human/legal signoff"
+}
