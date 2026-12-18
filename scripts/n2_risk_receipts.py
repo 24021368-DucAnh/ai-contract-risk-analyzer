@@ -4,6 +4,7 @@ import argparse
 import csv
 import hashlib
 import json
+import math
 import re
 from pathlib import Path
 
@@ -32,12 +33,21 @@ def invalid_number(_):
     raise ValueError("non-finite number")
 
 
+def finite_float(token):
+    # parse_constant handles NaN and Infinity, but not overflow such as 1e999.
+    value = float(token)
+    if not math.isfinite(value):
+        raise ValueError("non-finite number")
+    return value
+
+
 def read_json(path, expected):
     raw = read_checked(path, expected)
     return json.loads(
         raw.decode("utf-8-sig"),
         object_pairs_hook=unique_fields,
         parse_constant=invalid_number,
+        parse_float=finite_float,
     )
 
 
