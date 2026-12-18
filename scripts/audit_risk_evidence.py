@@ -111,7 +111,15 @@ def count_examples():
     }
     if len({d["family_id"] for d in docs}) != 1:
         raise ValueError("reassess source families")
+    # A contrast may target a different risk than its base document.
+    bases = {d["document_id"] for d in docs if d["variant"] == "BASE"}
     for d in docs:
+        parent = d["parent"]
+        if d["variant"] == "BASE":
+            if parent is not None:
+                raise ValueError("base document cannot have a parent link")
+        elif not isinstance(parent, str) or parent not in bases:
+            raise ValueError("invalid parent link")
         key, label = d["document_id"], d["review_target"]
         if d["split"] != "UNASSIGNED_REVIEW_ONLY" or not d["family_id"]:
             raise ValueError("unexpected split or missing family")
@@ -119,6 +127,8 @@ def count_examples():
             raise ValueError("duplicate example")
         if d["gold_label"] is not None or d["runtime_admission"] is not False:
             raise ValueError("expected review only")
+        if d["question_id"] not in {q["id"] for q in groups[label]["questions"]}:
+            raise ValueError("invalid question link")
         if groups[label]["matrix_id"] != d["matrix_id"] or key not in groups[label]["documents"]:
             raise ValueError("wrong target")
         if label == "OSH_OBLIGATION" and d["review"] != "STOP_HOLD_REPRODUCIBILITY":
@@ -157,7 +167,8 @@ def support(report, labels):
         values[split] = {k: v["gold_support"] for k, v in rows.items()}
         if any(type(n) is not int or n < 0 for n in values[split].values()):
             raise ValueError("invalid support")
-        if sum(values[split].values()) != report["gold_tuple_counts"][split]:
+        total = report["gold_tuple_counts"][split]
+        if type(total) is not int or sum(values[split].values()) != total:
             raise ValueError(f"wrong total for {split}")
     for label in labels:
         if values["d1"][label] + values["d2"][label] != values["combined"][label]:

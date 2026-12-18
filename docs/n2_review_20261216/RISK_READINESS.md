@@ -52,3 +52,16 @@ Tại thư mục gốc Data có Python 3.10+, với bản sao Pipeline có commi
 **Cách trình bày khi bảo vệ** — “Nhóm tách ba câu hỏi. Phần mềm có chạy trọn luồng không? Các nhãn có đủ ví dụ để kiểm thử không? Mô hình có nhận ra rủi ro trên hợp đồng mới không? Chúng em đã diễn tập hai vai trò và có ví dụ cho 21 nhóm. Tuy nhiên, dữ liệu Dev được chấm dương tính mới bao phủ sáu nhóm. Vì vậy nhóm báo riêng kết quả từng tập và chỉ dùng hệ thống để hỗ trợ người đọc tìm điều khoản cần xem lại.”
 
 Tham khảo phương pháp [CUAD](https://arxiv.org/abs/2103.06268) về gán nhãn chuyên môn và [ContractNLI](https://doi.org/10.18653/v1/2021.findings-emnlp.164) về đánh giá theo bằng chứng, mâu thuẫn và thiếu thông tin. Không dùng cỡ mẫu hay kết quả của hai nghiên cứu làm ngưỡng cho hợp đồng lao động Việt Nam.
+
+## 6. Đọc lỗi M7 trên D1
+
+[Báo cáo D1](../../reports/evaluation/d1_m7_x26_ms3_2026-12-08.json) đánh giá 12 nhãn điều khoản trên 4 văn bản Dev thuộc 3 nhóm tương đồng. Trong `aggregate_m7`, 137 cặp đoạn được ghép theo IoU với ngưỡng 0,5. Mỗi đoạn có thể mang nhiều nhãn. Vì vậy 41 đoạn dự đoán không ghép được tạo ra 51 lượt nhãn dự đoán thừa.
+
+| Lượt lỗi nhãn | Đoạn không ghép được | Đoạn đã ghép | Tổng |
+|---|---:|---:|---:|
+| Dự đoán thừa (FP) | 35 + 16 = 51 | 6 + 14 = 20 | 71 |
+| Bỏ sót (FN) | 37 | 14 | 51 |
+
+Để kiểm lại, cộng các trường có `unmatched` trong `fp_fn_breakdown` rồi chia cho tổng FP và FN trong `micro`. Có 88/122 lượt lỗi (72,1%) ở đoạn không ghép được. Một cặp sai nhãn có thể đóng góp cả FP lẫn FN. Tỷ lệ này gợi ý kiểm tra cách tách và ghép đoạn trước khi sửa bộ phân loại. Chưa thể quy toàn bộ lỗi cho ranh giới đoạn hoặc suy ra mức cải thiện nếu đổi cách ghép.
+
+Với 123 lượt đúng, Micro-F1 bằng 246/(246 + 71 + 51) ≈ 0,6685. Macro-F1 trung bình trên 12 nhãn là 0,6553. Hai điểm này đo nhãn điều khoản trên D1, không đo độ phủ 21 nhóm Risk.

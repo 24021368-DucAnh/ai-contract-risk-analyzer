@@ -228,3 +228,20 @@ def test_summary_preserves_scope_and_hides_notes(monkeypatch):
 def test_reject_unpinned():
     with pytest.raises(ValueError, match="Frozen worksheet"):
         v.summarize(b"bad", b"", b"")
+
+
+@pytest.mark.parametrize("decision", ["HOLD", "Có điều kiện"])
+@pytest.mark.parametrize(
+    "reason", ["\u200b", "\ufeff \ufe0f", "\u0301\t\u200d", "\x00"]
+)
+def test_invisible_reason_does_not_count_as_review(decision, reason):
+    public = {k: base[k] for k in v.PUBLIC_FIELDS}
+    row = dict(public, n3_decision=decision, n3_condition_or_reason=reason)
+    with pytest.raises(ValueError, match="reason"):
+        v.compare_public_review([base], [public], [row])
+
+
+def test_multiline_reason_preserved():
+    note = "Chờ xác nhận\nĐiều 29, khoản 4."
+    row = dict(base, n3_decision="HOLD", n3_condition_or_reason=note)
+    assert compare_review([base], [row])[0]["n3_condition_or_reason"] == note

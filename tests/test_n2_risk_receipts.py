@@ -102,7 +102,17 @@ def test_reject_receipt_with_swapped_role_even_if_rehashed(tmp_path, packet):
         verify(write_csv(tmp_path, packet))
 
 
-@pytest.mark.parametrize("invalid", [b"", b"not-json", b'{"x":1,"x":2}'])
+@pytest.mark.parametrize(
+    "invalid",
+    [
+        b"",
+        b"not-json",
+        b'{"x":1,"x":2}',
+        b'{"scores":[1e999]}',
+        b'{"scores":[-1e999]}',
+        b'{"scores":[NaN]}',
+    ],
+)
 def test_invalid_output_even_with_matching_hashes(tmp_path, packet, invalid):
     (tmp_path / "EMPLOYEE_OFF.prediction.json").write_bytes(invalid)
     packet[0]["prediction_file_sha"] = hashlib.sha256(invalid).hexdigest()
@@ -113,3 +123,17 @@ def test_invalid_output_even_with_matching_hashes(tmp_path, packet, invalid):
     packet[0]["receipt_sha"] = hashlib.sha256(raw).hexdigest()
     with pytest.raises(ValueError):
         verify(write_csv(tmp_path, packet))
+
+
+@pytest.mark.parametrize("score", ["1e999", "-1e999", "1.25e-2"])
+def test_receipt_numeric_metadata(tmp_path, packet, score):
+    path = tmp_path / "EMPLOYEE_OFF.receipt.json"
+    raw = path.read_bytes()[:-1] + b', "metric":' + score.encode() + b"}"
+    path.write_bytes(raw)
+    packet[0]["receipt_sha"] = hashlib.sha256(raw).hexdigest()
+    index = write_csv(tmp_path, packet)
+    if score == "1.25e-2":
+        assert verify(index)["OK"] == 2
+    else:
+        with pytest.raises(ValueError, match="non-finite"):
+            verify(index)

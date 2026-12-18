@@ -66,7 +66,10 @@ def compare_review(baseline, returned):
         if decision not in DECISIONS:
             raise ValueError(f"Unrecognized or missing review decision for {pair}")
         decision = DECISIONS[decision]
-        if decision in {"CONDITIONAL", "HOLD"} and not reason:
+        # Whitespace, control codes and isolated combining marks cannot explain a decision.
+        if decision in {"CONDITIONAL", "HOLD"} and not any(
+            unicodedata.category(ch)[0] in "LNPS" for ch in reason
+        ):
             raise ValueError(f"Missing condition or reason for {pair}")
         reviewed.append(
             {
