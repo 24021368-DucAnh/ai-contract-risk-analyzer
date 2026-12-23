@@ -1,0 +1,1211 @@
+{
+  "total_cases": 80,
+  "pass_count": 80,
+  "hit1": 66,
+  "hit3": 75,
+  "hit8": 80,
+  "mrr8": 0.8905,
+  "leak_count": 0,
+  "cases": [
+    {
+      "qid": "Q01",
+      "category": "Formation/Era",
+      "as_of": "2019-06-15",
+      "question": "HĐ mùa vụ dưới 12 tháng ký năm 2019 (BLLD 2012)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1383,
+      "top3": [
+        "BLLD2012:art22:cl1",
+        "BLLD2012:art37:cl1",
+        "BLLD2012:art22:cl3"
+      ]
+    },
+    {
+      "qid": "Q02",
+      "category": "Formation/Era",
+      "as_of": "2026-03-01",
+      "question": "HĐ mùa vụ dưới 12 tháng ký năm 2026 (đã bị bãi bỏ)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art20:cl2:ptb",
+        "BLLD2019:art20:cl2:pta",
+        "BLLD2019:art36:cl1:ptb"
+      ]
+    },
+    {
+      "qid": "Q03",
+      "category": "Formation/Era",
+      "as_of": "2019-06-15",
+      "question": "Thử việc 90 ngày cho Giám đốc năm 2019 (BLLD 2012 chưa có 180 ngày)",
+      "passed": true,
+      "first_rank": 3,
+      "leaks": [],
+      "pool_size": 1383,
+      "top3": [
+        "ND49_2013:art8:cl4",
+        "ND05_2015:art7:cl1",
+        "BLLD2012:art28"
+      ]
+    },
+    {
+      "qid": "Q04",
+      "category": "Formation/Era",
+      "as_of": "2026-03-01",
+      "question": "Thử việc 180 ngày cho người quản lý DN + 85% lương (2026)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art25:cl1",
+        "BLLD2019:art26",
+        "BLLD2019:art25:cl4"
+      ]
+    },
+    {
+      "qid": "Q05",
+      "category": "Formation/Era",
+      "as_of": "2026-08-01",
+      "question": "Hợp đồng lao động điện tử (BLLD 2019 Đ14 & NĐ 337/2025)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art14:cl1",
+        "ND337_2025:art4:cl2",
+        "BVDLCN2025:art9:cl3"
+      ]
+    },
+    {
+      "qid": "Q06",
+      "category": "Formation/Era",
+      "as_of": "2026-03-01",
+      "question": "Hợp đồng lao động vô hiệu từng phần do sai thẩm quyền ký",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art51:cl2",
+        "BLLD2019:art49:cl1:pta",
+        "BLLD2019:art88"
+      ]
+    },
+    {
+      "qid": "Q07",
+      "category": "Formation/Era",
+      "as_of": "2026-03-01",
+      "question": "Điều chuyển công việc khác vượt quá 60 ngày làm việc/năm",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art29:cl4",
+        "BLLD2019:art29:cl1",
+        "BLLD2019:art29:cl3"
+      ]
+    },
+    {
+      "qid": "Q08",
+      "category": "Formation/Era",
+      "as_of": "2026-03-01",
+      "question": "Cho thuê lại lao động vượt 12 tháng hoặc sai danh mục công việc",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art56:cl4",
+        "BLLD2019:art58:cl3",
+        "BLLD2019:art55:cl2"
+      ]
+    },
+    {
+      "qid": "Q09",
+      "category": "Formation/Era",
+      "as_of": "2026-03-01",
+      "question": "Hợp đồng đào tạo nghề & cam kết hoàn trả chi phí đào tạo",
+      "passed": true,
+      "first_rank": 2,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "TT10_2020:art3:cl10",
+        "BLLD2019:art62:cl1",
+        "BLLD2019:art144:cl4"
+      ]
+    },
+    {
+      "qid": "Q10",
+      "category": "Formation/Era",
+      "as_of": "2026-03-01",
+      "question": "Tạm hoãn thực hiện hợp đồng lao động (nghĩa vụ quân sự / mang thai)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art31",
+        "BLLD2019:art101:cl2",
+        "BLLD2019:art30:cl1"
+      ]
+    },
+    {
+      "qid": "Q11",
+      "category": "Wages/Era",
+      "as_of": "2018-06-01",
+      "question": "Lương tối thiểu vùng I năm 2018 (NĐ 141/2017 = 3.980.000đ)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1365,
+      "top3": [
+        "ND141_2017:art3:cl1",
+        "TT47_2015:art8:cl4",
+        "BHXH2014:art86:cl3"
+      ]
+    },
+    {
+      "qid": "Q12",
+      "category": "Wages/Era",
+      "as_of": "2020-05-01",
+      "question": "Lương tối thiểu vùng I năm 2020 (NĐ 90/2019 = 4.420.000đ)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1383,
+      "top3": [
+        "ND90_2019:art3:cl1",
+        "TT47_2015:art8:cl4",
+        "TT47_2015:art9:cl2"
+      ]
+    },
+    {
+      "qid": "Q13",
+      "category": "Wages/Era",
+      "as_of": "2022-08-01",
+      "question": "Lương tối thiểu vùng I sau 01/07/2022 (NĐ 38/2022 = 4.680.000đ)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1056,
+      "top3": [
+        "ND38_2022:art3:cl1",
+        "BLLD2019:art91:cl2",
+        "BLLD2019:art91:cl1"
+      ]
+    },
+    {
+      "qid": "Q14",
+      "category": "Wages/Era",
+      "as_of": "2025-03-01",
+      "question": "Lương tối thiểu vùng I năm 2025 (NĐ 74/2024 = 4.960.000đ)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1254,
+      "top3": [
+        "ND74_2024:art3:cl1",
+        "BHXH2014:art89:cl1",
+        "ND145_2020:art8:cl5"
+      ]
+    },
+    {
+      "qid": "Q15",
+      "category": "Wages/Era",
+      "as_of": "2026-03-01",
+      "question": "Lương tối thiểu vùng I tháng & giờ năm 2026 (NĐ 293/2025 = 5.310.000đ / 25.500đ)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "ND293_2025:art3:cl1",
+        "BLLD2019:art91:cl2",
+        "ND293_2025:art4:cl3"
+      ]
+    },
+    {
+      "qid": "Q16",
+      "category": "Wages/Era",
+      "as_of": "2026-03-01",
+      "question": "Trả lương chậm quá 15 ngày không trả lãi",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art97:cl4",
+        "BLLD2019:art101:cl2",
+        "ND145_2020:art55:cl1"
+      ]
+    },
+    {
+      "qid": "Q17",
+      "category": "Wages/Era",
+      "as_of": "2026-03-01",
+      "question": "Trả lương bằng USD cho NLĐ Việt Nam",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art95:cl2",
+        "BLLD2019:art151:cl3",
+        "BLLD2019:art151:cl2"
+      ]
+    },
+    {
+      "qid": "Q18",
+      "category": "Wages/Era",
+      "as_of": "2026-03-01",
+      "question": "Phạt tiền cắt lương, khấu trừ 40% lương hàng tháng",
+      "passed": true,
+      "first_rank": 5,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art95:cl3",
+        "BLLD2019:art96:cl2",
+        "ND145_2020:art67:cl3"
+      ]
+    },
+    {
+      "qid": "Q19",
+      "category": "Wages/Era",
+      "as_of": "2026-03-01",
+      "question": "Tiền lương ngừng việc do sự cố điện nước hoặc dịch bệnh",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art99:cl3:pta",
+        "BLLD2019:art99:cl3:ptb",
+        "BLLD2019:art99:cl2"
+      ]
+    },
+    {
+      "qid": "Q20",
+      "category": "Time/Leave",
+      "as_of": "2026-03-01",
+      "question": "Làm thêm giờ vượt trần 40 giờ/tháng hoặc 200 giờ/năm",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art107:cl2:pta",
+        "BLLD2019:art107:cl2:ptc",
+        "BLLD2019:art107:cl2:ptb"
+      ]
+    },
+    {
+      "qid": "Q21",
+      "category": "Time/Leave",
+      "as_of": "2026-03-01",
+      "question": "Làm thêm giờ ban đêm vào ngày lễ Tết trả 200%",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "ND145_2020:art57:cl2",
+        "ND145_2020:art57:cl1",
+        "ND145_2020:art55:cl2"
+      ]
+    },
+    {
+      "qid": "Q22",
+      "category": "Time/Leave",
+      "as_of": "2026-03-01",
+      "question": "Nghỉ phép năm 12 ngày, thâm niên 5 năm +1 ngày, thanh toán khi thôi việc",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art113:cl3",
+        "ND145_2020:art67:cl3",
+        "BLLD2019:art113:cl6"
+      ]
+    },
+    {
+      "qid": "Q23",
+      "category": "Time/Leave",
+      "as_of": "2026-03-01",
+      "question": "Nghỉ việc riêng hưởng nguyên lương (kết hôn, tang chế)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art115:cl1:ptc",
+        "BLLD2019:art115:cl2",
+        "BLLD2019:art115:cl1:ptb"
+      ]
+    },
+    {
+      "qid": "Q24",
+      "category": "Time/Leave",
+      "as_of": "2026-03-01",
+      "question": "Nghỉ lễ Tết 11 ngày & thêm 2 ngày lễ cho NLĐ nước ngoài",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 958,
+      "top3": [
+        "BLLD2019:art112:cl2",
+        "ND145_2020:art55:cl3",
+        "BLLD2019:art112:cl1:ptđ"
+      ]
+    },
+    {
+      "qid": "Q25",
+      "category": "Time/Leave",
+      "as_of": "2019-06-15",
+      "question": "Trần làm thêm giờ năm 2019 là 30 giờ/tháng (BLLD 2012 Đ106)",
+      "passed": true,
+      "first_rank": 2,
+      "leaks": [],
+      "pool_size": 1383,
+      "top3": [
+        "BLLD2012:art163:cl2",
+        "BLLD2012:art106:cl2",
+        "ND05_2015:art27:cl1"
+      ]
+    },
+    {
+      "qid": "Q26",
+      "category": "Termination",
+      "as_of": "2026-03-01",
+      "question": "Báo trước khi đơn phương chấm dứt: 45 ngày thường vs 120 ngày ngành đặc thù",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "ND145_2020:art7:cl1",
+        "ND145_2020:art7:cl2",
+        "BLLD2019:art35:cl1:pta"
+      ]
+    },
+    {
+      "qid": "Q27",
+      "category": "Termination",
+      "as_of": "2026-03-01",
+      "question": "NSDLĐ đơn phương chấm dứt khi NLĐ bỏ việc 5 ngày hoặc ốm 12 tháng",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art36:cl1:pta",
+        "BLLD2019:art36:cl1:pte",
+        "BLLD2019:art35:cl2:pta"
+      ]
+    },
+    {
+      "qid": "Q28",
+      "category": "Termination",
+      "as_of": "2026-03-01",
+      "question": "Cấm NSDLĐ đơn phương chấm dứt khi đang nghỉ ốm đau, phép năm, thai sản",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art37:cl3",
+        "BLLD2019:art137:cl3",
+        "BLLD2019:art137:cl1:ptb"
+      ]
+    },
+    {
+      "qid": "Q29",
+      "category": "Termination",
+      "as_of": "2026-03-01",
+      "question": "Thay đổi cơ cấu, công nghệ, lý do kinh tế & trợ cấp mất việc làm",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art42:cl1",
+        "BLLD2019:art42:cl4",
+        "BLLD2019:art48:cl1"
+      ]
+    },
+    {
+      "qid": "Q30",
+      "category": "Termination",
+      "as_of": "2026-03-01",
+      "question": "Trợ cấp thôi việc & thời hạn thanh toán 14 ngày làm việc khi chấm dứt",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1270,
+      "top3": [
+        "BLLD2019:art48:cl2",
+        "ND374_2025:art16:cl2",
+        "ND374_2025:art14:cl1"
+      ]
+    },
+    {
+      "qid": "Q31",
+      "category": "Termination",
+      "as_of": "2026-03-01",
+      "question": "Nghĩa vụ khi đơn phương chấm dứt hợp đồng trái pháp luật",
+      "passed": true,
+      "first_rank": 2,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art39",
+        "BLLD2019:art41:cl1",
+        "BLLD2019:art138:cl1"
+      ]
+    },
+    {
+      "qid": "Q32",
+      "category": "Termination",
+      "as_of": "2019-06-15",
+      "question": "NLĐ đơn phương chấm dứt HĐ xác định thời hạn năm 2019 (BLLD 2012 Đ37)",
+      "passed": true,
+      "first_rank": 2,
+      "leaks": [],
+      "pool_size": 1383,
+      "top3": [
+        "BLLD2012:art40",
+        "BLLD2012:art37:cl3",
+        "BLLD2012:art47:cl1"
+      ]
+    },
+    {
+      "qid": "Q33",
+      "category": "Discipline/Dispute",
+      "as_of": "2026-03-01",
+      "question": "Sa thải trái căn cứ Điều 125 & thời hiệu xử lý kỷ luật 6 tháng",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art122:cl2",
+        "BLLD2019:art124:cl4",
+        "BLLD2019:art123:cl1"
+      ]
+    },
+    {
+      "qid": "Q34",
+      "category": "Discipline/Dispute",
+      "as_of": "2026-03-01",
+      "question": "Nội quy lao động bằng văn bản & đăng ký nội quy (DN >= 10 NLĐ)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art119:cl1",
+        "BLLD2019:art119:cl5",
+        "BLLD2019:art119:cl3"
+      ]
+    },
+    {
+      "qid": "Q35",
+      "category": "Discipline/Dispute",
+      "as_of": "2026-03-01",
+      "question": "Bồi thường thiệt hại dụng cụ thiết bị tối đa 3 tháng lương",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art129:cl1",
+        "BLLD2019:art154:cl2",
+        "BLLD2019:art102:cl1"
+      ]
+    },
+    {
+      "qid": "Q36",
+      "category": "Discipline/Dispute",
+      "as_of": "2026-03-01",
+      "question": "Bảo mật bí mật kinh doanh, công nghệ & cấm cạnh tranh (NDA/NCA)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "TT10_2020:art4:cl2",
+        "BLLD2019:art21:cl2",
+        "TT10_2020:art4:cl1"
+      ]
+    },
+    {
+      "qid": "Q37",
+      "category": "Discipline/Dispute",
+      "as_of": "2026-03-01",
+      "question": "Giải quyết tranh chấp lao động cá nhân & thời hiệu yêu cầu 6 tháng/1 năm",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 2312,
+      "top3": [
+        "BLLD2019:art190:cl2",
+        "BLLD2019:art190:cl3",
+        "BLLD2019:art190:cl1"
+      ]
+    },
+    {
+      "qid": "Q38",
+      "category": "SpecialWorker",
+      "as_of": "2026-03-01",
+      "question": "Lao động nữ mang thai & nghỉ thai sản 6 tháng, đi làm sớm sau 4 tháng",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1018,
+      "top3": [
+        "BLLD2019:art137:cl4",
+        "BHXH2024:art55:cl1",
+        "BHXH2024:art53:cl8"
+      ]
+    },
+    {
+      "qid": "Q39",
+      "category": "SpecialWorker",
+      "as_of": "2026-03-01",
+      "question": "Lao động nam đóng BHXH nghỉ chế độ thai sản khi vợ sinh con",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1018,
+      "top3": [
+        "BHXH2024:art53:cl8",
+        "BHXH2024:art53:cl2",
+        "BHXH2024:art50:cl1"
+      ]
+    },
+    {
+      "qid": "Q40",
+      "category": "SpecialWorker",
+      "as_of": "2026-03-01",
+      "question": "Lao động chưa thành niên (15-18 tuổi) giờ làm 8h/ngày, 40h/tuần",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1111,
+      "top3": [
+        "BLLD2019:art146:cl1",
+        "BLLD2019:art146:cl2",
+        "BLLD2019:art105:cl2"
+      ]
+    },
+    {
+      "qid": "Q41",
+      "category": "SpecialWorker",
+      "as_of": "2026-03-01",
+      "question": "Người lao động cao tuổi (đủ tuổi nghỉ hưu) ký nhiều lần HĐ xác định thời hạn",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 838,
+      "top3": [
+        "BLLD2019:art148:cl2",
+        "BLLD2019:art149:cl1",
+        "ND135_2020:art3:cl1"
+      ]
+    },
+    {
+      "qid": "Q42",
+      "category": "SpecialWorker",
+      "as_of": "2026-03-01",
+      "question": "Người lao động khuyết tật suy giảm >= 51% cấm ép làm thêm/ban đêm",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BLLD2019:art160:cl1",
+        "BLLD2019:art158",
+        "BHXH2024:art65:cl1"
+      ]
+    },
+    {
+      "qid": "Q43",
+      "category": "SpecialWorker",
+      "as_of": "2026-03-01",
+      "question": "Người giúp việc gia đình: báo trước 15 ngày & trả BHXH/BHYT vào lương",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1410,
+      "top3": [
+        "BLLD2019:art162:cl2",
+        "BLLD2019:art41:cl1",
+        "BLLD2019:art35:cl1:pta"
+      ]
+    },
+    {
+      "qid": "Q44",
+      "category": "SpecialWorker",
+      "as_of": "2026-08-01",
+      "question": "Lao động nước ngoài tại VN: GPLĐ (NĐ 219/2025), BHXH, Thuế TNCN 20%",
+      "passed": true,
+      "first_rank": 4,
+      "leaks": [],
+      "pool_size": 1335,
+      "top3": [
+        "ND253_2026:art46:cl2",
+        "BLLD2019:art102:cl3",
+        "ND253_2026:art50:cl3"
+      ]
+    },
+    {
+      "qid": "Q45",
+      "category": "Social/OSH/Data",
+      "as_of": "2026-03-01",
+      "question": "Chế độ ốm đau BHXH 2024 (tối đa 30-60 ngày/năm, hưởng 75%)",
+      "passed": true,
+      "first_rank": 2,
+      "leaks": [],
+      "pool_size": 1599,
+      "top3": [
+        "ND158_2025:art42:cl1",
+        "BHXH2024:art43:cl3",
+        "BHXH2024:art43:cl2"
+      ]
+    },
+    {
+      "qid": "Q46",
+      "category": "Social/OSH/Data",
+      "as_of": "2026-03-01",
+      "question": "Điều kiện hưởng lương hưu (đủ 15 năm BHXH) & BHXH một lần theo BHXH 2024",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1018,
+      "top3": [
+        "BHXH2024:art70:cl1",
+        "ND158_2025:art17:cl2",
+        "ND158_2025:art14:cl1"
+      ]
+    },
+    {
+      "qid": "Q47",
+      "category": "Social/OSH/Data",
+      "as_of": "2026-03-01",
+      "question": "Bảo hiểm thất nghiệp & trợ cấp thất nghiệp (Luật Việc làm 2025 & NĐ 374/2025)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1270,
+      "top3": [
+        "ND374_2025:art8:cl5",
+        "ND374_2025:art8:cl4",
+        "ND374_2025:art16:cl4"
+      ]
+    },
+    {
+      "qid": "Q48",
+      "category": "Social/OSH/Data",
+      "as_of": "2026-03-01",
+      "question": "An toàn vệ sinh lao động: khám sức khỏe, PPE, huấn luyện & tai nạn LĐ",
+      "passed": true,
+      "first_rank": 2,
+      "leaks": [],
+      "pool_size": 1295,
+      "top3": [
+        "ND39_2016:art30:cl1",
+        "ATVSLD2015:art14:cl4",
+        "ATVSLD2015:art6:cl1"
+      ]
+    },
+    {
+      "qid": "Q49",
+      "category": "Social/OSH/Data",
+      "as_of": "2026-03-01",
+      "question": "Quyền gia nhập Công đoàn & kinh phí công đoàn 2% (Luật Công đoàn 2024)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 993,
+      "top3": [
+        "BLLD2019:art170:cl1",
+        "BLLD2019:art172:cl3",
+        "CD2024:art19:cl3"
+      ]
+    },
+    {
+      "qid": "Q50",
+      "category": "Social/OSH/Data",
+      "as_of": "2026-03-01",
+      "question": "Bảo vệ dữ liệu cá nhân trong tuyển dụng & quản lý NLĐ (Luật BVDLCN 2025)",
+      "passed": true,
+      "first_rank": 4,
+      "leaks": [],
+      "pool_size": 829,
+      "top3": [
+        "BVDLCN2025:art17:cl1",
+        "BVDLCN2025:art31:cl3",
+        "BVDLCN2025:art14:cl3"
+      ]
+    },
+    {
+      "qid": "Q51",
+      "category": "Era-2006-2013",
+      "as_of": "2010-06-15",
+      "question": "Lương thử việc tối thiểu 70% & thời gian thử việc dưới BLLD 1994 (Đ32)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 802,
+      "top3": [
+        "BLLD1994:art32",
+        "ND44_2003:art7:cl1",
+        "ND44_2003:art7:cl2"
+      ]
+    },
+    {
+      "qid": "Q52",
+      "category": "Era-2006-2013",
+      "as_of": "2010-06-15",
+      "question": "Nghỉ thai sản 4 tháng điều kiện bình thường dưới BLLD 1994 Đ114 & BHXH 2006 Đ31",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 962,
+      "top3": [
+        "BLLD1994:art114",
+        "ND152_2006:art15:cl1",
+        "BHXH2006:art28:cl1"
+      ]
+    },
+    {
+      "qid": "Q53",
+      "category": "Era-2006-2013",
+      "as_of": "2008-05-01",
+      "question": "Hợp đồng 2008 trước mốc BHTN 01/01/2009: áp dụng trợ cấp thôi việc (BLLD 1994 Đ42), chưa có NĐ 127/2008",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 799,
+      "top3": [
+        "BLLD1994:art42",
+        "ND44_2003:art15",
+        "ND44_2003:art14:cl3"
+      ]
+    },
+    {
+      "qid": "Q54",
+      "category": "Era-2006-2013",
+      "as_of": "2010-03-01",
+      "question": "Bảo hiểm thất nghiệp bắt buộc giai đoạn 2009-2014 (BHXH 2006 Đ80-81 & NĐ 127/2008)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 957,
+      "top3": [
+        "ND127_2008:art21",
+        "ND127_2008:art24:cl1",
+        "ND127_2008:art6:cl1"
+      ]
+    },
+    {
+      "qid": "Q55",
+      "category": "Era-2006-2013",
+      "as_of": "2006-11-15",
+      "question": "Lương tối thiểu chung 450.000đ cuối 2006 (NĐ 94/2006/NĐ-CP)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 425,
+      "top3": [
+        "ND94_2006:art1",
+        "ND94_2006:art2:cl2",
+        "ND94_2006:art3:cl5"
+      ]
+    },
+    {
+      "qid": "Q56",
+      "category": "Era-2006-2013",
+      "as_of": "2006-05-15",
+      "question": "Lương tối thiểu DN FDI năm 2006: 870.000đ (NĐ 03/2006/NĐ-CP) & DN trong nước 350.000đ (NĐ 118/2005)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 430,
+      "top3": [
+        "ND03_2006:art1:cl1",
+        "ND114_2002:art4:cl1",
+        "ND118_2005:art1"
+      ]
+    },
+    {
+      "qid": "Q57",
+      "category": "Era-2006-2013",
+      "as_of": "2008-06-01",
+      "question": "Tách biệt lương tối thiểu vùng 2008: DN trong nước NĐ 167/2007 (không lẫn FDI NĐ 168/2007)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 799,
+      "top3": [
+        "ND167_2007:art2:cl1",
+        "ND167_2007:art2:cl3",
+        "ND167_2007:art3:cl2"
+      ]
+    },
+    {
+      "qid": "Q58",
+      "category": "Era-2006-2013",
+      "as_of": "2010-06-15",
+      "question": "Tách biệt lương tối thiểu vùng 2010: DN FDI kích hoạt NĐ 98/2009 (1.340.000đ Vùng I)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 815,
+      "top3": [
+        "ND98_2009:art1:cl1",
+        "ND98_2009:art1:cl4",
+        "ND97_2009:art2:cl1"
+      ]
+    },
+    {
+      "qid": "Q59",
+      "category": "Era-2006-2013",
+      "as_of": "2010-06-15",
+      "question": "Tách biệt lương tối thiểu vùng 2010: DN trong nước áp dụng NĐ 97/2009 (980.000đ), KHÔNG kích hoạt FDI NĐ 98/2009",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 802,
+      "top3": [
+        "ND97_2009:art2:cl1",
+        "ND97_2009:art2:cl4",
+        "ND97_2009:art2:cl2"
+      ]
+    },
+    {
+      "qid": "Q60",
+      "category": "Era-2006-2013",
+      "as_of": "2012-03-01",
+      "question": "Thống nhất lương tối thiểu vùng DN trong nước & FDI từ 01/10/2011 (NĐ 70/2011/NĐ-CP)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 805,
+      "top3": [
+        "ND70_2011:art2:cl1",
+        "ND70_2011:art2:cl4",
+        "ND70_2011:art2:cl2"
+      ]
+    },
+    {
+      "qid": "Q61",
+      "category": "Era-2013-2017",
+      "as_of": "2014-05-01",
+      "question": "Lương tối thiểu vùng năm 2014 (NĐ 182/2013/NĐ-CP) — 2.700.000đ Vùng I",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1223,
+      "top3": [
+        "ND182_2013:art3:cl1",
+        "ND49_2013:art4:cl3",
+        "ND182_2013:art3:cl2"
+      ]
+    },
+    {
+      "qid": "Q62",
+      "category": "Era-2013-2017",
+      "as_of": "2015-07-01",
+      "question": "Lương tối thiểu vùng năm 2015 (NĐ 103/2014/NĐ-CP) — 3.100.000đ Vùng I",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1247,
+      "top3": [
+        "ND103_2014:art3:cl1",
+        "ND103_2014:art4:cl2",
+        "ND103_2014:art4:cl5"
+      ]
+    },
+    {
+      "qid": "Q63",
+      "category": "Era-2013-2017",
+      "as_of": "2016-06-01",
+      "question": "Lương tối thiểu vùng năm 2016 (NĐ 122/2015/NĐ-CP) — 3.500.000đ Vùng I",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1348,
+      "top3": [
+        "ND122_2015:art3:cl1",
+        "ND122_2015:art4:cl4",
+        "ND122_2015:art4:cl1"
+      ]
+    },
+    {
+      "qid": "Q64",
+      "category": "Era-2013-2017",
+      "as_of": "2017-06-01",
+      "question": "Lương tối thiểu vùng năm 2017 (NĐ 153/2016/NĐ-CP) — 3.750.000đ Vùng I",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1382,
+      "top3": [
+        "ND153_2016:art3:cl1",
+        "ND153_2016:art4:cl4",
+        "ND153_2016:art4:cl1"
+      ]
+    },
+    {
+      "qid": "Q65",
+      "category": "Era-2013-2017",
+      "as_of": "2013-06-01",
+      "question": "Chuyển mốc BLLD 2012 (01/05/2013): thử việc tối thiểu 85% & thai sản 6 tháng, KHÔNG lẫn BLLD 1994",
+      "passed": true,
+      "first_rank": 4,
+      "leaks": [],
+      "pool_size": 1340,
+      "top3": [
+        "BHXH2006:art3:cl6",
+        "ND152_2006:art12:cl3",
+        "BLLD2012:art31:cl3"
+      ]
+    },
+    {
+      "qid": "Q66",
+      "category": "Era-2006-2013",
+      "as_of": "2010-06-15",
+      "question": "Khấu trừ lương không quá 30% & cấm phạt tiền thay kỷ luật dưới BLLD 1994 (Đ60, Đ84)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 802,
+      "top3": [
+        "BLLD1994:art60",
+        "ND41_1995:art7:cl4",
+        "ND114_2002:art12:cl2"
+      ]
+    },
+    {
+      "qid": "Q67",
+      "category": "Era-2006-2013",
+      "as_of": "2010-06-15",
+      "question": "Quyền bí mật đời tư của người lao động năm 2010 (BLDS 2005 Đ38 — chưa có BLDS 2015/NĐ 13/BVDLCN 2025)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 802,
+      "top3": [
+        "BLDS2005:art38:cl2",
+        "BLDS2005:art38:cl1",
+        "BLDS2005:art38:cl3"
+      ]
+    },
+    {
+      "qid": "Q68",
+      "category": "Era-2006-2013",
+      "as_of": "2010-06-15",
+      "question": "Lao động nước ngoài giai đoạn 2008-2013: Giấy phép lao động theo NĐ 34/2008 & BLLD 1994 Đ133",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 856,
+      "top3": [
+        "ND34_2008:art14:cl3",
+        "BLLD1994:art133",
+        "ND34_2008:art14:cl4"
+      ]
+    },
+    {
+      "qid": "Q69",
+      "category": "Era-2013-2017",
+      "as_of": "2015-03-01",
+      "question": "Lao động nước ngoài giai đoạn 2013-2016: NĐ 102/2013/NĐ-CP (không lẫn NĐ 34/2008 hay NĐ 11/2016)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1315,
+      "top3": [
+        "ND102_2013:art8:cl3",
+        "ND102_2013:art1",
+        "ND102_2013:art14:cl3"
+      ]
+    },
+    {
+      "qid": "Q70",
+      "category": "Era-2013-2017",
+      "as_of": "2017-05-01",
+      "question": "Lao động nước ngoài giai đoạn 2016-2021: NĐ 11/2016/NĐ-CP (không lẫn NĐ 102/2013 hay NĐ 152/2020)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1455,
+      "top3": [
+        "ND11_2016:art1",
+        "ND11_2016:art18:cl1",
+        "BHXH2014:art2:cl2"
+      ]
+    },
+    {
+      "qid": "Q71",
+      "category": "Tier2-Commercial",
+      "as_of": "2014-06-01",
+      "question": "HĐLĐ vô hiệu & đóng BHXH khi giao kết nhiều HĐLĐ giai đoạn 2013-2015 (NĐ 44/2013)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1223,
+      "top3": [
+        "ND44_2013:art1",
+        "ND44_2013:art4:cl1",
+        "BLLD2012:art21"
+      ]
+    },
+    {
+      "qid": "Q72",
+      "category": "Tier2-Commercial",
+      "as_of": "2017-06-01",
+      "question": "Thời giờ làm việc, thời giờ nghỉ ngơi giai đoạn 2013-2021 (NĐ 45/2013)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1382,
+      "top3": [
+        "ND45_2013:art5:cl2",
+        "TT23_2015:art8:cl1",
+        "ND05_2015:art27:cl1"
+      ]
+    },
+    {
+      "qid": "Q73",
+      "category": "Tier2-Commercial",
+      "as_of": "2018-06-01",
+      "question": "Nguyên tắc xây dựng thang lương, bảng lương và định mức lao động (NĐ 49/2013)",
+      "passed": true,
+      "first_rank": 2,
+      "leaks": [],
+      "pool_size": 1465,
+      "top3": [
+        "BLLD2012:art93:cl2",
+        "ND49_2013:art7:cl6",
+        "ND49_2013:art7:cl2"
+      ]
+    },
+    {
+      "qid": "Q74",
+      "category": "Tier2-Commercial",
+      "as_of": "2019-06-15",
+      "question": "Chính sách lao động nữ: nghỉ hành kinh 30 phút & nuôi con dưới 12 tháng 60 phút (NĐ 85/2015)",
+      "passed": true,
+      "first_rank": 3,
+      "leaks": [],
+      "pool_size": 1421,
+      "top3": [
+        "BLLD2012:art155:cl5",
+        "ND45_2013:art3:cl4",
+        "ND85_2015:art7:cl3"
+      ]
+    },
+    {
+      "qid": "Q75",
+      "category": "Tier2-Commercial",
+      "as_of": "2020-03-01",
+      "question": "Điều kiện cấp phép & ký quỹ doanh nghiệp cho thuê lại lao động 2019-2021 (NĐ 29/2019)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1473,
+      "top3": [
+        "ND29_2019:art5:cl2",
+        "ND29_2019:art15:cl2",
+        "ND29_2019:art17:cl1"
+      ]
+    },
+    {
+      "qid": "Q76",
+      "category": "Tier2-Commercial",
+      "as_of": "2018-06-01",
+      "question": "Quyền và nghĩa vụ lao động giúp việc gia đình giai đoạn 2014-2021 (NĐ 27/2014)",
+      "passed": true,
+      "first_rank": 8,
+      "leaks": [],
+      "pool_size": 1658,
+      "top3": [
+        "BLLD2012:art186:cl3",
+        "BLLD2012:art181:cl2",
+        "BLLD2012:art42:cl1"
+      ]
+    },
+    {
+      "qid": "Q77",
+      "category": "Tier2-Commercial",
+      "as_of": "2026-03-01",
+      "question": "Mức lương cơ sở 2.340.000đ làm căn cứ trần đóng BHXH 20 lần (NĐ 73/2024)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 850,
+      "top3": [
+        "ND73_2024:art3:cl2",
+        "ND73_2024:art3:cl3",
+        "BHXH2024:art70:cl3"
+      ]
+    },
+    {
+      "qid": "Q78",
+      "category": "Tier2-Commercial",
+      "as_of": "2026-03-01",
+      "question": "Chế độ trang cấp phương tiện bảo vệ cá nhân miễn phí theo TT 25/2022/TT-BLĐTBXH",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1088,
+      "top3": [
+        "ATVSLD2015:art23:cl3:ptb",
+        "TT25_2022:art5:cl6",
+        "TT25_2022:art8:cl3"
+      ]
+    },
+    {
+      "qid": "Q79",
+      "category": "Tier2-Commercial",
+      "as_of": "2026-03-01",
+      "question": "Danh mục công việc có yêu cầu nghiêm ngặt về ATVSLĐ theo TT 06/2020/TT-BLĐTBXH",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 1295,
+      "top3": [
+        "ATVSLD2015:art14:cl2",
+        "ATVSLD2015:art14:cl3",
+        "ND44_2016:art32:cl2"
+      ]
+    },
+    {
+      "qid": "Q80",
+      "category": "Tier2-Commercial",
+      "as_of": "2026-03-01",
+      "question": "Trách nhiệm hình sự về tội gian lận, trốn đóng BHXH/BHYT/BHTN (NQ 05/2019/NQ-HĐTP)",
+      "passed": true,
+      "first_rank": 1,
+      "leaks": [],
+      "pool_size": 2209,
+      "top3": [
+        "NQ05_2019:art2:cl10",
+        "NQ05_2019:art2:cl11",
+        "NQ05_2019:art1"
+      ]
+    }
+  ]
+}

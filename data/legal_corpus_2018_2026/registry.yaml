@@ -1,0 +1,827 @@
+registry_version: acra_central_labor_2018_2026_v1
+scope: central_vietnam_labor_contract_2018_2026
+timezone: Asia/Ho_Chi_Minh
+clusters:
+- id: core_labor
+  name: Bộ luật Lao động & Hướng dẫn cốt lõi
+  documents:
+  - document_id: BLLD2012
+    document_name: Bộ luật Lao động số 10/2012/QH13
+    version: 10/2012/QH13
+    level: BO_LUAT
+    effective_from: '2013-05-01'
+    effective_to: '2020-12-31'
+    status: ingested
+  - document_id: BLLD2019
+    document_name: Bộ luật Lao động số 45/2019/QH14
+    version: 45/2019/QH14
+    level: BO_LUAT
+    effective_from: '2021-01-01'
+    effective_to: null
+    replaces:
+    - BLLD2012
+    status: ingested
+  - document_id: ND05_2015
+    document_name: Nghị định số 05/2015/NĐ-CP
+    version: 05/2015/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2015-03-01'
+    effective_to: '2021-01-31'
+    guides:
+    - BLLD2012
+    status: ingested
+  - document_id: ND148_2018
+    document_name: Nghị định số 148/2018/NĐ-CP
+    version: 148/2018/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2018-12-15'
+    effective_to: '2021-01-31'
+    amends:
+    - ND05_2015
+    status: ingested
+  - document_id: ND145_2020
+    document_name: Nghị định số 145/2020/NĐ-CP
+    version: 145/2020/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2021-02-01'
+    effective_to: null
+    guides:
+    - BLLD2019
+    replaces:
+    - ND05_2015
+    - ND148_2018
+    status: ingested
+  - document_id: TT10_2020
+    document_name: Thông tư số 10/2020/TT-BLĐTBXH
+    version: 10/2020/TT-BLĐTBXH
+    level: THONG_TU
+    effective_from: '2021-01-01'
+    effective_to: null
+    guides:
+    - BLLD2019
+    status: ingested
+  - document_id: ND135_2020
+    document_name: Nghị định số 135/2020/NĐ-CP
+    version: 135/2020/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2021-01-01'
+    effective_to: null
+    guides:
+    - BLLD2019
+    status: ingested
+  - document_id: TT09_2020
+    document_name: Thông tư số 09/2020/TT-BLĐTBXH
+    version: 09/2020/TT-BLĐTBXH
+    level: THONG_TU
+    effective_from: '2021-03-15'
+    effective_to: null
+    guides:
+    - BLLD2019
+    status: ingested
+  - document_id: TT11_2020
+    document_name: Thông tư số 11/2020/TT-BLĐTBXH
+    version: 11/2020/TT-BLĐTBXH
+    level: THONG_TU
+    effective_from: '2021-03-01'
+    effective_to: null
+    guides:
+    - BLLD2019
+    status: ingested
+- id: minimum_wage_chain
+  name: Chuỗi Nghị định Lương tối thiểu vùng (2018-2026)
+  documents:
+  - document_id: ND141_2017
+    document_name: Nghị định số 141/2017/NĐ-CP
+    version: 141/2017/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2018-01-01'
+    effective_to: '2018-12-31'
+    status: ingested
+  - document_id: ND157_2018
+    document_name: Nghị định số 157/2018/NĐ-CP
+    version: 157/2018/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2019-01-01'
+    effective_to: '2019-12-31'
+    replaces:
+    - ND141_2017
+    status: ingested
+  - document_id: ND90_2019
+    document_name: Nghị định số 90/2019/NĐ-CP
+    version: 90/2019/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2020-01-01'
+    effective_to: '2022-06-30'
+    replaces:
+    - ND157_2018
+    status: ingested
+  - document_id: ND38_2022
+    document_name: Nghị định số 38/2022/NĐ-CP
+    version: 38/2022/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2022-07-01'
+    effective_to: '2024-06-30'
+    replaces:
+    - ND90_2019
+    status: ingested
+  - document_id: ND74_2024
+    document_name: Nghị định số 74/2024/NĐ-CP
+    version: 74/2024/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2024-07-01'
+    effective_to: '2025-12-31'
+    replaces:
+    - ND38_2022
+    status: ingested
+  - document_id: ND293_2025
+    document_name: Nghị định số 293/2025/NĐ-CP
+    version: 293/2025/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2026-01-01'
+    effective_to: '2026-12-31'
+    replaces:
+    - ND74_2024
+    status: ingested
+- id: social_health_unemployment_insurance
+  name: BHXH, BHYT & Việc làm / BHTN (2018-2026)
+  documents:
+  - document_id: BHXH2014
+    document_name: Luật Bảo hiểm xã hội số 58/2014/QH13
+    version: 58/2014/QH13
+    level: LUAT
+    effective_from: '2016-01-01'
+    effective_to: '2025-06-30'
+    status: ingested
+  - document_id: ND115_2015
+    document_name: Nghị định số 115/2015/NĐ-CP
+    version: 115/2015/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2016-01-01'
+    effective_to: '2025-06-30'
+    guides:
+    - BHXH2014
+    status: ingested
+  - document_id: BHXH2024
+    document_name: Luật Bảo hiểm xã hội số 41/2024/QH15
+    version: 41/2024/QH15
+    level: LUAT
+    effective_from: '2025-07-01'
+    effective_to: null
+    replaces:
+    - BHXH2014
+    status: ingested
+  - document_id: ND158_2025
+    document_name: Nghị định số 158/2025/NĐ-CP
+    version: 158/2025/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2025-07-01'
+    effective_to: null
+    guides:
+    - BHXH2024
+    replaces:
+    - ND115_2015
+    status: ingested
+  - document_id: ND159_2025
+    document_name: Nghị định số 159/2025/NĐ-CP
+    version: 159/2025/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2025-07-01'
+    effective_to: null
+    guides:
+    - BHXH2024
+    status: ingested
+  - document_id: VL2013
+    document_name: Luật Việc làm số 38/2013/QH13
+    version: 38/2013/QH13
+    level: LUAT
+    effective_from: '2015-01-01'
+    effective_to: '2025-12-31'
+    status: ingested
+  - document_id: ND28_2015
+    document_name: Nghị định số 28/2015/NĐ-CP
+    version: 28/2015/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2015-05-01'
+    effective_to: '2025-12-31'
+    guides:
+    - VL2013
+    status: ingested
+  - document_id: ND61_2020
+    document_name: Nghị định số 61/2020/NĐ-CP
+    version: 61/2020/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2020-07-15'
+    effective_to: '2025-12-31'
+    amends:
+    - ND28_2015
+    status: ingested
+  - document_id: VL2025
+    document_name: Luật Việc làm số 74/2025/QH15
+    version: 74/2025/QH15
+    level: LUAT
+    effective_from: '2026-01-01'
+    effective_to: null
+    replaces:
+    - VL2013
+    status: ingested
+  - document_id: ND374_2025
+    document_name: Nghị định số 374/2025/NĐ-CP
+    version: 374/2025/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2026-01-01'
+    effective_to: null
+    guides:
+    - VL2025
+    replaces:
+    - ND28_2015
+    - ND61_2020
+    status: ingested
+  - document_id: BHYT2008
+    document_name: Luật Bảo hiểm y tế số 25/2008/QH12 (sửa đổi 2014)
+    version: 25/2008/QH12
+    level: LUAT
+    effective_from: '2009-07-01'
+    effective_to: null
+    status: ingested
+  - document_id: BHYT2024
+    document_name: Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm y tế số 51/2024/QH15
+    version: 51/2024/QH15
+    level: LUAT
+    effective_from: '2025-07-01'
+    effective_to: null
+    amends:
+    - BHYT2008
+    status: ingested
+  - document_id: ND188_2025
+    document_name: Nghị định số 188/2025/NĐ-CP
+    version: 188/2025/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2025-07-01'
+    effective_to: null
+    guides:
+    - BHYT2024
+    status: ingested
+- id: administrative_sanctions_chain
+  name: Chuỗi Nghị định Xử phạt VPHC Lao động & BHXH (2018-2026)
+  documents:
+  - document_id: ND95_2013
+    document_name: Nghị định số 95/2013/NĐ-CP
+    version: 95/2013/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2013-10-10'
+    effective_to: '2020-04-14'
+    status: ingested
+  - document_id: ND88_2015
+    document_name: Nghị định số 88/2015/NĐ-CP
+    version: 88/2015/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2015-11-25'
+    effective_to: '2020-04-14'
+    amends:
+    - ND95_2013
+    status: ingested
+  - document_id: ND28_2020
+    document_name: Nghị định số 28/2020/NĐ-CP
+    version: 28/2020/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2020-04-15'
+    effective_to: '2022-01-16'
+    replaces:
+    - ND95_2013
+    - ND88_2015
+    status: ingested
+  - document_id: ND12_2022
+    document_name: Nghị định số 12/2022/NĐ-CP
+    version: 12/2022/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2022-01-17'
+    effective_to: '2026-09-09'
+    replaces:
+    - ND28_2020
+    status: ingested
+  - document_id: ND2832026
+    document_name: Nghị định số 283/2026/NĐ-CP
+    version: 283/2026/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2026-09-10'
+    effective_to: null
+    replaces:
+    - ND12_2022
+    status: ingested
+- id: foreign_workers
+  name: Lao động nước ngoài tại Việt Nam
+  documents:
+  - document_id: ND152_2020
+    document_name: Nghị định số 152/2020/NĐ-CP
+    version: 152/2020/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2021-02-15'
+    effective_to: '2025-08-06'
+    guides:
+    - BLLD2019
+    status: ingested
+  - document_id: ND70_2023
+    document_name: Nghị định số 70/2023/NĐ-CP
+    version: 70/2023/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2023-09-18'
+    effective_to: '2025-08-06'
+    amends:
+    - ND152_2020
+    status: ingested
+  - document_id: ND219_2025
+    document_name: Nghị định số 219/2025/NĐ-CP
+    version: 219/2025/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2025-08-07'
+    effective_to: null
+    guides:
+    - BLLD2019
+    replaces:
+    - ND152_2020
+    - ND70_2023
+    status: ingested
+- id: osh_and_union
+  name: An toàn VSLĐ & Công đoàn
+  documents:
+  - document_id: ATVSLD2015
+    document_name: Luật An toàn, vệ sinh lao động số 84/2015/QH13
+    version: 84/2015/QH13
+    level: LUAT
+    effective_from: '2016-07-01'
+    effective_to: null
+    status: ingested
+  - document_id: ND39_2016
+    document_name: Nghị định số 39/2016/NĐ-CP
+    version: 39/2016/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2016-07-01'
+    effective_to: null
+    guides:
+    - ATVSLD2015
+    status: ingested
+  - document_id: ND44_2016
+    document_name: Nghị định số 44/2016/NĐ-CP
+    version: 44/2016/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2016-07-01'
+    effective_to: null
+    guides:
+    - ATVSLD2015
+    status: ingested
+  - document_id: CD2012
+    document_name: Luật Công đoàn số 12/2012/QH13
+    version: 12/2012/QH13
+    level: LUAT
+    effective_from: '2013-01-01'
+    effective_to: '2025-06-30'
+    status: ingested
+  - document_id: CD2024
+    document_name: Luật Công đoàn số 50/2024/QH15
+    version: 50/2024/QH15
+    level: LUAT
+    effective_from: '2025-07-01'
+    effective_to: null
+    replaces:
+    - CD2012
+    status: ingested
+- id: personal_data_and_tax
+  name: Bảo vệ dữ liệu cá nhân & Thuế TNCN
+  documents:
+  - document_id: ND13_2023
+    document_name: Nghị định số 13/2023/NĐ-CP
+    version: 13/2023/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2023-07-01'
+    effective_to: '2025-12-31'
+    status: ingested
+  - document_id: BVDLCN2025
+    document_name: Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15
+    version: 91/2025/QH15
+    level: LUAT
+    effective_from: '2026-01-01'
+    effective_to: null
+    replaces:
+    - ND13_2023
+    status: ingested
+  - document_id: ND356_2025
+    document_name: Nghị định số 356/2025/NĐ-CP
+    version: 356/2025/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2026-01-01'
+    effective_to: null
+    guides:
+    - BVDLCN2025
+    replaces:
+    - ND13_2023
+    status: ingested
+  - document_id: TTNCN2007
+    document_name: Luật Thuế thu nhập cá nhân số 04/2007/QH12 (sửa đổi)
+    version: 04/2007/QH12
+    level: LUAT
+    effective_from: '2009-01-01'
+    effective_to: '2025-12-31'
+    status: ingested
+  - document_id: TTNCN2025
+    document_name: Luật Thuế thu nhập cá nhân số 109/2025/QH15
+    version: 109/2025/QH15
+    level: LUAT
+    effective_from: '2026-07-01'
+    effective_to: null
+    replaces:
+    - TTNCN2007
+    status: ingested
+  - document_id: ND253_2026
+    document_name: Nghị định số 253/2026/NĐ-CP
+    version: 253/2026/NĐ-CP
+    level: NGHI_DINH
+    effective_from: '2026-07-01'
+    effective_to: null
+    guides:
+    - TTNCN2025
+    status: ingested
+  - document_id: TT87_2026
+    document_name: Thông tư số 87/2026/TT-BTC
+    version: 87/2026/TT-BTC
+    level: THONG_TU
+    effective_from: '2026-07-01'
+    effective_to: null
+    guides:
+    - TTNCN2025
+    status: ingested
+- id: civil_and_dispute
+  name: Dân sự & Giải quyết tranh chấp lao động
+  documents:
+  - document_id: BLDS2015
+    document_name: Bộ luật Dân sự số 91/2015/QH13
+    version: 91/2015/QH13
+    level: BO_LUAT
+    effective_from: '2017-01-01'
+    effective_to: null
+    status: ingested
+  - document_id: BLTTDS2015
+    document_name: Bộ luật Tố tụng dân sự số 92/2015/QH13
+    version: 92/2015/QH13
+    level: BO_LUAT
+    effective_from: '2016-07-01'
+    effective_to: null
+    status: ingested
+- cluster_id: era_2006_2017_historical
+  title: Khung pháp luật lao động giai đoạn lịch sử 2006–2017 (BLLĐ 1994, BHXH 2006,
+    chuỗi LTT vùng VN/FDI, LĐNN & Xử phạt)
+  documents:
+  - document_id: BHXH2006
+    official_number: 71/2006/QH11
+    document_name: Luật Bảo hiểm xã hội số 71/2006/QH11
+    effective_from: '2007-01-01'
+    effective_to: '2015-12-31'
+    status: ingested
+    provisions_count: 370
+  - document_id: BLDS2005
+    official_number: 33/2005/QH11
+    document_name: Bộ luật Dân sự số 33/2005/QH11
+    effective_from: '2006-01-01'
+    effective_to: '2016-12-31'
+    status: ingested
+    provisions_count: 22
+  - document_id: BLLD1994
+    official_number: 35-L/CTN
+    document_name: Bộ luật Lao động năm 1994 (sửa đổi, bổ sung 2002, 2006, 2007)
+    effective_from: '1995-01-01'
+    effective_to: '2013-04-30'
+    status: ingested
+    provisions_count: 198
+  - document_id: BLLD2006_AMD
+    official_number: 74/2006/QH11
+    document_name: Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động số 74/2006/QH11
+    effective_from: '2007-07-01'
+    effective_to: '2013-04-30'
+    status: ingested
+    provisions_count: 9
+  - document_id: ND03_2006
+    official_number: 03/2006/NĐ-CP
+    document_name: Nghị định số 03/2006/NĐ-CP
+    effective_from: '2006-02-01'
+    effective_to: '2007-12-31'
+    status: ingested
+    provisions_count: 5
+  - document_id: ND102_2013
+    official_number: 102/2013/NĐ-CP
+    document_name: Nghị định số 102/2013/NĐ-CP
+    effective_from: '2013-11-01'
+    effective_to: '2016-03-31'
+    status: ingested
+    provisions_count: 68
+  - document_id: ND103_2012
+    official_number: 103/2012/NĐ-CP
+    document_name: Nghị định số 103/2012/NĐ-CP
+    effective_from: '2013-01-01'
+    effective_to: '2013-12-31'
+    status: ingested
+    provisions_count: 15
+  - document_id: ND103_2014
+    official_number: 103/2014/NĐ-CP
+    document_name: Nghị định số 103/2014/NĐ-CP
+    effective_from: '2015-01-01'
+    effective_to: '2015-12-31'
+    status: ingested
+    provisions_count: 18
+  - document_id: ND107_2010
+    official_number: 107/2010/NĐ-CP
+    document_name: Nghị định số 107/2010/NĐ-CP
+    effective_from: '2011-01-01'
+    effective_to: '2011-09-30'
+    status: ingested
+    provisions_count: 13
+  - document_id: ND108_2010
+    official_number: 108/2010/NĐ-CP
+    document_name: Nghị định số 108/2010/NĐ-CP
+    effective_from: '2011-01-01'
+    effective_to: '2011-09-30'
+    status: ingested
+    provisions_count: 16
+  - document_id: ND109_2002
+    official_number: 109/2002/NĐ-CP
+    document_name: Nghị định số 109/2002/NĐ-CP
+    effective_from: '2003-01-12'
+    effective_to: '2013-06-30'
+    status: ingested
+    provisions_count: 10
+  - document_id: ND110_2008
+    official_number: 110/2008/NĐ-CP
+    document_name: Nghị định số 110/2008/NĐ-CP
+    effective_from: '2009-01-01'
+    effective_to: '2009-12-31'
+    status: ingested
+    provisions_count: 15
+  - document_id: ND111_2008
+    official_number: 111/2008/NĐ-CP
+    document_name: Nghị định số 111/2008/NĐ-CP
+    effective_from: '2009-01-01'
+    effective_to: '2009-12-31'
+    status: ingested
+    provisions_count: 12
+  - document_id: ND113_2004
+    official_number: 113/2004/NĐ-CP
+    document_name: Nghị định số 113/2004/NĐ-CP
+    effective_from: '2004-05-12'
+    effective_to: '2010-06-24'
+    status: ingested
+    provisions_count: 126
+  - document_id: ND114_2002
+    official_number: 114/2002/NĐ-CP
+    document_name: Nghị định số 114/2002/NĐ-CP
+    effective_from: '2003-01-01'
+    effective_to: '2013-06-30'
+    status: ingested
+    provisions_count: 58
+  - document_id: ND118_2005
+    official_number: 118/2005/NĐ-CP
+    document_name: Nghị định số 118/2005/NĐ-CP
+    effective_from: '2005-10-01'
+    effective_to: '2006-09-30'
+    status: ingested
+    provisions_count: 18
+  - document_id: ND11_2016
+    official_number: 11/2016/NĐ-CP
+    document_name: Nghị định số 11/2016/NĐ-CP
+    effective_from: '2016-04-01'
+    effective_to: '2021-02-14'
+    status: ingested
+    provisions_count: 73
+  - document_id: ND122_2015
+    official_number: 122/2015/NĐ-CP
+    document_name: Nghị định số 122/2015/NĐ-CP
+    effective_from: '2016-01-01'
+    effective_to: '2016-12-31'
+    status: ingested
+    provisions_count: 10
+  - document_id: ND127_2008
+    official_number: 127/2008/NĐ-CP
+    document_name: Nghị định số 127/2008/NĐ-CP
+    effective_from: '2009-01-01'
+    effective_to: '2015-04-30'
+    status: ingested
+    provisions_count: 155
+  - document_id: ND152_2006
+    official_number: 152/2006/NĐ-CP
+    document_name: Nghị định số 152/2006/NĐ-CP
+    effective_from: '2007-01-01'
+    effective_to: '2015-12-31'
+    status: ingested
+    provisions_count: 160
+  - document_id: ND153_2016
+    official_number: 153/2016/NĐ-CP
+    document_name: Nghị định số 153/2016/NĐ-CP
+    effective_from: '2017-01-01'
+    effective_to: '2017-12-31'
+    status: ingested
+    provisions_count: 18
+  - document_id: ND167_2007
+    official_number: 167/2007/NĐ-CP
+    document_name: Nghị định số 167/2007/NĐ-CP
+    effective_from: '2008-01-01'
+    effective_to: '2008-12-31'
+    status: ingested
+    provisions_count: 13
+  - document_id: ND168_2007
+    official_number: 168/2007/NĐ-CP
+    document_name: Nghị định số 168/2007/NĐ-CP
+    effective_from: '2008-01-01'
+    effective_to: '2008-12-31'
+    status: ingested
+    provisions_count: 11
+  - document_id: ND182_2013
+    official_number: 182/2013/NĐ-CP
+    document_name: Nghị định số 182/2013/NĐ-CP
+    effective_from: '2014-01-01'
+    effective_to: '2014-12-31'
+    status: ingested
+    provisions_count: 14
+  - document_id: ND195_1994
+    official_number: 195/CP
+    document_name: Nghị định số 195/CP
+    effective_from: '1995-01-01'
+    effective_to: '2013-06-30'
+    status: ingested
+    provisions_count: 17
+  - document_id: ND33_2003
+    official_number: 33/2003/NĐ-CP
+    document_name: Nghị định số 33/2003/NĐ-CP
+    effective_from: '2003-04-24'
+    effective_to: '2015-02-28'
+    status: ingested
+    provisions_count: 9
+  - document_id: ND34_2008
+    official_number: 34/2008/NĐ-CP
+    document_name: Nghị định số 34/2008/NĐ-CP
+    effective_from: '2008-04-14'
+    effective_to: '2013-10-31'
+    status: ingested
+    provisions_count: 54
+  - document_id: ND41_1995
+    official_number: 41/CP
+    document_name: Nghị định số 41/CP
+    effective_from: '1995-07-06'
+    effective_to: '2015-02-28'
+    status: ingested
+    provisions_count: 49
+  - document_id: ND44_2003
+    official_number: 44/2003/NĐ-CP
+    document_name: Nghị định số 44/2003/NĐ-CP
+    effective_from: '2003-05-30'
+    effective_to: '2013-06-30'
+    status: ingested
+    provisions_count: 44
+  - document_id: ND47_2010
+    official_number: 47/2010/NĐ-CP
+    document_name: Nghị định số 47/2010/NĐ-CP
+    effective_from: '2010-06-25'
+    effective_to: '2013-10-09'
+    status: ingested
+    provisions_count: 88
+  - document_id: ND70_2011
+    official_number: 70/2011/NĐ-CP
+    document_name: Nghị định số 70/2011/NĐ-CP
+    effective_from: '2011-10-01'
+    effective_to: '2012-12-31'
+    status: ingested
+    provisions_count: 19
+  - document_id: ND94_2006
+    official_number: 94/2006/NĐ-CP
+    document_name: Nghị định số 94/2006/NĐ-CP
+    effective_from: '2006-10-01'
+    effective_to: '2007-12-31'
+    status: ingested
+    provisions_count: 18
+  - document_id: ND97_2009
+    official_number: 97/2009/NĐ-CP
+    document_name: Nghị định số 97/2009/NĐ-CP
+    effective_from: '2010-01-01'
+    effective_to: '2010-12-31'
+    status: ingested
+    provisions_count: 16
+  - document_id: ND98_2009
+    official_number: 98/2009/NĐ-CP
+    document_name: Nghị định số 98/2009/NĐ-CP
+    effective_from: '2010-01-01'
+    effective_to: '2010-12-31'
+    status: ingested
+    provisions_count: 13
+- cluster_id: tier2_commercial_circulars_specialized
+  title: Nghị định hướng dẫn BLLĐ 2012, Thông tư chuyên sâu, Lương cơ sở & Nghị quyết
+    HĐTP TANDTC (Near-Tier 2)
+  documents:
+  - document_id: ND24_2023
+    official_number: 24/2023/NĐ-CP
+    document_name: Nghị định số 24/2023/NĐ-CP
+    effective_from: '2023-07-01'
+    effective_to: '2024-06-30'
+    status: ingested
+    provisions_count: 24
+  - document_id: ND27_2014
+    official_number: 27/2014/NĐ-CP
+    document_name: Nghị định số 27/2014/NĐ-CP
+    effective_from: '2014-05-25'
+    effective_to: '2021-01-31'
+    status: ingested
+    provisions_count: 76
+  - document_id: ND29_2019
+    official_number: 29/2019/NĐ-CP
+    document_name: Nghị định số 29/2019/NĐ-CP
+    effective_from: '2019-05-05'
+    effective_to: '2021-01-31'
+    status: ingested
+    provisions_count: 90
+  - document_id: ND38_2019
+    official_number: 38/2019/NĐ-CP
+    document_name: Nghị định số 38/2019/NĐ-CP
+    effective_from: '2019-07-01'
+    effective_to: '2023-06-30'
+    status: ingested
+    provisions_count: 22
+  - document_id: ND44_2013
+    official_number: 44/2013/NĐ-CP
+    document_name: Nghị định số 44/2013/NĐ-CP
+    effective_from: '2013-07-01'
+    effective_to: '2015-02-28'
+    status: ingested
+    provisions_count: 46
+  - document_id: ND45_2013
+    official_number: 45/2013/NĐ-CP
+    document_name: Nghị định số 45/2013/NĐ-CP
+    effective_from: '2013-07-01'
+    effective_to: '2021-01-31'
+    status: ingested
+    provisions_count: 92
+  - document_id: ND49_2013
+    official_number: 49/2013/NĐ-CP
+    document_name: Nghị định số 49/2013/NĐ-CP
+    effective_from: '2013-07-01'
+    effective_to: '2021-01-31'
+    status: ingested
+    provisions_count: 35
+  - document_id: ND55_2013
+    official_number: 55/2013/NĐ-CP
+    document_name: Nghị định số 55/2013/NĐ-CP
+    effective_from: '2013-07-15'
+    effective_to: '2019-05-04'
+    status: ingested
+    provisions_count: 75
+  - document_id: ND73_2024
+    official_number: 73/2024/NĐ-CP
+    document_name: Nghị định số 73/2024/NĐ-CP
+    effective_from: '2024-07-01'
+    effective_to: null
+    status: ingested
+    provisions_count: 21
+  - document_id: ND85_2015
+    official_number: 85/2015/NĐ-CP
+    document_name: Nghị định số 85/2015/NĐ-CP
+    effective_from: '2015-11-15'
+    effective_to: '2021-01-31'
+    status: ingested
+    provisions_count: 38
+  - document_id: NQ05_2019
+    official_number: 05/2019/NQ-HĐTP
+    document_name: Nghị quyết số 05/2019/NQ-HĐTP
+    effective_from: '2019-09-01'
+    effective_to: null
+    status: ingested
+    provisions_count: 31
+  - document_id: TT06_2020
+    official_number: 06/2020/TT-BLĐTBXH
+    document_name: Thông tư số 06/2020/TT-BLĐTBXH
+    effective_from: '2020-10-05'
+    effective_to: null
+    status: ingested
+    provisions_count: 32
+  - document_id: TT23_2015
+    official_number: 23/2015/TT-BLĐTBXH
+    document_name: Thông tư số 23/2015/TT-BLĐTBXH
+    effective_from: '2015-08-08'
+    effective_to: '2020-12-31'
+    status: ingested
+    provisions_count: 18
+  - document_id: TT25_2022
+    official_number: 25/2022/TT-BLĐTBXH
+    document_name: Thông tư số 25/2022/TT-BLĐTBXH
+    effective_from: '2023-04-01'
+    effective_to: null
+    status: ingested
+    provisions_count: 36
+  - document_id: TT28_2015
+    official_number: 28/2015/TT-BLĐTBXH
+    document_name: Thông tư số 28/2015/TT-BLĐTBXH
+    effective_from: '2015-09-15'
+    effective_to: '2025-12-31'
+    status: ingested
+    provisions_count: 92
+  - document_id: TT47_2015
+    official_number: 47/2015/TT-BLĐTBXH
+    document_name: Thông tư số 47/2015/TT-BLĐTBXH
+    effective_from: '2016-01-01'
+    effective_to: '2020-12-31'
+    status: ingested
+    provisions_count: 40
+coverage_period: 2006-01-01 to 2027-02-28 (20-year multi-era)
