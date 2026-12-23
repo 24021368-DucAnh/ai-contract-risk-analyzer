@@ -13,3 +13,6 @@ notebooks/*.ipynb text eol=lf
 docs/*.md text eol=lf
 scripts/*.py text eol=lf
 tests/*.py text eol=lf
+
+*.sqlite3 binary
+*.docx binary
